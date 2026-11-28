@@ -159,7 +159,9 @@ ${faqBlock(faqs, 'Hiểu rõ rồi hãy quyết định')}`;
     ['Nam Trung Bộ', [['Đà Nẵng', 'danang', 'Đà Nẵng'], ['Bình Thuận', 'binhthuan', 'Lâm Đồng']]],
     ['Tây Nguyên', [['Đà Lạt', 'dalat', 'Lâm Đồng'], ['Bảo Lộc', 'baoloc', 'Lâm Đồng']]],
     ['Đông Nam Bộ', [
-      ['TP. Hồ Chí Minh', 'tphcm', 'TP. Hồ Chí Minh'], ['Bình Dương', 'binhduong', 'TP. Hồ Chí Minh'],
+      ['TP. Hồ Chí Minh', 'tphcm', 'TP. Hồ Chí Minh'],
+      ...(fs.existsSync(path.join(DIST, 'tphcmmoi', 'index.html')) ? [['TP. Hồ Chí Minh mới', 'tphcmmoi', 'TP. Hồ Chí Minh mới']] : []),
+      ['Bình Dương', 'binhduong', 'TP. Hồ Chí Minh'],
       ['Thủ Dầu Một', 'thudaumot', 'TP. Hồ Chí Minh'], ['Dĩ An', 'dian', 'TP. Hồ Chí Minh'], ['Thuận An', 'thuanan', 'TP. Hồ Chí Minh'], ['Bến Cát', 'bencat', 'TP. Hồ Chí Minh'],
       ['Bà Rịa – Vũng Tàu', 'vungtau', 'TP. Hồ Chí Minh'], ['Bà Rịa', 'baria', 'TP. Hồ Chí Minh'],
       ['Đồng Nai', 'dongnai', 'Đồng Nai'], ['Biên Hòa', 'bienhoa', 'Đồng Nai'], ['Trảng Bom', 'trangbom', 'Đồng Nai'],

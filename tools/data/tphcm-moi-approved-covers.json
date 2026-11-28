@@ -1,0 +1,67 @@
+{
+  "phuongsaigon": {
+    "source": "https://commons.wikimedia.org/wiki/File:Saigon_Opera_House_before_sunrise.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "creator": "Trung geo",
+    "alt": "Nhà hát Thành phố tại số 7 Công trường Lam Sơn, phường Sài Gòn",
+    "evidence": "https://ttbc-hcm.gov.vn/",
+    "sha256": "dac6be70904b30193db3cdf34b223cff8a35958600c9e5a5b51c642bfa623332",
+    "caption": "Nhà hát Thành phố tại số 7 Công trường Lam Sơn, phường Sài Gòn · ảnh năm 2023. Ảnh gốc: Trung geo · Wikimedia Commons · CC0. Đã cắt khung và thêm đồ họa.",
+    "stem": "ward-saigon",
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongtandinh": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cho_Tan_dinh-_duong_hai_ba_trung-T%C3%A2n_%C4%90%E1%BB%8Bnh,_Qu%E1%BA%ADn_1,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Chợ Tân Định tại phường Tân Định, TP.HCM",
+    "evidence": "https://bando.tphcm.gov.vn/",
+    "sha256": "24bbaf8c50a2dcddb16bad97e73bad71832d2c1c22e1f6e04901066c4671cbac",
+    "caption": "Chợ Tân Định tại phường Tân Định, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "stem": "ward-tandinh",
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongbenthanh": {
+    "source": "https://commons.wikimedia.org/wiki/File:2023-12-10_B%E1%BA%BFn_Th%C3%A0nh_Market_(Ch%E1%BB%A3_B%E1%BA%BFn_Th%C3%A0nh)_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "源義信",
+    "alt": "Chợ Bến Thành tại phường Bến Thành, TP.HCM",
+    "evidence": "https://cdt.gov.vn/data/cho-ben-thanh",
+    "sha256": "6b7c6e5c80a9deb99f8424048f5cdcfa38759d926b4d5c0dc3ca6541a9719aa1",
+    "caption": "Chợ Bến Thành tại phường Bến Thành, TP.HCM · ảnh năm 2023. Ảnh gốc: 源義信 · Wikimedia Commons · CC BY-SA 4.0. Đã cắt khung và thêm đồ họa.",
+    "stem": "ward-benthanh",
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongbinhtay": {
+    "source": "https://commons.wikimedia.org/wiki/File:Binh_Tay_market.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "creator": "Syced",
+    "alt": "Chợ Bình Tây tại số 57A Tháp Mười, phường Bình Tây",
+    "evidence": "https://ttbc-hcm.gov.vn/cho-binh-tay-diem-nhan-cua-pho-dem-cho-lon-1017268.html",
+    "sha256": "670dc603eed6aaa6efb25fca600e55bb35bfc3bbcad05ea7b1895270cc23b73b",
+    "caption": "Chợ Bình Tây tại số 57A Tháp Mười, phường Bình Tây. Ảnh gốc: Syced · Wikimedia Commons · CC0. Đã cắt khung và thêm đồ họa.",
+    "stem": "ward-binhtay",
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongvungtau": {
+    "source": "https://commons.wikimedia.org/wiki/File:Bai_Truoc_Vung_Tau.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "creator": "NDTK08",
+    "alt": "Bãi Trước tại phường Vũng Tàu, TP.HCM",
+    "evidence": "https://xaydungchinhsach.chinhphu.vn/",
+    "sha256": "a75aa7f688297fe84f7d2334fa86234e367a16e5f6c3adef6c7f52c4d41da333",
+    "caption": "Bãi Trước tại phường Vũng Tàu, TP.HCM · ảnh năm 2022. Ảnh gốc: NDTK08 · Wikimedia Commons · CC BY 4.0. Đã cắt khung và thêm đồ họa.",
+    "stem": "ward-vungtau",
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  }
+}

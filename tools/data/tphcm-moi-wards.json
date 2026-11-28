@@ -1,0 +1,674 @@
+[
+  {
+    "number": 1,
+    "name": "Sài Gòn",
+    "slug": "phuongsaigon",
+    "composition": "toàn bộ phường Bến Nghé và một phần phường Đa Kao, phường Nguyễn Thái Bình"
+  },
+  {
+    "number": 2,
+    "name": "Tân Định",
+    "slug": "phuongtandinh",
+    "composition": "toàn bộ phường Tân Định (Quận 1) và phần còn lại của phường Đa Kao sau khi sắp xếp theo quy định tại khoản 1 Điều này"
+  },
+  {
+    "number": 3,
+    "name": "Bến Thành",
+    "slug": "phuongbenthanh",
+    "composition": "toàn bộ phường Bến Thành, phường Phạm Ngũ Lão và một phần phường Cầu Ông Lãnh, phần còn lại của phường Nguyễn Thái Bình sau khi sắp xếp theo quy định tại khoản 1 Điều này"
+  },
+  {
+    "number": 4,
+    "name": "Cầu Ông Lãnh",
+    "slug": "phuongcauonglanh",
+    "composition": "toàn bộ các phường Nguyễn Cư Trinh, Cầu Kho, Cô Giang và phần còn lại của phường Cầu Ông Lãnh sau khi sắp xếp theo quy định tại khoản 3 Điều này"
+  },
+  {
+    "number": 5,
+    "name": "Bàn Cờ",
+    "slug": "phuongbanco",
+    "composition": "toàn bộ Phường 1, Phường 2, Phường 3, Phường 5 và một phần Phường 4 (Quận 3)"
+  },
+  {
+    "number": 6,
+    "name": "Xuân Hòa",
+    "slug": "phuongxuanhoa",
+    "composition": "toàn bộ phường Võ Thị Sáu và phần còn lại của Phường 4 (Quận 3) sau khi sắp xếp theo quy định tại khoản 5 Điều này"
+  },
+  {
+    "number": 7,
+    "name": "Nhiêu Lộc",
+    "slug": "phuongnhieuloc",
+    "composition": "toàn bộ Phường 9, Phường 11, Phường 12 và Phường 14 (Quận 3)"
+  },
+  {
+    "number": 8,
+    "name": "Xóm Chiếu",
+    "slug": "phuongxomchieu",
+    "composition": "toàn bộ Phường 13, Phường 16, Phường 18 và một phần Phường 15 (Quận 4)"
+  },
+  {
+    "number": 9,
+    "name": "Khánh Hội",
+    "slug": "phuongkhanhhoi",
+    "composition": "toàn bộ Phường 8 và Phường 9 (Quận 4), một phần Phường 2 và Phường 4 (Quận 4), phần còn lại của Phường 15 (Quận 4) sau khi sắp xếp theo quy định tại khoản 8 Điều này"
+  },
+  {
+    "number": 10,
+    "name": "Vĩnh Hội",
+    "slug": "phuongvinhhoi",
+    "composition": "toàn bộ Phường 1 và Phường 3 (Quận 4), phần còn lại của Phường 2 và Phường 4 (Quận 4) sau khi sắp xếp theo quy định tại khoản 9 Điều này"
+  },
+  {
+    "number": 11,
+    "name": "Chợ Quán",
+    "slug": "phuongchoquan",
+    "composition": "toàn bộ Phường 1, Phường 2 và Phường 4 (Quận 5)"
+  },
+  {
+    "number": 12,
+    "name": "An Đông",
+    "slug": "phuongandong",
+    "composition": "toàn bộ Phường 5, Phường 7 và Phường 9 (Quận 5)"
+  },
+  {
+    "number": 13,
+    "name": "Chợ Lớn",
+    "slug": "phuongcholon",
+    "composition": "toàn bộ Phường 11, Phường 12, Phường 13 và Phường 14 (Quận 5)"
+  },
+  {
+    "number": 14,
+    "name": "Bình Tây",
+    "slug": "phuongbinhtay",
+    "composition": "toàn bộ Phường 2 và Phường 9 (Quận 6)"
+  },
+  {
+    "number": 15,
+    "name": "Bình Tiên",
+    "slug": "phuongbinhtien",
+    "composition": "toàn bộ Phường 1, Phường 7 và Phường 8 (Quận 6)"
+  },
+  {
+    "number": 16,
+    "name": "Bình Phú",
+    "slug": "phuongbinhphu",
+    "composition": "toàn bộ Phường 10 và Phường 11 (Quận 6), một phần Phường 16 (Quận 8)"
+  },
+  {
+    "number": 17,
+    "name": "Phú Lâm",
+    "slug": "phuongphulam",
+    "composition": "toàn bộ Phường 12, Phường 13 và Phường 14 (Quận 6)"
+  },
+  {
+    "number": 18,
+    "name": "Tân Thuận",
+    "slug": "phuongtanthuan",
+    "composition": "toàn bộ các phường Bình Thuận, Tân Thuận Đông và Tân Thuận Tây"
+  },
+  {
+    "number": 19,
+    "name": "Phú Thuận",
+    "slug": "phuongphuthuan",
+    "composition": "toàn bộ phường Phú Thuận và một phần phường Phú Mỹ (Quận 7)"
+  },
+  {
+    "number": 20,
+    "name": "Tân Mỹ",
+    "slug": "phuongtanmy",
+    "composition": "toàn bộ phường Tân Phú (Quận 7) và phần còn lại của phường Phú Mỹ (Quận 7) sau khi sắp xếp theo quy định tại khoản 19 Điều này"
+  },
+  {
+    "number": 21,
+    "name": "Tân Hưng",
+    "slug": "phuongtanhung",
+    "composition": "toàn bộ các phường Tân Phong, Tân Quy, Tân Kiểng và Tân Hưng"
+  },
+  {
+    "number": 22,
+    "name": "Chánh Hưng",
+    "slug": "phuongchanhhung",
+    "composition": "toàn bộ phường Phường 4 (Quận 8), Rạch Ông, phường Hưng Phú và một phần Phường 5 (Quận 8)"
+  },
+  {
+    "number": 23,
+    "name": "Phú Định",
+    "slug": "phuongphudinh",
+    "composition": "toàn bộ Phường 14 và Phường 15 (Quận 8), phường Xóm Củi và một phần Phường 16 (Quận 8)"
+  },
+  {
+    "number": 24,
+    "name": "Bình Đông",
+    "slug": "phuongbinhdong",
+    "composition": "toàn bộ Phường 6 (Quận 8), một phần Phường 7 (Quận 8), xã An Phú Tây và phần còn lại của Phường 5 (Quận 8) sau khi sắp xếp theo quy định tại khoản 22 Điều này"
+  },
+  {
+    "number": 25,
+    "name": "Diên Hồng",
+    "slug": "phuongdienhong",
+    "composition": "toàn bộ Phường 6 và Phường 8 (Quận 10), một phần Phường 14 (Quận 10)"
+  },
+  {
+    "number": 26,
+    "name": "Vườn Lài",
+    "slug": "phuongvuonlai",
+    "composition": "toàn bộ Phường 1, Phường 2, Phường 4, Phường 9 và Phường 10 (Quận 10)"
+  },
+  {
+    "number": 27,
+    "name": "Hòa Hưng",
+    "slug": "phuonghoahung",
+    "composition": "toàn bộ Phường 12, Phường 13 và Phường 15 (Quận 10), phần còn lại của Phường 14 (Quận 10) sau khi sắp xếp theo quy định tại khoản 25 Điều này"
+  },
+  {
+    "number": 28,
+    "name": "Minh Phụng",
+    "slug": "phuongminhphung",
+    "composition": "toàn bộ Phường 1, Phường 7 và Phường 16 (Quận 11)"
+  },
+  {
+    "number": 29,
+    "name": "Bình Thới",
+    "slug": "phuongbinhthoi",
+    "composition": "toàn bộ Phường 3 và Phường 10 (Quận 11), một phần Phường 8 (Quận 11)"
+  },
+  {
+    "number": 30,
+    "name": "Hòa Bình",
+    "slug": "phuonghoabinh",
+    "composition": "toàn bộ Phường 5 và Phường 14 (Quận 11)"
+  },
+  {
+    "number": 31,
+    "name": "Phú Thọ",
+    "slug": "phuongphutho",
+    "composition": "toàn bộ Phường 11 và Phường 15 (Quận 11), phần còn lại của Phường 8 (Quận 11) sau khi sắp xếp theo quy định tại khoản 29 Điều này"
+  },
+  {
+    "number": 32,
+    "name": "Đông Hưng Thuận",
+    "slug": "phuongdonghungthuan",
+    "composition": "toàn bộ các phường Tân Thới Nhất, Tân Hưng Thuận và Đông Hưng Thuận"
+  },
+  {
+    "number": 33,
+    "name": "Trung Mỹ Tây",
+    "slug": "phuongtrungmytay",
+    "composition": "toàn bộ phường Tân Chánh Hiệp và phường Trung Mỹ Tây"
+  },
+  {
+    "number": 34,
+    "name": "Tân Thới Hiệp",
+    "slug": "phuongtanthoihiep",
+    "composition": "toàn bộ phường Hiệp Thành (Quận 12) và phường Tân Thới Hiệp"
+  },
+  {
+    "number": 35,
+    "name": "Thới An",
+    "slug": "phuongthoian",
+    "composition": "toàn bộ phường Thạnh Xuân và phường Thới An"
+  },
+  {
+    "number": 36,
+    "name": "An Phú Đông",
+    "slug": "phuonganphudong",
+    "composition": "toàn bộ phường Thạnh Lộc và phường An Phú Đông"
+  },
+  {
+    "number": 37,
+    "name": "An Lạc",
+    "slug": "phuonganlac",
+    "composition": "toàn bộ các phường Bình Trị Đông B, An Lạc A và An Lạc"
+  },
+  {
+    "number": 38,
+    "name": "Bình Tân",
+    "slug": "phuongbinhtan",
+    "composition": "toàn bộ phường Bình Hưng Hòa B và một phần phường Bình Trị Đông A, phường Tân Tạo"
+  },
+  {
+    "number": 39,
+    "name": "Tân Tạo",
+    "slug": "phuongtantao",
+    "composition": "một phần phường Tân Tạo A, phường Tân Tạo và xã Tân Kiên"
+  },
+  {
+    "number": 40,
+    "name": "Bình Trị Đông",
+    "slug": "phuongbinhtridong",
+    "composition": "toàn bộ phường Bình Trị Đông, một phần phường Bình Hưng Hòa A và phần còn lại của phường Bình Trị Đông A sau khi sắp xếp theo quy định tại khoản 38 của Điều này"
+  },
+  {
+    "number": 41,
+    "name": "Bình Hưng Hòa",
+    "slug": "phuongbinhhunghoa",
+    "composition": "toàn bộ phường Bình Hưng Hòa, một phần diện tích tự nhiên của phường Sơn Kỳ và phần còn lại của phường Bình Hưng Hòa A sau khi sắp xếp theo quy định tại khoản 40 Điều này"
+  },
+  {
+    "number": 42,
+    "name": "Gia Định",
+    "slug": "phuonggiadinh",
+    "composition": "toàn bộ Phường 1, Phường 2, Phường 7 và Phường 17 (quận Bình Thạnh)"
+  },
+  {
+    "number": 43,
+    "name": "Bình Thạnh",
+    "slug": "phuongbinhthanh",
+    "composition": "toàn bộ Phường 12 và Phường 14 (quận Bình Thạnh), Phường 26"
+  },
+  {
+    "number": 44,
+    "name": "Bình Lợi Trung",
+    "slug": "phuongbinhloitrung",
+    "composition": "toàn bộ Phường 5, Phường 11 và Phường 13 (quận Bình Thạnh)"
+  },
+  {
+    "number": 45,
+    "name": "Thạnh Mỹ Tây",
+    "slug": "phuongthanhmytay",
+    "composition": "toàn bộ Phường 19, Phường 22 và Phường 25"
+  },
+  {
+    "number": 46,
+    "name": "Bình Quới",
+    "slug": "phuongbinhquoi",
+    "composition": "toàn bộ Phường 27 và Phường 28"
+  },
+  {
+    "number": 47,
+    "name": "Hạnh Thông",
+    "slug": "phuonghanhthong",
+    "composition": "toàn bộ Phường 1 và Phường 3 (quận Gò Vấp)"
+  },
+  {
+    "number": 48,
+    "name": "An Nhơn",
+    "slug": "phuongannhon",
+    "composition": "toàn bộ Phường 5 và Phường 6 (quận Gò Vấp)"
+  },
+  {
+    "number": 49,
+    "name": "Gò Vấp",
+    "slug": "phuonggovap",
+    "composition": "toàn bộ Phường 10 và Phường 17 (quận Gò Vấp)"
+  },
+  {
+    "number": 50,
+    "name": "An Hội Đông",
+    "slug": "phuonganhoidong",
+    "composition": "toàn bộ Phường 15 và Phường 16 (quận Gò Vấp)"
+  },
+  {
+    "number": 51,
+    "name": "Thông Tây Hội",
+    "slug": "phuongthongtayhoi",
+    "composition": "toàn bộ Phường 8 và Phường 11 (quận Gò Vấp)"
+  },
+  {
+    "number": 52,
+    "name": "An Hội Tây",
+    "slug": "phuonganhoitay",
+    "composition": "toàn bộ Phường 12 và Phường 14 (quận Gò Vấp)"
+  },
+  {
+    "number": 53,
+    "name": "Đức Nhuận",
+    "slug": "phuongducnhuan",
+    "composition": "toàn bộ Phường 4, Phường 5 và Phường 9 (quận Phú Nhuận)"
+  },
+  {
+    "number": 54,
+    "name": "Cầu Kiệu",
+    "slug": "phuongcaukieu",
+    "composition": "toàn bộ Phường 1, Phường 2 và Phường 7 (quận Phú Nhuận), một phần Phường 15 (quận Phú Nhuận)"
+  },
+  {
+    "number": 55,
+    "name": "Phú Nhuận",
+    "slug": "phuongphunhuan",
+    "composition": "toàn bộ Phường 8, Phường 10, Phường 11 và Phường 13 (quận Phú Nhuận), phần còn lại của Phường 15 (quận Phú Nhuận) sau khi sắp xếp theo quy định tại khoản 54 Điều này"
+  },
+  {
+    "number": 56,
+    "name": "Tân Sơn Hòa",
+    "slug": "phuongtansonhoa",
+    "composition": "toàn bộ Phường 1, Phường 2 và Phường 3 (quận Tân Bình)"
+  },
+  {
+    "number": 57,
+    "name": "Tân Sơn Nhất",
+    "slug": "phuongtansonnhat",
+    "composition": "toàn bộ Phường 4, Phường 5 và Phường 7 (quận Tân Bình)"
+  },
+  {
+    "number": 58,
+    "name": "Tân Hòa",
+    "slug": "phuongtanhoa",
+    "composition": "toàn bộ Phường 6, Phường 8 và Phường 9 (quận Tân Bình)"
+  },
+  {
+    "number": 59,
+    "name": "Bảy Hiền",
+    "slug": "phuongbayhien",
+    "composition": "toàn bộ Phường 10, Phường 11 và Phường 12 (quận Tân Bình)"
+  },
+  {
+    "number": 60,
+    "name": "Tân Bình",
+    "slug": "phuongtanbinh",
+    "composition": "toàn bộ Phường 13 và Phường 14 (quận Tân Bình), một phần Phường 15 (quận Tân Bình)"
+  },
+  {
+    "number": 61,
+    "name": "Tân Sơn",
+    "slug": "phuongtanson",
+    "composition": "phần còn lại của Phường 15 (quận Tân Bình) sau khi sắp xếp theo quy định tại khoản 60 Điều này"
+  },
+  {
+    "number": 62,
+    "name": "Tây Thạnh",
+    "slug": "phuongtaythanh",
+    "composition": "toàn bộ phường Tây Thạnh và một phần phường Sơn Kỳ"
+  },
+  {
+    "number": 63,
+    "name": "Tân Sơn Nhì",
+    "slug": "phuongtansonnhi",
+    "composition": "toàn bộ phường Tân Sơn Nhì, phần còn lại của phường Sơn Kỳ sau khi sắp xếp theo quy định tại khoản 41, khoản 62 Điều này và một phần phường Tân Quý, phường Tân Thành"
+  },
+  {
+    "number": 64,
+    "name": "Phú Thọ Hòa",
+    "slug": "phuongphuthohoa",
+    "composition": "toàn bộ phường Phú Thọ Hòa, một phần phường Tân Thành và phần còn lại của phường Tân Quý sau khi sắp xếp theo quy định tại khoản 63 Điều này"
+  },
+  {
+    "number": 65,
+    "name": "Tân Phú",
+    "slug": "phuongtanphu",
+    "composition": "toàn bộ phường Phú Trung, phường Hòa Thạnh, một phần phường Tân Thới Hòa và phần còn lại của phường Tân Thành sau khi sắp xếp theo quy định tại khoản 63, khoản 64 Điều này"
+  },
+  {
+    "number": 66,
+    "name": "Phú Thạnh",
+    "slug": "phuongphuthanh",
+    "composition": "toàn bộ phường Hiệp Tân, phường Phú Thạnh và phần còn lại của phường Tân Thới Hòa sau khi sắp xếp theo quy định tại khoản 65 Điều này"
+  },
+  {
+    "number": 67,
+    "name": "Hiệp Bình",
+    "slug": "phuonghiepbinh",
+    "composition": "toàn bộ phường Hiệp Bình Chánh, phường Hiệp Bình Phước và một phần phường Linh Đông"
+  },
+  {
+    "number": 68,
+    "name": "Thủ Đức",
+    "slug": "phuongthuduc",
+    "composition": "toàn bộ các phường Bình Thọ, Linh Chiểu, Trường Thọ, một phần phường Linh Tây và phần còn lại của phường Linh Đông sau khi sắp xếp theo quy định tại khoản 67 Điều này"
+  },
+  {
+    "number": 69,
+    "name": "Tam Bình",
+    "slug": "phuongtambinh",
+    "composition": "toàn bộ các phường Bình Chiểu, Tam Phú và Tam Bình"
+  },
+  {
+    "number": 70,
+    "name": "Linh Xuân",
+    "slug": "phuonglinhxuan",
+    "composition": "toàn bộ phường Linh Trung, phường Linh Xuân và phần còn lại của phường Linh Tây sau khi sắp xếp theo quy định tại khoản 68 Điều này"
+  },
+  {
+    "number": 71,
+    "name": "Tăng Nhơn Phú",
+    "slug": "phuongtangnhonphu",
+    "composition": "toàn bộ các phường Tân Phú (thành phố Thủ Đức), Hiệp Phú, Tăng Nhơn Phú A, Tăng Nhơn Phú B và một phần diện tích tự nhiên của phường Long Thạnh Mỹ"
+  },
+  {
+    "number": 72,
+    "name": "Long Bình",
+    "slug": "phuonglongbinh",
+    "composition": "toàn bộ phường Long Bình và phần còn lại của phường Long Thạnh Mỹ sau khi sắp xếp theo quy định tại khoản 71 Điều này"
+  },
+  {
+    "number": 73,
+    "name": "Long Phước",
+    "slug": "phuonglongphuoc",
+    "composition": "toàn bộ phường Trường Thạnh và phường Long Phước"
+  },
+  {
+    "number": 74,
+    "name": "Long Trường",
+    "slug": "phuonglongtruong",
+    "composition": "toàn bộ phường Phú Hữu và phường Long Trường"
+  },
+  {
+    "number": 75,
+    "name": "Cát Lái",
+    "slug": "phuongcatlai",
+    "composition": "toàn bộ phường Thạnh Mỹ Lợi và phường Cát Lái"
+  },
+  {
+    "number": 76,
+    "name": "Bình Trưng",
+    "slug": "phuongbinhtrung",
+    "composition": "toàn bộ phường Bình Trưng Đông, phường Bình Trưng Tây và một phần phường An Phú (thành phố Thủ Đức)"
+  },
+  {
+    "number": 77,
+    "name": "Phước Long",
+    "slug": "phuongphuoclong",
+    "composition": "toàn bộ các phường Phước Bình, Phước Long A và Phước Long B"
+  },
+  {
+    "number": 78,
+    "name": "An Khánh",
+    "slug": "phuongankhanh",
+    "composition": "toàn bộ các phường Thủ Thiêm, An Lợi Đông, Thảo Điền, An Khánh và phần còn lại của phường An Phú (thành phố Thủ Đức) sau khi sắp xếp theo quy định tại khoản 76 Điều này"
+  },
+  {
+    "number": 79,
+    "name": "Đông Hòa",
+    "slug": "phuongdonghoa",
+    "composition": "toàn bộ các phường Bình An, Bình Thắng và Đông Hòa"
+  },
+  {
+    "number": 80,
+    "name": "Dĩ An",
+    "slug": "phuongdian",
+    "composition": "toàn bộ phường An Bình, phường Dĩ An và một phần phường Tân Đông Hiệp"
+  },
+  {
+    "number": 81,
+    "name": "Tân Đông Hiệp",
+    "slug": "phuongtandonghiep",
+    "composition": "toàn bộ phường Tân Bình, một phần phường Thái Hòa và phần còn lại của phường Tân Đông Hiệp sau khi sắp xếp theo quy định tại khoản 80 Điều này"
+  },
+  {
+    "number": 82,
+    "name": "An Phú",
+    "slug": "phuonganphu",
+    "composition": "toàn bộ phường An Phú (thành phố Thuận An) và một phần phường Bình Chuẩn"
+  },
+  {
+    "number": 83,
+    "name": "Bình Hòa",
+    "slug": "phuongbinhhoa",
+    "composition": "toàn bộ phường Bình Hòa và một phần phường Vĩnh Phú"
+  },
+  {
+    "number": 84,
+    "name": "Lái Thiêu",
+    "slug": "phuonglaithieu",
+    "composition": "toàn bộ phường Bình Nhâm, phường Lái Thiêu và phần còn lại của phường Vĩnh Phú sau khi sắp xếp theo quy định tại khoản 83 Điều này"
+  },
+  {
+    "number": 85,
+    "name": "Thuận An",
+    "slug": "phuongthuanan",
+    "composition": "toàn bộ phường Hưng Định, phường An Thạnh và xã An Sơn"
+  },
+  {
+    "number": 86,
+    "name": "Thuận Giao",
+    "slug": "phuongthuangiao",
+    "composition": "toàn bộ phường Thuận Giao và phần còn lại của phường Bình Chuẩn sau khi sắp xếp theo quy định tại khoản 82 Điều này"
+  },
+  {
+    "number": 87,
+    "name": "Thủ Dầu Một",
+    "slug": "phuongthudaumot",
+    "composition": "toàn bộ các phường Phú Cường, Phú Thọ, Chánh Nghĩa và một phần phường Hiệp Thành (thành phố Thủ Dầu Một), phường Chánh Mỹ"
+  },
+  {
+    "number": 88,
+    "name": "Phú Lợi",
+    "slug": "phuongphuloi",
+    "composition": "toàn bộ phường Phú Hòa, phường Phú Lợi và phần còn lại của phường Hiệp Thành (thành phố Thủ Dầu Một) sau khi sắp xếp theo quy định tại khoản 87 Điều này"
+  },
+  {
+    "number": 89,
+    "name": "Chánh Hiệp",
+    "slug": "phuongchanhhiep",
+    "composition": "toàn bộ phường Định Hòa, phường Tương Bình Hiệp, một phần phường Hiệp An và phần còn lại của phường Chánh Mỹ sau khi sắp xếp theo quy định tại khoản 87 Điều này"
+  },
+  {
+    "number": 90,
+    "name": "Bình Dương",
+    "slug": "phuongbinhduong",
+    "composition": "toàn bộ các phường Phú Mỹ (thành phố Thủ Dầu Một), Hòa Phú, Phú Tân và Phú Chánh"
+  },
+  {
+    "number": 91,
+    "name": "Hòa Lợi",
+    "slug": "phuonghoaloi",
+    "composition": "toàn bộ phường Tân Định (thành phố Bến Cát) và phường Hòa Lợi"
+  },
+  {
+    "number": 92,
+    "name": "Phú An",
+    "slug": "phuongphuan",
+    "composition": "toàn bộ phường Tân An, xã Phú An và phần còn lại của phường Hiệp An sau khi sắp xếp theo quy định tại khoản 89 Điều này"
+  },
+  {
+    "number": 93,
+    "name": "Tây Nam",
+    "slug": "phuongtaynam",
+    "composition": "toàn bộ phường An Tây và một phần xã Thanh Tuyền, xã An Lập"
+  },
+  {
+    "number": 94,
+    "name": "Long Nguyên",
+    "slug": "phuonglongnguyen",
+    "composition": "toàn bộ phường An Điền, xã Long Nguyên và một phần phường Mỹ Phước"
+  },
+  {
+    "number": 95,
+    "name": "Bến Cát",
+    "slug": "phuongbencat",
+    "composition": "toàn bộ xã Tân Hưng (huyện Bàu Bàng), xã Lai Hưng và phần còn lại của phường Mỹ Phước sau khi sắp xếp theo quy định tại khoản 94 Điều này"
+  },
+  {
+    "number": 96,
+    "name": "Chánh Phú Hòa",
+    "slug": "phuongchanhphuhoa",
+    "composition": "toàn bộ phường Chánh Phú Hòa và xã Hưng Hòa"
+  },
+  {
+    "number": 97,
+    "name": "Vĩnh Tân",
+    "slug": "phuongvinhtan",
+    "composition": "toàn bộ phường Vĩnh Tân và thị trấn Tân Bình"
+  },
+  {
+    "number": 98,
+    "name": "Bình Cơ",
+    "slug": "phuongbinhco",
+    "composition": "toàn bộ xã Bình Mỹ (huyện Bắc Tân Uyên) và phường Hội Nghĩa"
+  },
+  {
+    "number": 99,
+    "name": "Tân Uyên",
+    "slug": "phuongtanuyen",
+    "composition": "toàn bộ phường Uyên Hưng, xã Bạch Đằng, xã Tân Lập và một phần xã Tân Mỹ"
+  },
+  {
+    "number": 100,
+    "name": "Tân Hiệp",
+    "slug": "phuongtanhiep",
+    "composition": "toàn bộ phường Khánh Bình và phường Tân Hiệp"
+  },
+  {
+    "number": 101,
+    "name": "Tân Khánh",
+    "slug": "phuongtankhanh",
+    "composition": "toàn bộ các phường Thạnh Phước, Tân Phước Khánh, Tân Vĩnh Hiệp, xã Thạnh Hội và phần còn lại của phường Thái Hòa sau khi sắp xếp theo quy định tại khoản 81 Điều này"
+  },
+  {
+    "number": 102,
+    "name": "Vũng Tàu",
+    "slug": "phuongvungtau",
+    "composition": "toàn bộ Phường 1, Phường 2, Phường 3, Phường 4 và Phường 5 (thành phố Vũng Tàu), phường Thắng Nhì, phường Thắng Tam"
+  },
+  {
+    "number": 103,
+    "name": "Tam Thắng",
+    "slug": "phuongtamthang",
+    "composition": "toàn bộ Phường 7, Phường 8 và Phường 9 (thành phố Vũng Tàu), phường Nguyễn An Ninh"
+  },
+  {
+    "number": 104,
+    "name": "Rạch Dừa",
+    "slug": "phuongrachdua",
+    "composition": "toàn bộ Phường 10 (thành phố Vũng Tàu), phường Thắng Nhất và phường Rạch Dừa"
+  },
+  {
+    "number": 105,
+    "name": "Phước Thắng",
+    "slug": "phuongphuocthang",
+    "composition": "toàn bộ Phường 11 và Phường 12 (thành phố Vũng Tàu)"
+  },
+  {
+    "number": 106,
+    "name": "Long Hương",
+    "slug": "phuonglonghuong",
+    "composition": "toàn bộ xã Tân Hưng (thành phố Bà Rịa), phường Kim Dinh và phường Long Hương"
+  },
+  {
+    "number": 107,
+    "name": "Bà Rịa",
+    "slug": "phuongbaria",
+    "composition": "toàn bộ các phường Phước Trung, Phước Nguyên, Long Toàn và Phước Hưng"
+  },
+  {
+    "number": 108,
+    "name": "Tam Long",
+    "slug": "phuongtamlong",
+    "composition": "toàn bộ phường Long Tâm, xã Hòa Long và xã Long Phước"
+  },
+  {
+    "number": 109,
+    "name": "Tân Hải",
+    "slug": "phuongtanhai",
+    "composition": "toàn bộ phường Tân Hòa và phường Tân Hải"
+  },
+  {
+    "number": 110,
+    "name": "Tân Phước",
+    "slug": "phuongtanphuoc",
+    "composition": "toàn bộ phường Phước Hòa và phường Tân Phước"
+  },
+  {
+    "number": 111,
+    "name": "Phú Mỹ",
+    "slug": "phuongphumy",
+    "composition": "toàn bộ phường Phú Mỹ (thành phố Phú Mỹ) và phường Mỹ Xuân"
+  },
+  {
+    "number": 112,
+    "name": "Tân Thành",
+    "slug": "phuongtanthanh",
+    "composition": "toàn bộ phường Hắc Dịch và xã Sông Xoài"
+  }
+]

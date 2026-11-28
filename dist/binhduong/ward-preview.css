@@ -1,0 +1,23 @@
+.ward-preview-page .site-footer-local > * {
+  min-width: 0;
+}
+
+.ward-preview-page .site-footer-local .brand span {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.ward-preview-page .site-footer-local .brand {
+  max-width: 100%;
+}
+
+.ward-preview-page .site-footer-local .footer-label {
+  overflow-wrap: anywhere;
+}
+
+.ward-preview-page .bd-hero-photo .ward-hero-cover {
+  height: auto;
+  aspect-ratio: 1200 / 630;
+  object-fit: contain;
+}
