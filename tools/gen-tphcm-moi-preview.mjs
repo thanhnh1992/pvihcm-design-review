@@ -5,12 +5,15 @@ import { renderLocalProduct } from './local-product-preview.mjs';
 import { localProductArticles } from './data/local-product-articles.mjs';
 import { formatVnd, tndsVehicleClasses } from './data/tnds.mjs';
 import { GOOGLE_RATING } from './data/google-rating.mjs';
+import { localityForPath } from './locality-footer.mjs';
 
 const readData = name => JSON.parse(fs.readFileSync(new URL('./data/' + name + '.json', import.meta.url), 'utf8'));
 const wards = readData('tphcm-moi-wards');
 const offices = readData('don-vi-thanh-vien-pvi');
 const covers = readData('tphcm-moi-approved-covers');
 const productPhotoAlts = readData('tphcm-moi-product-photos');
+const localNotes = readData('tphcm-moi-local-notes');
+if (wards.some(ward => !localNotes[ward.slug])) throw Error('Thiếu nội dung theo địa bàn');
 const candidates = process.argv.includes('--review-covers')
   ? JSON.parse(fs.readFileSync(new URL('../../output/tphcm-moi-anh-that/real-sources.json', import.meta.url), 'utf8'))
   : {};
@@ -80,11 +83,60 @@ function write(path, html) {
   fs.mkdirSync(dir,{recursive:true});
   fs.writeFileSync(target,html);
 }
-function officeFor(ward) {
-  const [name,key] = ward.number >= 102 ? ['Vũng Tàu','vung-tau'] : ward.number >= 79 ? ['Đông Sài Gòn','dong-sai-gon'] : ['Thành Đô','thanh-do'];
+// Đối chiếu địa chỉ theo danh bạ Tổng Công ty Bảo hiểm PVI.
+const registeredOffices = {
+  phuongsaigon: [['Gia Định', 'gia-dinh'], ['Digital', 'digital'], ['Phía Nam', 'phia-nam']],
+  phuongtandinh: [['TP. Hồ Chí Minh', 'tp-ho-chi-minh'], ['Đồng Khởi', 'dong-khoi']],
+  phuongbanco: [['Thống Nhất', 'thong-nhat']],
+  phuongxomchieu: [['Nam Sài Gòn', 'nam-sai-gon']],
+  phuongthanhmytay: [['Thành Đô', 'thanh-do']],
+  phuongtansonhoa: [['Bến Thành', 'ben-thanh']],
+  phuongphuoclong: [['Thủ Đức', 'thu-duc']],
+  phuongthudaumot: [['Đông Sài Gòn', 'dong-sai-gon']],
+  phuongvungtau: [['Vũng Tàu', 'vung-tau']],
+};
+const southernCustomerOffice = {
+  key: 'cham-soc-khach-hang-phia-nam',
+  name: 'Văn phòng đại diện Chăm sóc khách hàng phía Nam của Bảo hiểm PVI',
+  address: 'Lầu 12, Tòa nhà Halo Building Premium, 36 Bùi Thị Xuân, Phường Bến Thành, Thành phố Hồ Chí Minh',
+  phone: '028 6290 9118',
+  purpose: 'cham-soc',
+  schemaType: 'Organization',
+};
+function directoryOffice([name, key]) {
   const office = offices.find(item => item.name === 'Bảo hiểm PVI ' + name);
-  if (!office?.address || !/^\d[\d. ]+$/.test(office.phone)) throw Error('Thiếu dữ liệu văn phòng: ' + name);
-  return { ...office, key };
+  if (!office?.address) throw Error('Thiếu dữ liệu văn phòng: ' + name);
+  return { ...office, key, phone: /^\d[\d. ]+$/.test(office.phone) ? office.phone : '' };
+}
+function officesFor(ward) {
+  const records = registeredOffices[ward.slug];
+  if (records) {
+    return records.map(record => {
+      const office = directoryOffice(record);
+      if (!office.address.toLocaleLowerCase('vi').includes(', phường ' + ward.name.toLocaleLowerCase('vi') + ',')) {
+        throw Error('Địa chỉ văn phòng lệch phường: ' + office.name);
+      }
+      return { ...office, inWard: true };
+    });
+  }
+  if (ward.slug === 'phuongbenthanh') return [{ ...southernCustomerOffice, inWard: true }];
+  if (ward.slug === 'phuongankhanh') {
+    const localPoint = localityForPath('/tin-tuc/mua-bao-hiem-pvi-thu-duc/');
+    return [{
+      key: 'diem-tu-van-an-khanh', name: 'Điểm tư vấn và tiếp nhận hồ sơ PVI Thành Đô tại An Khánh',
+      address: localPoint.unit.address, phone: '0938 072 236', inWard: true, purpose: 'tu-van', schemaType: 'LocalBusiness',
+    }];
+  }
+  const record = ward.number >= 102 ? ['Vũng Tàu','vung-tau']
+    : ward.number >= 79 ? ['Đông Sài Gòn','dong-sai-gon']
+    : ward.number >= 67 ? ['Thủ Đức','thu-duc']
+    : ['Thành Đô','thanh-do'];
+  return [{ ...directoryOffice(record), inWard: false }];
+}
+function officeDetails(office) {
+  const telephone = office.phone ? '<p><a class="bd-link" href="' + phone(office.phone) + '">Điện thoại ' +
+    esc(office.phone) + '</a></p>' : '';
+  return '<p><strong>' + esc(office.name) + '</strong></p><address>' + esc(office.address) + '</address>' + telephone;
 }
 const productPhotoSizes = '(max-width:620px) calc(100vw - 40px), (max-width:1248px) 48vw, 588px';
 const productPhotos = new Map();
@@ -157,7 +209,14 @@ for (const ward of wards) {
   const path = wardPath(ward);
   const title = 'Mua bảo hiểm PVI tại ' + name;
   const trail = breadcrumbs('Phường '+ward.name, path);
-  const office = officeFor(ward);
+  const [office, ...otherOffices] = officesFor(ward);
+  const officeLabel = office.purpose === 'cham-soc' ? 'Văn phòng chăm sóc khách hàng trong phường'
+    : office.purpose === 'tu-van' ? 'Điểm tư vấn trong phường'
+    : office.inWard ? 'Văn phòng PVI trong phường' : 'Văn phòng PVI tham khảo ở phường khác';
+  const officeContext = office.purpose === 'cham-soc'
+    ? 'Đây là đầu mối chăm sóc khách hàng. Để hỏi nơi mua hoặc nộp hồ sơ, hãy gọi trước.'
+    : office.inWard ? 'Địa chỉ này nằm trong ' + name + '. Nên gọi trước khi đến.'
+    : 'Chưa xác minh được văn phòng PVI ngay trong ' + name + '. Bạn có thể gọi để hỏi điểm tiếp nhận phù hợp.';
   const approved = approvedCover(ward.slug);
   if (publish && !approved) continue;
   const cover = approved || candidates[ward.slug];
@@ -168,11 +227,13 @@ for (const ward of wards) {
   const lead = 'Cá nhân và doanh nghiệp tại ' + name + ' có thể tra phí cho xe, kiểm tra bảo hiểm cho tài sản hoặc hỏi quyền lợi bảo hiểm con người trước khi mua.';
   const questions = [
     {question:'Giấy đăng ký xe còn ghi tên phường cũ thì khai thế nào?',answer:'Gửi thông tin đúng như giấy đăng ký để đối chiếu. Nếu địa chỉ hiện tại là '+name+', báo rõ địa chỉ đang dùng khi kiểm tra hồ sơ cấp đơn.'},
-    {question:'Mua bảo hiểm PVI tại '+name+' liên hệ ở đâu?',answer:'Gọi 0938 072 236 để được tư vấn. Văn phòng PVI tham khảo là '+office.name+' tại '+office.address+'. Nên gọi trước khi đến.'},
+    {question:'Mua bảo hiểm PVI tại '+name+' liên hệ ở đâu?',answer:'Gọi 0938 072 236 để được tư vấn. ' + officeContext + ' ' + officeLabel + ' là ' + office.name + ', tại ' + office.address + '.'},
     {question:'Cần thông tin gì để nhận báo phí?',answer:'Nêu sản phẩm, địa chỉ đối tượng bảo hiểm và ngày cần hiệu lực. Với ô tô, chuẩn bị số chỗ hoặc tải trọng và mục đích sử dụng. Với cơ sở kinh doanh, gửi công năng và danh mục tài sản.'},
   ];
-  const officeInfo = '<p><strong>' + esc(office.name) + '</strong></p><address>' + esc(office.address) + '</address><p><a class="bd-link" href="' +
-    phone(office.phone) + '">Điện thoại văn phòng ' + esc(office.phone) + '</a></p><p>Nên gọi trước khi đến. Nguồn: Danh bạ mạng lưới Bảo hiểm PVI.</p>';
+  const officeInfo = p(officeContext) + [office, ...otherOffices].map(officeDetails).join('') +
+    (office.purpose === 'tu-van'
+      ? '<p><a class="bd-link" href="/tin-tuc/mua-bao-hiem-pvi-thu-duc/#an-khanh">Xem ảnh nhận biết điểm tư vấn tại An Khánh</a></p>'
+      : p('Nguồn đối chiếu: Danh bạ mạng lưới Bảo hiểm PVI.'));
   const coverState = approved ? '' : '<p class="bd-source" data-draft-status>' +
     (cover ? 'Bản nháp · Ảnh chụp thật đang chờ duyệt' : 'Bản nháp · Chờ ảnh thật được duyệt') + '</p>';
   const head = (publish ? marker : preview) + (approved ? '' : '<meta name="local-cover-status" content="pending">');
@@ -188,12 +249,12 @@ for (const ward of wards) {
     localBreadcrumb(trail) + '<h1>' + esc(title) + '</h1>' + p(lead) +
     '<p><a class="bd-link" href="#danh-gia-khach-hang"><span aria-hidden="true">★</span> Đánh giá PVI Thành Đô</a></p>' + coverState +
     '<div class="bd-actions"><a class="bd-button" href="#san-pham">Xem sản phẩm bảo hiểm</a><a class="bd-button bd-secondary" href="#nhan-bao-phi">Nhận báo phí</a></div>' +
-    '<p class="bd-location"><strong>Văn phòng tham khảo</strong><br>' + esc(office.name) + '<br>' + esc(office.address) + '</p></div>' +
+    '<p class="bd-location"><strong>' + esc(officeLabel) + '</strong><br>' + esc(office.name) + '<br>' + esc(office.address) + '</p></div>' +
     coverHtml(cover) + '</div></section>';
   const main = hero + '<div class="bd-wrap bd-body">' + jump([['bieu-phi','Biểu phí'],['san-pham','Sản phẩm'],['cach-mua','Cách mua'],['dai-ly','Kiểm tra đại lý'],
     ['nhan-bao-phi','Nhận báo phí'],['su-co','Báo tổn thất'],['danh-gia-khach-hang','Đánh giá khách hàng'],['cau-hoi','Câu hỏi thường gặp'],['dia-chi-pvi','Địa chỉ PVI']], 'Nội dung trang') +
     section('bieu-phi','Biểu phí bảo hiểm PVI tại '+name,
-      '<div class="bd-local-intro" data-ward-membership>' + p(membership) +
+      '<div class="bd-local-intro" data-ward-membership>' + p(membership) + p(localNotes[ward.slug]) +
       p('Chính quyền phường mới chính thức hoạt động từ ngày 01/07/2025. Khi hỏi báo phí, ghi tên phường hiện tại và giữ địa chỉ trên giấy tờ để chuyên viên đối chiếu.') +
       p('Chọn sản phẩm bên dưới để tra phí hoặc nhận báo phí theo hồ sơ. Với bảo hiểm trách nhiệm, nêu hoạt động kinh doanh, địa điểm và hạn mức cần xem xét.') + '</div>') +
     section('san-pham','Danh mục sản phẩm tại '+name,jump(productGroups.map(([id,,group])=>[id,group]),'Nhóm sản phẩm'),'') +

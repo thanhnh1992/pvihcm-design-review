@@ -598,5 +598,391 @@
     ],
     "approved": true,
     "approvedOn": "2026-11-29"
+  },
+  "phuongbanco": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cho_ban_co-_ph%C6%B0%E1%BB%9Dng_2,_Qu%E1%BA%ADn_3,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Chợ Bàn Cờ, phường Bàn Cờ, TP.HCM",
+    "legacyLocation": "Phường 2, Quận 3 cũ",
+    "sha256": "5665fc6f657f41a8c600d3f529776638b2ce6b70e8f0a0cddc9f4887e9fe0fb1",
+    "stem": "ward-banco",
+    "caption": "Chợ Bàn Cờ, phường Bàn Cờ, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Chợ Bàn Cờ",
+    "ward": "Bàn Cờ",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Bàn Cờ",
+      "Xem nơi liên hệ và hồ sơ bảo hiểm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongthongtayhoi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_h%E1%BA%A1nh_th%C3%B4ng_t%C3%A2y,_%C4%91%C6%B0%E1%BB%9Dng_quang_trung,_G%C3%B2_v%E1%BA%A5p_tp_Hcm_vn_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Nhà thờ Hạnh Thông Tây trên đường Quang Trung, phường Thông Tây Hội, TP.HCM",
+    "legacyLocation": "Phường 11, quận Gò Vấp cũ",
+    "sha256": "519260ba6bea16e2c6b4f2c4d51080780e610ff6e14d1d464c21a5b452caed21",
+    "stem": "ward-thongtayhoi",
+    "caption": "Nhà thờ Hạnh Thông Tây trên đường Quang Trung, phường Thông Tây Hội, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Nhà thờ Hạnh Thông Tây trên đường Quang Trung",
+    "ward": "Thông Tây Hội",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Thông Tây Hội",
+      "Xem nơi liên hệ và hồ sơ bảo hiểm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongphuthohoa": {
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%8Ba_%C4%91%E1%BA%A1o_Ph%C3%BA_Th%E1%BB%8D_H%C3%B2a,_th%C3%A1ng_4_n%C4%83m_2021_(6).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Phương Huy",
+    "alt": "Khu di tích địa đạo Phú Thọ Hòa, phường Phú Thọ Hòa, TP.HCM",
+    "legacyLocation": "Phường Phú Thọ Hòa, quận Tân Phú cũ",
+    "sha256": "7c93950ac99a518d3d6c65ccf5a67e30f006a7ba9ad477501578809786ab2a60",
+    "stem": "ward-phuthohoa",
+    "caption": "Khu di tích địa đạo Phú Thọ Hòa, phường Phú Thọ Hòa, TP.HCM · ảnh năm 2021. Ảnh gốc: Phương Huy · Wikimedia Commons · CC BY-SA 4.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Khu di tích địa đạo Phú Thọ Hòa",
+    "ward": "Phú Thọ Hòa",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Phú Thọ Hòa",
+      "Xem nơi liên hệ và hồ sơ bảo hiểm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongbayhien": {
+    "source": "https://commons.wikimedia.org/wiki/File:ChuaGiacLam02.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "creator": "Phan Ba at vi.wikipedia",
+    "alt": "Chùa Giác Lâm trên đường Lạc Long Quân, phường Bảy Hiền, TP.HCM",
+    "legacyLocation": "Phường 10, quận Tân Bình cũ",
+    "sha256": "599d8cf2d43a299b110c21e6a8ace72e68fa94f0c9f0517d5e81066ddd99b993",
+    "stem": "ward-bayhien",
+    "caption": "Chùa Giác Lâm trên đường Lạc Long Quân, phường Bảy Hiền, TP.HCM. Ảnh gốc: Phan Ba at vi.wikipedia · Wikimedia Commons · Public domain. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Chùa Giác Lâm trên đường Lạc Long Quân",
+    "ward": "Bảy Hiền",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Bảy Hiền",
+      "Xem nơi liên hệ và hồ sơ bảo hiểm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongphuoclong": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_Ph%C6%B0%E1%BB%9Bc_B%C3%ACnh-Ph%C6%B0%E1%BB%9Bc_B%C3%ACnh,_Qu%E1%BA%ADn_9,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio_(2).jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Chợ Phước Bình, phường Phước Long, TP.HCM",
+    "legacyLocation": "Phường Phước Bình, Quận 9 cũ",
+    "sha256": "92c72d589599a738bc1bbc4ec3e1929737b56193f55d0f6e7b32c592c29f90a9",
+    "stem": "ward-phuoclong",
+    "caption": "Chợ Phước Bình, phường Phước Long, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Chợ Phước Bình",
+    "ward": "Phước Long",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Phước Long",
+      "Xem nơi liên hệ và hồ sơ bảo hiểm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongdonghoa": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ga_B%E1%BA%BFn_xe_Su%E1%BB%91i_Ti%C3%AAn_(52478).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Lý Kiến Quốc",
+    "alt": "Ga Bến xe Suối Tiên của tuyến metro số 1, phường Đông Hòa, TP.HCM",
+    "legacyLocation": "Phường Bình Thắng, TP. Dĩ An cũ",
+    "sha256": "434c7f769fc3a8044f26f6a88dd4b85fa32ecce54975afef3eb3482e5c20689a",
+    "stem": "ward-donghoa",
+    "caption": "Ga Bến xe Suối Tiên của tuyến metro số 1, phường Đông Hòa, TP.HCM. Ảnh gốc: Lý Kiến Quốc · Wikimedia Commons · CC BY-SA 4.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Ga Bến xe Suối Tiên của tuyến metro số 1",
+    "ward": "Đông Hòa",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Đông Hòa",
+      "Xem nơi liên hệ và hồ sơ bảo hiểm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongphuloi": {
+    "source": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_v%C3%A0o_Nh%C3%A0_t%C3%B9_Ph%C3%BA_L%E1%BB%A3i.JPG",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "creator": "Phương Huy ( thảo luận )",
+    "alt": "Cổng vào khu di tích Nhà tù Phú Lợi, phường Phú Lợi, TP.HCM",
+    "legacyLocation": "Phường Phú Lợi, TP. Thủ Dầu Một cũ",
+    "sha256": "3c7c99d2ab93acde0eacdf2453854f6530aab30469b8fdb12747a33161a3f04f",
+    "stem": "ward-phuloi",
+    "caption": "Cổng vào khu di tích Nhà tù Phú Lợi, phường Phú Lợi, TP.HCM. Ảnh gốc: Phương Huy ( thảo luận ) · Wikimedia Commons · Public domain. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Cổng vào khu di tích Nhà tù Phú Lợi",
+    "ward": "Phú Lợi",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Phú Lợi",
+      "Xem nơi liên hệ và hồ sơ bảo hiểm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongthuangiao": {
+    "source": "https://commons.wikimedia.org/wiki/File:250624_Qu%E1%BB%91c_L%E1%BB%99_13,_Thu%E1%BA%ADn_Giao,_Thu%E1%BA%ADn_An,_B%C3%ACnh_D%C6%B0%C6%A1ng_(6).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "creator": "Xuanphuocle",
+    "alt": "Quốc lộ 13 qua khu vực Thuận Giao, phường Thuận Giao, TP.HCM",
+    "legacyLocation": "Phường Thuận Giao, TP. Thuận An cũ",
+    "sha256": "34862aa513b0d55af7864c753b57c4aff0fdd5beaae94b7120462464423f63f4",
+    "stem": "ward-thuangiao",
+    "caption": "Quốc lộ 13 qua khu vực Thuận Giao, phường Thuận Giao, TP.HCM · ảnh năm 2024. Ảnh gốc: Xuanphuocle · Wikimedia Commons · CC0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Quốc lộ 13 qua khu vực Thuận Giao",
+    "ward": "Thuận Giao",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Thuận Giao",
+      "Chuẩn bị hồ sơ xe, kho và hàng hóa"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongvinhtan": {
+    "source": "https://commons.wikimedia.org/wiki/File:V%C4%A9nh_T%C3%A2n,_T%C3%A2n_Uy%C3%AAn,_B%C3%ACnh_D%C6%B0%C6%A1ng,_Vi%E1%BB%87t_Nam.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "creator": "TuanUt",
+    "alt": "Cảnh khu vực Vĩnh Tân, phường Vĩnh Tân, TP.HCM",
+    "legacyLocation": "Phường Vĩnh Tân, TP. Tân Uyên cũ",
+    "sha256": "5bd735362215d692fb88fe945ff0eeb607a708388be9d1dc63210a62ab74596b",
+    "stem": "ward-vinhtan",
+    "caption": "Cảnh khu vực Vĩnh Tân, phường Vĩnh Tân, TP.HCM · ảnh năm 2011. Ảnh gốc: TuanUt · Wikimedia Commons · CC BY-SA 3.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Cảnh khu vực Vĩnh Tân",
+    "ward": "Vĩnh Tân",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Vĩnh Tân",
+      "Chuẩn bị hồ sơ xe, kho và hàng hóa"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongrachdua": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ba_muoi_thang_tu,_rach_dua,_V%C5%A9ng_T%C3%A0u,_B%C3%A0_R%E1%BB%8Ba_-_V%C5%A9ng_T%C3%A0u,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Đường 30 Tháng 4 đoạn qua Rạch Dừa, phường Rạch Dừa, TP.HCM",
+    "legacyLocation": "Phường Rạch Dừa, TP. Vũng Tàu cũ",
+    "sha256": "38e01b2811cba0e0d6fcdc0b3c9dda20d7ee67e477917bdd525df716f29070c6",
+    "stem": "ward-rachdua",
+    "caption": "Đường 30 Tháng 4 đoạn qua Rạch Dừa, phường Rạch Dừa, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Đường 30 Tháng 4 đoạn qua Rạch Dừa",
+    "ward": "Rạch Dừa",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Rạch Dừa",
+      "Chuẩn bị hồ sơ xe, kho và hàng hóa"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuonglonghuong": {
+    "source": "https://commons.wikimedia.org/wiki/File:N%C3%BAi_Dinh_B%C3%A0_R%E1%BB%8Ba_(nh%C3%ACn_t%E1%BB%AB_b%E1%BB%9D_s%C3%B4ng_Long_H%C6%B0%C6%A1ng)_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "VCTBR",
+    "alt": "Góc nhìn về phía Núi Dinh từ bờ sông Long Hương, phường Long Hương, TP.HCM",
+    "legacyLocation": "Khu vực Long Hương, TP. Bà Rịa cũ",
+    "sha256": "c14dbeec8a10fa1da7c66e5dcbf6269ecfb55db6b025e393020eaa342b8fa352",
+    "stem": "ward-longhuong",
+    "caption": "Góc nhìn về phía Núi Dinh từ bờ sông Long Hương, phường Long Hương, TP.HCM. Ảnh gốc: VCTBR · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Góc nhìn về phía Núi Dinh từ bờ sông Long Hương",
+    "ward": "Long Hương",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Long Hương",
+      "Xem nơi liên hệ và hồ sơ bảo hiểm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongtanphuoc": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ng%C3%A3_ba_quoc_lo_51_va_duong_Khu_cong_cong_cai_mep,Tan_phuoc,_ba_ria_vung_tau_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Nút giao Quốc lộ 51 và đường vào khu Cái Mép, phường Tân Phước, TP.HCM",
+    "legacyLocation": "Phường Tân Phước, TP. Phú Mỹ cũ",
+    "sha256": "3d545f720f0e2465dcfc14479c1ab0a59f183eb6a3cec4ab1b82819ed9f07af2",
+    "stem": "ward-tanphuoc",
+    "caption": "Nút giao Quốc lộ 51 và đường vào khu Cái Mép, phường Tân Phước, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Nút giao Quốc lộ 51 và đường vào khu Cái Mép",
+    "ward": "Tân Phước",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Tân Phước",
+      "Chuẩn bị hồ sơ xe, kho và hàng hóa"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongbinhduong": {
+    "source": "https://commons.wikimedia.org/wiki/File:Binh_Duong_Province_Administration_Center.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "creator": "Nhoxleminhtien",
+    "alt": "Tòa tháp Trung tâm Hành chính ở thành phố mới Bình Dương, phường Bình Dương, TP.HCM",
+    "legacyLocation": "Phường Hòa Phú, TP. Thủ Dầu Một cũ",
+    "sha256": "20fb76e24a21a6b05aa2a78b67116afba4fdc286fbe251f926e903019301b8fd",
+    "stem": "ward-binhduong",
+    "caption": "Tòa tháp Trung tâm Hành chính ở thành phố mới Bình Dương, phường Bình Dương, TP.HCM · ảnh năm 2019. Ảnh gốc: Nhoxleminhtien · Wikimedia Commons · CC BY 4.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Tòa tháp Trung tâm Hành chính ở thành phố mới Bình Dương",
+    "ward": "Bình Dương",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Bình Dương",
+      "Xem nơi liên hệ và hồ sơ bảo hiểm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongbinhhoa": {
+    "source": "https://commons.wikimedia.org/wiki/File:250624_Qu%E1%BB%91c_L%E1%BB%99_13,_B%C3%ACnh_H%C3%B2a,_Thu%E1%BA%ADn_An,_B%C3%ACnh_D%C6%B0%C6%A1ng_(2).jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "creator": "Xuanphuocle",
+    "alt": "Quốc lộ 13 qua khu vực Bình Hòa, phường Bình Hòa, TP.HCM",
+    "legacyLocation": "Phường Bình Hòa, TP. Thuận An cũ",
+    "sha256": "9b90f4154c9f5862ccfe365b328e248586385e89da11f28b6e43cde469b921b6",
+    "stem": "ward-binhhoa",
+    "caption": "Quốc lộ 13 qua khu vực Bình Hòa, phường Bình Hòa, TP.HCM · ảnh năm 2024. Ảnh gốc: Xuanphuocle · Wikimedia Commons · CC0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Quốc lộ 13 qua khu vực Bình Hòa",
+    "ward": "Bình Hòa",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Bình Hòa",
+      "Chuẩn bị hồ sơ xe, kho và hàng hóa"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongthuanan": {
+    "source": "https://commons.wikimedia.org/wiki/File:250624_Qu%E1%BB%91c_L%E1%BB%99_13,_H%C6%B0ng_%C4%90%E1%BB%8Bnh,_Thu%E1%BA%ADn_An,_B%C3%ACnh_D%C6%B0%C6%A1ng.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "creator": "Xuanphuocle",
+    "alt": "Quốc lộ 13 qua khu vực Hưng Định, phường Thuận An, TP.HCM",
+    "legacyLocation": "Phường Hưng Định, TP. Thuận An cũ",
+    "sha256": "3e4ac1ea44114762b3ae2e7262298c2dfa74ab8d2f1dc6493d8b98d3d15f3ff7",
+    "stem": "ward-thuanan",
+    "caption": "Quốc lộ 13 qua khu vực Hưng Định, phường Thuận An, TP.HCM · ảnh năm 2024. Ảnh gốc: Xuanphuocle · Wikimedia Commons · CC0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Quốc lộ 13 qua khu vực Hưng Định",
+    "ward": "Thuận An",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Thuận An",
+      "Chuẩn bị hồ sơ xe, kho và hàng hóa"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongphulam": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cho_Phu_Lam_,_duong_ba_hom,_phuong_13,_Qu%E1%BA%ADn_6,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Chợ Phú Lâm trên đường Bà Hom, phường Phú Lâm, TP.HCM",
+    "legacyLocation": "Phường 13, Quận 6 cũ",
+    "sha256": "ae9521454dfa9ba9e61fb9ea47356ae6eedcd7b889f55e80addc6b848926ffd7",
+    "stem": "ward-phulam",
+    "caption": "Chợ Phú Lâm trên đường Bà Hom, phường Phú Lâm, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Chợ Phú Lâm trên đường Bà Hom",
+    "ward": "Phú Lâm",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Phú Lâm",
+      "Xem nơi liên hệ và hồ sơ bảo hiểm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongannhon": {
+    "source": "https://commons.wikimedia.org/wiki/File:Quang_c%E1%BA%A3nh_Mi%E1%BA%BFu_N%E1%BB%95i.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "creator": "Hoangvantoanajc",
+    "alt": "Miếu Nổi trên sông Vàm Thuật, phường An Nhơn, TP.HCM",
+    "legacyLocation": "Phường 5, quận Gò Vấp cũ",
+    "sha256": "cf57991b39996f3d5ca02953217de228b973f8e79281cf06c086c3ca78db840d",
+    "stem": "ward-annhon",
+    "caption": "Miếu Nổi trên sông Vàm Thuật, phường An Nhơn, TP.HCM · ảnh năm 2010. Ảnh gốc: Hoangvantoanajc · Wikimedia Commons · CC BY-SA 3.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Miếu Nổi trên sông Vàm Thuật",
+    "ward": "An Nhơn",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường An Nhơn",
+      "Xem nơi liên hệ và hồ sơ bảo hiểm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuonggovap": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nguyen_Oanh_Va_nguyen_Van_luong,Phuong_17,_go_Vap_,hcmvn_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Giao lộ Nguyễn Oanh và Nguyễn Văn Lượng, phường Gò Vấp, TP.HCM",
+    "legacyLocation": "Phường 17, quận Gò Vấp cũ",
+    "sha256": "54f8fd72abbfffbf9ef792bbef4fe1757ee42d2b726be1de1442acbb0970124b",
+    "stem": "ward-govap",
+    "caption": "Giao lộ Nguyễn Oanh và Nguyễn Văn Lượng, phường Gò Vấp, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "place": "Giao lộ Nguyễn Oanh và Nguyễn Văn Lượng",
+    "ward": "Gò Vấp",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Gò Vấp",
+      "Xem nơi liên hệ và hồ sơ bảo hiểm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongbinhtien": {
+    "source": "https://kartaview.org/map/@10.745803,106.648644,18z",
+    "sourceEvidence": "https://nominatim.openstreetmap.org/ui/reverse.html?lat=10.745803&lon=106.648644&zoom=18",
+    "captureCoordinateSource": "KartaView photo 1387072861",
+    "captureCoordinates": [
+      10.745803,
+      106.648644
+    ],
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creator": "© Grab and KartaView Contributors",
+    "alt": "Đường Mai Xuân Thưởng, khu phố 5, phường Bình Tiên, TP.HCM",
+    "legacyLocation": "Quận 6 cũ",
+    "sha256": "5d2858a05dc429b75fdcd0d651e8b0ad05f8e9b95fec2567ab989be3cc425bb4",
+    "stem": "ward-binhtien",
+    "place": "Đường Mai Xuân Thưởng, khu phố 5",
+    "ward": "Bình Tiên",
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "caption": "Đường Mai Xuân Thưởng, khu phố 5, phường Bình Tiên, TP.HCM · ảnh đường phố năm 2019. Ảnh gốc: © Grab and KartaView Contributors · CC BY-SA 4.0. Đã cắt từ ảnh 360° và thêm đồ họa. Chủ sở hữu phần trình bày: PVIHCM (pvihcm.com).",
+    "banner": [
+      "Đối chiếu địa chỉ tại phường Bình Tiên",
+      "Chuẩn bị hồ sơ cho xe và cửa hàng"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
   }
 }

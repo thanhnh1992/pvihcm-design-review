@@ -39,7 +39,7 @@ export function localPageSchema({ path, title, description, trail, area, office,
     },
     { '@type': 'Place', '@id': areaId, name: area.name },
     {
-      '@type': 'InsuranceAgency', '@id': officeId, name: office.name,
+      '@type': office.schemaType || 'InsuranceAgency', '@id': officeId, name: office.name,
       address: { '@type': 'PostalAddress', streetAddress: office.address, addressCountry: 'VN' },
       parentOrganization: ref(insurerId),
       ...(office.phone ? { telephone: '+84' + office.phone.replace(/\D/g, '').replace(/^0/, '') } : {}),
@@ -49,6 +49,7 @@ export function localPageSchema({ path, title, description, trail, area, office,
   if (photo) graph.push({
     '@type': 'ImageObject', '@id': imageId, contentUrl: absolute('/assets/' + photo.stem + '.webp'),
     width: 1200, height: 630, name: photo.alt, caption: photo.caption, creditText: photo.creator,
+    ...(photo.place ? { contentLocation: { '@type': 'Place', name: photo.place, containedInPlace: ref(areaId) } } : {}),
   });
   if (serviceType) graph.push({
     '@type': 'Service', '@id': mainId, url, name: title, description, serviceType,

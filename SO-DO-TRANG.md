@@ -87,6 +87,10 @@ Tầng 3  BÀI HỖ TRỢ (nếu có)      bài viết bổ trợ cho đúng 1 t
 - Trang TP.HCM dẫn xuống `/tphcm/sanpham/` và 10 trang sản phẩm tương ứng với nhánh Bình Dương. Các trang sản phẩm nối ngang và dẫn lên trang TP.HCM, danh mục.
 - Mục quận, huyện cũ dẫn xuống 22 bài khu vực đang có trong `/tin-tuc/`. Quận 2, Quận 9 và quận Thủ Đức cũ dùng chung bài Thủ Đức. Giữ URL, breadcrumb và canonical của các bài hiện có.
 
+**`/tphcmmoi/` TP. Hồ Chí Minh mới** (sinh bằng `node tools/gen-tphcm-moi-preview.mjs --publish`).
+- Ô **TP. Hồ Chí Minh mới** nằm ngay sau **TP. Hồ Chí Minh** trong nhóm Đông Nam Bộ của `/gioi-thieu/#dia-ban`. Danh sách gồm 112 phường hình thành theo Nghị quyết 1685.
+- Trang phường dùng URL cấp gốc do chủ site duyệt, ví dụ `/phuongsaigon/`. Mỗi trang phường có đúng một trang cha là `/tphcmmoi/`. Chỉ mở liên kết đến trang có ảnh thật đã duyệt.
+
 **Trang đơn vị** (con trực tiếp của trang chủ): `/gioi-thieu/` · `/huong-dan/` · `/tai-nan-doanh-nghiep/` · `/chinh-sach-bao-ve-du-lieu-ca-nhan/`
 
 ## 4. Thêm trang mới: làm đúng thứ tự
