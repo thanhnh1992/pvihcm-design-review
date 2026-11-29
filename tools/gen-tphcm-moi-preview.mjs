@@ -21,6 +21,7 @@ const root = '/tphcmmoi/';
 const label = 'TP. Hồ Chí Minh mới';
 const baseTrail = [['Trang chủ', '/'], [label, root]];
 const publish = process.argv.includes('--publish');
+const publishedTnds = new Set(['phuongsaigon']);
 if (publish && Object.keys(candidates).length) throw Error('Bản xuất bản không nhận ảnh đang chờ duyệt');
 if (publish && !Object.keys(covers).length) throw Error('Chưa có ảnh được duyệt');
 const marker = '<meta data-internal-links-only name="ward-preview" content="' + !publish + '">';
@@ -155,11 +156,11 @@ for (const [, , , products] of productGroups) {
       '" loading="lazy" decoding="async"></div>');
   }
 }
-function productCards(path, ward) {
+function productCards(path, ward, hasTndsDetail) {
   return productGroups.map(([id,icon,name,products]) =>
     '<section class="bd-group" aria-labelledby="' + id + '"><h2 id="' + id + '"><span aria-hidden="true">' + icon + '</span> ' + esc(name) +
     '</h2>' + (id === 'xe' ? feesBox : '') + '<ul>' + products.map(([key,title,href,summary,actionUrl,action]) => {
-      const detail = href.startsWith('/') ? href : publish ? '/san-pham/bao-hiem-bat-buoc/' : path + href;
+      const detail = href.startsWith('/') ? href : hasTndsDetail ? path + href : '/san-pham/bao-hiem-bat-buoc/';
       const text = title + ' tại ' + ward;
       return '<li class="bd-product">' + productPhotos.get(key) + '<div class="bd-product-copy"><h3><a class="bd-product-title" href="' + detail + '">' + esc(text) +
         '</a></h3>' + p(summary) + '<div class="bd-product-links"><a class="bd-product-primary" href="' + (actionUrl || '#nhan-bao-phi') +
@@ -258,7 +259,7 @@ for (const ward of wards) {
       p('Chính quyền phường mới chính thức hoạt động từ ngày 01/07/2025. Khi hỏi báo phí, ghi tên phường hiện tại và giữ địa chỉ trên giấy tờ để chuyên viên đối chiếu.') +
       p('Chọn sản phẩm bên dưới để tra phí hoặc nhận báo phí theo hồ sơ. Với bảo hiểm trách nhiệm, nêu hoạt động kinh doanh, địa điểm và hạn mức cần xem xét.') + '</div>') +
     section('san-pham','Danh mục sản phẩm tại '+name,jump(productGroups.map(([id,,group])=>[id,group]),'Nhóm sản phẩm'),'') +
-    productCards(path,name) +
+    productCards(path,name,!publish || publishedTnds.has(ward.slug)) +
     section('cach-mua','Ba bước mua bảo hiểm tại '+name,'<ol><li>Chọn sản phẩm, khai đối tượng cần bảo hiểm và ngày muốn bắt đầu.</li><li>Soát phí, phạm vi, loại trừ và mức khấu trừ nếu có.</li><li>Đối chiếu đơn vị cấp và thông tin trên chứng từ trước khi thanh toán. Lưu giấy chứng nhận sau khi phát hành.</li></ol>') +
     section('dai-ly','Kiểm tra đại lý bảo hiểm',p('Xác nhận người tư vấn được phân phối sản phẩm PVI bạn định mua. Soát đơn vị cấp, phạm vi và thông tin thanh toán trên báo phí trước khi chuyển tiền.')) +
     '<section class="bd-section bd-quote" aria-labelledby="nhan-bao-phi"><div><h2 id="nhan-bao-phi">Nhận báo phí và tư vấn</h2>' + p(questions[2].answer) + '</div><div class="bd-actions bd-quote-actions">' + consult + '</div></section>' +
@@ -271,18 +272,19 @@ for (const ward of wards) {
     section('dia-ban-phuong','Địa bàn '+name,'<p><a class="bd-link" href="#bieu-phi">Xem thông tin sắp xếp '+esc(name)+'</a></p><p><a class="bd-link" href="'+root+'">Xem đủ 112 phường TP. Hồ Chí Minh mới</a></p>','bd-industrial') + '</div></div>';
   write(path,page({...common,path,title,description:desc,image:cover ? '/assets/'+cover.stem+'.webp' : null,main,
     head:head+imageHead+localPageSchema({path,title,description:desc,trail,area,office,photo:cover,questions})}));
-  if (publish) continue;
+  if (publish && !publishedTnds.has(ward.slug)) continue;
   const [,productName,,productSummary] = productGroups[0][3][0];
   const product = ['tndsoto',productName,productSummary,'/san-pham/bao-hiem-bat-buoc/'];
   const article = {
     ...tn, lead:'Chủ xe tại '+name+' có thể tra phí TNDS theo loại xe, số chỗ hoặc tải trọng và mục đích sử dụng.',
-    scope:[tn.scope[0],membership],
+    scope:[tn.scope[0],membership,localNotes[ward.slug]],
     questions:[tn.questions[0],[questions[0].question,questions[0].answer],tn.questions[2]],
     sources:[...tn.sources,'Nghị quyết 1685/NQ-UBTVQH15, khoản '+ward.number+' Điều 1.'],
   };
   write(path+'tndsoto/',renderLocalProduct({
     article, product, profile:{name}, route:path, catalog:path+'#san-pham', common, officeInfo, area, office,
-    trail, preview:preview+'<meta name="local-cover-status" content="pending">', photo:null,
+    trail, preview:publish ? marker : preview,
+    photo:{stem:'ward-product-tndsoto',alt:productPhotoAlts.tndsoto,caption:'Ảnh minh họa bảo hiểm TNDS ô tô · PVIHCM'},
     related:[['Bảo hiểm vật chất xe ô tô tại '+name,'/san-pham/bao-hiem-vat-chat-xe/']],
   }));
 }

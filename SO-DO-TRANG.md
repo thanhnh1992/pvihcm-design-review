@@ -90,6 +90,7 @@ Tầng 3  BÀI HỖ TRỢ (nếu có)      bài viết bổ trợ cho đúng 1 t
 **`/tphcmmoi/` TP. Hồ Chí Minh mới** (sinh bằng `node tools/gen-tphcm-moi-preview.mjs --publish`).
 - Ô **TP. Hồ Chí Minh mới** nằm ngay sau **TP. Hồ Chí Minh** trong nhóm Đông Nam Bộ của `/gioi-thieu/#dia-ban`. Danh sách gồm 112 phường hình thành theo Nghị quyết 1685.
 - Trang phường dùng URL cấp gốc do chủ site duyệt, ví dụ `/phuongsaigon/`. Mỗi trang phường có đúng một trang cha là `/tphcmmoi/`. Chỉ mở liên kết đến trang có ảnh thật đã duyệt.
+- Bài TNDS của phường Sài Gòn nằm ở `/phuongsaigon/tndsoto/`, nối lên trang phường và công cụ tra phí nội bộ.
 
 **Trang đơn vị** (con trực tiếp của trang chủ): `/gioi-thieu/` · `/huong-dan/` · `/tai-nan-doanh-nghiep/` · `/chinh-sach-bao-ve-du-lieu-ca-nhan/`
 
