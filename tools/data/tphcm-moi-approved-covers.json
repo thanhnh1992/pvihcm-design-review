@@ -258,5 +258,345 @@
     "caption": "Chợ Bà Rịa tại khu vực Phước Trung, phường Bà Rịa, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
     "approved": true,
     "approvedOn": "2026-11-29"
+  },
+  "phuongxomchieu": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_X%C3%B3m_Chi%E1%BA%BFu.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "creator": "Akira2112",
+    "alt": "Nhà thờ Xóm Chiếu tại khu vực Tôn Thất Thuyết, phường Xóm Chiếu, TP.HCM",
+    "legacyLocation": "Phường 16, Quận 4 cũ",
+    "sha256": "37d37df07e5c3026ae36875c37e5946bdffba1ea39f2b381e8245c382f5488dd",
+    "stem": "ward-xomchieu",
+    "caption": "Nhà thờ Xóm Chiếu tại khu vực Tôn Thất Thuyết, phường Xóm Chiếu, TP.HCM · ảnh năm 2025. Ảnh gốc: Akira2112 · Wikimedia Commons · CC BY 4.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa chỉ từ Quận 4 cũ",
+      "Tra phí xe và bảo hiểm cơ sở kinh doanh"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongkhanhhoi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_Th%E1%BB%9D_V%E1%BB%89nh_H%E1%BB%99i,_B%E1%BA%BFn_V%C3%A2n_%C4%90%E1%BB%93n_q4,_tp_hcm_vn_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Nhà thờ Vĩnh Hội trên đường Bến Vân Đồn, phường Khánh Hội, TP.HCM",
+    "legacyLocation": "158 Bến Vân Đồn, phường Khánh Hội hiện nay",
+    "sha256": "f0aa6808296bf03b5777f84b60c6ad9e0773f2999c289da2bbec4c0f4ec163a5",
+    "stem": "ward-khanhhoi",
+    "caption": "Nhà thờ Vĩnh Hội trên đường Bến Vân Đồn, phường Khánh Hội, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa chỉ ở Khánh Hội",
+      "Xem hồ sơ xe và bảo hiểm trách nhiệm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongvinhhoi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cau_Nguyen_Van_Cu-ph%C6%B0%E1%BB%9Dng_1,_Qu%E1%BA%ADn_4,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Góc nhìn cầu Nguyễn Văn Cừ từ bờ Quận 4 cũ, phường Vĩnh Hội, TP.HCM",
+    "legacyLocation": "Phường 1, Quận 4 cũ",
+    "sha256": "1c0e7e0a1ff25af449197dda59296580e20ef737b324afa83e0476e43d721cc7",
+    "stem": "ward-vinhhoi",
+    "caption": "Góc nhìn cầu Nguyễn Văn Cừ từ bờ Quận 4 cũ, phường Vĩnh Hội, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Tra tên phường hiện tại của địa chỉ cũ",
+      "Chọn bảo hiểm cho ô tô và tài sản"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongphudinh": {
+    "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%BFn_B%C3%ACnh_%C4%90%C3%B4ng-ph%C6%B0%E1%BB%9Dng_14,_Qu%E1%BA%ADn_8,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Bến Bình Đông dọc kênh Tàu Hủ, phường Phú Định, TP.HCM",
+    "legacyLocation": "Phường 14, Quận 8 cũ",
+    "sha256": "ed114d6aac0d79f4c082e39bcb510ff0bd7e877b44eac955e8b833848d2a93c3",
+    "stem": "ward-phudinh",
+    "caption": "Bến Bình Đông dọc kênh Tàu Hủ, phường Phú Định, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa bàn phường Phú Định",
+      "Xem thông tin cần khai cho hàng hóa và xe"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongphuthuan": {
+    "source": "https://commons.wikimedia.org/wiki/File:Can_ho_ever_rich_2,_duong_Dao_tri,Ph%C3%BA_Thu%E1%BA%ADn,_Qu%E1%BA%ADn_7,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Các tòa nhà trên đường Đào Trí, phường Phú Thuận, TP.HCM",
+    "legacyLocation": "Phường Phú Thuận, Quận 7 cũ",
+    "sha256": "7db81235ddad2fac59b72f48b756a6f55ba9c4e7e98d3c9d27142cc1e1176901",
+    "stem": "ward-phuthuan",
+    "caption": "Các tòa nhà trên đường Đào Trí, phường Phú Thuận, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa chỉ tại Phú Thuận",
+      "Xem bảo hiểm xe và tài sản cần kê khai"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongtanthuan": {
+    "source": "https://commons.wikimedia.org/wiki/File:Huynh_tan_phat_street,_ward_tan_thuan_dong,_district_7,_hcm_city_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Đường Huỳnh Tấn Phát đoạn Tân Thuận Đông, phường Tân Thuận, TP.HCM",
+    "legacyLocation": "Phường Tân Thuận Đông, Quận 7 cũ",
+    "sha256": "219980200da9520200301c6d39c8b9d30b5d453af405e665d3056750f5123665",
+    "stem": "ward-tanthuan",
+    "caption": "Đường Huỳnh Tấn Phát đoạn Tân Thuận Đông, phường Tân Thuận, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Tra địa chỉ cũ ở khu Tân Thuận",
+      "Chuẩn bị hồ sơ báo phí xe và hàng hóa"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongtanhung": {
+    "source": "https://commons.wikimedia.org/wiki/File:Trung_tan_thuong_mai_SCVivo_,_phuong_Tan_phong_,_quan_7,_tp_hcm_vn_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Trung tâm thương mại SC VivoCity trên đường Nguyễn Văn Linh, phường Tân Hưng, TP.HCM",
+    "legacyLocation": "Phường Tân Phong, Quận 7 cũ",
+    "sha256": "c60f355dc97524d7044a81fb0bc6f309ef22e9e6291c06032a165241b85b0b70",
+    "stem": "ward-tanhung",
+    "caption": "Trung tâm thương mại SC VivoCity trên đường Nguyễn Văn Linh, phường Tân Hưng, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa bàn Tân Hưng",
+      "Xem bảo hiểm cơ sở kinh doanh và ô tô"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongtanmy": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_ban_nguyet_,Tanphu,_quan_7,_phumyhung,Vietnam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Hồ Bán Nguyệt trong khu Phú Mỹ Hưng, phường Tân Mỹ, TP.HCM",
+    "legacyLocation": "Phường Tân Phú, Quận 7 cũ",
+    "sha256": "a04e745b25d447538dbe711263c1112457d98f6a63f3efbfeb89b9c2d41a362d",
+    "stem": "ward-tanmy",
+    "caption": "Hồ Bán Nguyệt trong khu Phú Mỹ Hưng, phường Tân Mỹ, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa chỉ tại khu Tân Mỹ",
+      "Xem bảo hiểm tài sản và trách nhiệm"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuonghoahung": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nha_tho_-Cach_mang_Thang_tam-ph%C6%B0%E1%BB%9Dng_15,_Qu%E1%BA%ADn_10,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Nhà thờ trên đường Cách Mạng Tháng Tám, phường Hòa Hưng, TP.HCM",
+    "legacyLocation": "Phường 15, Quận 10 cũ",
+    "sha256": "ce6c6242b8793c73c8bc152ca8059810832cc909f3bc178cc7e98c15aae27445",
+    "stem": "ward-hoahung",
+    "caption": "Nhà thờ trên đường Cách Mạng Tháng Tám, phường Hòa Hưng, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Kiểm tra tên phường trên hồ sơ",
+      "Tra phí TNDS và chọn quyền lợi vật chất xe"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongdienhong": {
+    "source": "https://commons.wikimedia.org/wiki/File:Trung_Tam_The_Duc_the_Thao_Thong_Nhat,phuong_6,_q10,_tphcmvn_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Trung tâm thể dục thể thao Thống Nhất, phường Diên Hồng, TP.HCM",
+    "legacyLocation": "Phường 6, Quận 10 cũ",
+    "sha256": "324fc4cb8976ea16f17c282630211eb9443bbb23ef92a67194abfd927bee3fc9",
+    "stem": "ward-dienhong",
+    "caption": "Trung tâm thể dục thể thao Thống Nhất, phường Diên Hồng, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa bàn phường Diên Hồng",
+      "Xem biểu phí ô tô và cháy nổ"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongvuonlai": {
+    "source": "https://commons.wikimedia.org/wiki/File:20180413_190400Saigon_Hotpot_Night_Food_Tour_Ho_Thi_Ky_Flower_Market.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "creator": "choi kwangmo",
+    "alt": "Quầy ẩm thực tại khu chợ Hồ Thị Kỷ, phường Vườn Lài, TP.HCM",
+    "legacyLocation": "Phường 1, Quận 10 cũ",
+    "sha256": "6cd42f41b6d238b51acbc2d6021c4903da6d3978a4d5245f74db099eeef671c4",
+    "stem": "ward-vuonlai",
+    "caption": "Quầy ẩm thực tại khu chợ Hồ Thị Kỷ, phường Vườn Lài, TP.HCM · ảnh năm 2018. Ảnh gốc: choi kwangmo · Wikimedia Commons · CC0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Tra địa chỉ từ Quận 10 cũ",
+      "Chuẩn bị thông tin báo phí cho xe và cửa hàng"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongphutho": {
+    "source": "https://commons.wikimedia.org/wiki/File:PhuThoFutsal.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "John arneVN",
+    "alt": "Không gian thi đấu trong Nhà thi đấu Phú Thọ, phường Phú Thọ, TP.HCM",
+    "legacyLocation": "Phường 15, Quận 11 cũ",
+    "sha256": "2fe3226915e374208e503e8d8c216ea57631854f1089801e66764640c8f97bed",
+    "stem": "ward-phutho",
+    "caption": "Không gian thi đấu trong Nhà thi đấu Phú Thọ, phường Phú Thọ, TP.HCM · ảnh năm 2017. Ảnh gốc: John arneVN · Wikimedia Commons · CC BY-SA 4.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa chỉ tại Phú Thọ",
+      "Xem bảo hiểm ô tô và trách nhiệm công cộng"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuonganlac": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sieu_thi_Aeonmall,duong_Ten_lua_duong_so17A,phuong_B%C3%ACnh_Tr%E1%BB%8B_%C4%90%C3%B4ng_B,_B%C3%ACnh_T%C3%A2n,_TPHCM,_Vi%E1%BB%87t_Nam,24-07-16-Dyt_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Trung tâm thương mại AEON MALL Bình Tân trên đường số 17A, phường An Lạc, TP.HCM",
+    "legacyLocation": "Phường Bình Trị Đông B, quận Bình Tân cũ",
+    "sha256": "c13f2d27195730b5a93e7a101d51d54dcc09887f33513dddd1c7bcd68a0bdab6",
+    "stem": "ward-anlac",
+    "caption": "Trung tâm thương mại AEON MALL Bình Tân trên đường số 17A, phường An Lạc, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Tra địa chỉ cũ ở khu An Lạc",
+      "Chuẩn bị hồ sơ xe, tài sản và hàng hóa"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongbinhquoi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ao_Sen,_khu_du_lich_Binh_quoi_-ph%C6%B0%E1%BB%9Dng_28,_B%C3%ACnh_Th%E1%BA%A1nh,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Ao sen tại làng du lịch Bình Quới trên bán đảo Thanh Đa, phường Bình Quới, TP.HCM",
+    "legacyLocation": "Phường 28, quận Bình Thạnh cũ",
+    "sha256": "9d3b658ce584ad073ca3cc08b631eeee7a03a8f681d55c95661544f2cbffd6aa",
+    "stem": "ward-binhquoi",
+    "caption": "Ao sen tại làng du lịch Bình Quới trên bán đảo Thanh Đa, phường Bình Quới, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa chỉ ở bán đảo Thanh Đa",
+      "Xem bảo hiểm tài sản, ô tô và du lịch"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuonghiepbinh": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_Fatima_-_B%C3%ACnh_Tri%E1%BB%87u.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Daovantuan.thuduc",
+    "alt": "Nhà thờ Fatima Bình Triệu trên đường số 5, phường Hiệp Bình, TP.HCM",
+    "legacyLocation": "Phường Hiệp Bình Chánh, TP. Thủ Đức cũ",
+    "sha256": "a345fa9eec4753c45f87b87b8e3f2c8a785bb3fa8af892b0dbfa1ff3fa67ecdf",
+    "stem": "ward-hiepbinh",
+    "caption": "Nhà thờ Fatima Bình Triệu trên đường số 5, phường Hiệp Bình, TP.HCM · ảnh năm 2023. Ảnh gốc: Daovantuan.thuduc · Wikimedia Commons · CC BY-SA 4.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa bàn phường Hiệp Bình",
+      "Tra phí ô tô theo mục đích sử dụng"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongthuduc": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_Th%E1%BB%A7_%C4%90%E1%BB%A9c.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "creator": "Bùi Thụy Đào Nguyên",
+    "alt": "Chợ Thủ Đức tại số 51 Võ Văn Ngân, phường Thủ Đức, TP.HCM",
+    "legacyLocation": "Phường Linh Chiểu, TP. Thủ Đức cũ",
+    "sha256": "7dfe187aefb8446f56aa05659475a6ff45c9b24b8a908593e6b6315a81108877",
+    "stem": "ward-thuduc",
+    "caption": "Chợ Thủ Đức tại số 51 Võ Văn Ngân, phường Thủ Đức, TP.HCM · ảnh năm 2014. Ảnh gốc: Bùi Thụy Đào Nguyên · Wikimedia Commons · CC BY-SA 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Tra địa chỉ sau sắp xếp tại Thủ Đức",
+      "Chuẩn bị hồ sơ ô tô và cơ sở kinh doanh"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuonglinhxuan": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_R%E1%BA%A1ng_%C4%90%C3%B4ng,_Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_N%C3%B4ng_L%C3%A2m_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "creator": "Lý Kiến Quốc",
+    "alt": "Nhà Rạng Đông trong khuôn viên Trường Đại học Nông Lâm, phường Linh Xuân, TP.HCM",
+    "legacyLocation": "Phường Linh Trung, TP. Thủ Đức cũ",
+    "sha256": "69bee5f91010c9a0a9903b2a18aa493543b9574be95446d4bebb42f8a760ae74",
+    "stem": "ward-linhxuan",
+    "caption": "Nhà Rạng Đông trong khuôn viên Trường Đại học Nông Lâm, phường Linh Xuân, TP.HCM. Ảnh gốc: Lý Kiến Quốc · Wikimedia Commons · CC0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa chỉ Linh Trung và Linh Xuân",
+      "Xem các bước hỏi phí cho xe và người lao động"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongbencat": {
+    "source": "https://commons.wikimedia.org/wiki/File:B%E1%BB%87nh_vi%E1%BB%87n_%C4%90a_khoa_M%E1%BB%B9_Ph%C6%B0%E1%BB%9Bc.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Lacviet222",
+    "alt": "Bệnh viện Đa khoa Mỹ Phước tại khu vực Mỹ Phước, phường Bến Cát, TP.HCM",
+    "legacyLocation": "Phường Mỹ Phước, TP. Bến Cát cũ",
+    "sha256": "2a3a02d0a99332b547784f24e90fa9a388bf7ab01c0a0b92470f2ed91c8e5f4b",
+    "stem": "ward-bencat",
+    "caption": "Bệnh viện Đa khoa Mỹ Phước tại khu vực Mỹ Phước, phường Bến Cát, TP.HCM · ảnh năm 2022. Ảnh gốc: Lacviet222 · Wikimedia Commons · CC BY-SA 4.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa chỉ Mỹ Phước và Bến Cát",
+      "Xem hồ sơ bảo hiểm xe và nhà xưởng"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongcauonglanh": {
+    "source": "https://commons.wikimedia.org/wiki/File:Khu_Dan_cu_Phuong_Cau_kho,_C%E1%BA%A7u_Kho,_Qu%E1%BA%ADn_1,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "creator": "trungydang",
+    "alt": "Khu dân cư Cầu Kho, phường Cầu Ông Lãnh, TP.HCM",
+    "legacyLocation": "Phường Cầu Kho, Quận 1 cũ",
+    "sha256": "ff47af7ed5ed16cb522b71a426c0a568ad5f62789eee2d6d79e9be5c9b7a0083",
+    "stem": "ward-cauonglanh",
+    "caption": "Khu dân cư Cầu Kho, phường Cầu Ông Lãnh, TP.HCM. Ảnh gốc: trungydang · Wikimedia Commons · CC BY 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Tra địa chỉ cũ ở khu Cầu Kho",
+      "Xem các bước mua bảo hiểm xe và tài sản"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongbinhthoi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Gi%C3%A1c_Vi%C3%AAn.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "creator": "Bùi Thụy Đào Nguyên",
+    "alt": "Chùa Giác Viên trên đường Lạc Long Quân, phường Bình Thới, TP.HCM",
+    "legacyLocation": "Phường 3, Quận 11 cũ",
+    "sha256": "f7ef598fc6e229dba716fa8ebd9a5bdcc3b72bcfc738565edc30fa82b201af32",
+    "stem": "ward-binhthoi",
+    "caption": "Chùa Giác Viên trên đường Lạc Long Quân, phường Bình Thới, TP.HCM · ảnh năm 2013. Ảnh gốc: Bùi Thụy Đào Nguyên · Wikimedia Commons · CC BY-SA 3.0. Đã cắt khung và thêm đồ họa.",
+    "banner": [
+      "Đối chiếu địa chỉ tại Bình Thới",
+      "Tra phí xe và xem cách báo tổn thất"
+    ],
+    "approved": true,
+    "approvedOn": "2026-11-29"
   }
 }
