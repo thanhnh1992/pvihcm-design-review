@@ -984,5 +984,47 @@
     ],
     "approved": true,
     "approvedOn": "2026-11-29"
+  },
+  "phuongphuan": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cong_dinh_2024.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "creator": "Sai Gon Dep Lam",
+    "alt": "Cổng đình Tân An (đình Bến Thế), phường Phú An, TP.HCM",
+    "legacyLocation": "Khu phố 1, phường Tân An, TP. Thủ Dầu Một cũ",
+    "sha256": "646b72fd2e9f9cb4d17eeed86fb920dd3780024b8a41096333e2094c564c8702",
+    "stem": "ward-phuan",
+    "caption": "Cổng đình Tân An (đình Bến Thế), phường Phú An, TP.HCM · ảnh năm 2024. Ảnh gốc: Sai Gon Dep Lam · Wikimedia Commons · CC BY 4.0. Đã cắt khung và thêm đồ họa.",
+    "place": "Cổng đình Tân An (đình Bến Thế)",
+    "ward": "Phú An",
+    "banner": [
+      "Đối chiếu địa chỉ phường Phú An",
+      "Tra phí ô tô và bảo hiểm tài sản"
+    ],
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "locationEvidence": "https://dsvh.gov.vn/le-hoi-ky-yen-dinh-tan-an-3455",
+    "approved": true,
+    "approvedOn": "2026-11-29"
+  },
+  "phuongdian": {
+    "source": "https://commons.wikimedia.org/wiki/File:TrungtamhanhchinhDian.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "creator": "Nhoxleminhtien",
+    "alt": "Trung tâm hành chính Dĩ An, phường Dĩ An, TP.HCM",
+    "legacyLocation": "Khu trung tâm hành chính, phường Dĩ An, TP. Dĩ An cũ",
+    "sha256": "c83896e39f7abc7db7c7f4f79f434a7fe5d9f71e932523ade9fcb30fdbbf384b",
+    "stem": "ward-dian",
+    "caption": "Trung tâm hành chính Dĩ An, phường Dĩ An, TP.HCM · ảnh năm 2020. Ảnh gốc: Nhoxleminhtien · Wikimedia Commons · CC BY-SA 4.0. Đã cắt khung và thêm đồ họa.",
+    "place": "Trung tâm hành chính Dĩ An",
+    "ward": "Dĩ An",
+    "banner": [
+      "Tra phí ô tô tại phường Dĩ An",
+      "Chọn bảo hiểm tài sản và trách nhiệm"
+    ],
+    "designOwner": "PVIHCM (pvihcm.com)",
+    "locationEvidence": "https://investhub.hochiminhcity.gov.vn/vi/projects/78df5d91-2227-43b5-9c05-9cb4257066a8",
+    "approved": true,
+    "approvedOn": "2026-11-29"
   }
 }
