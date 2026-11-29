@@ -21,6 +21,7 @@ import * as kbNghiBu2027 from './articles/nghi-le-tet-2027-huong-luong-va-nghi-b
 import * as kbKhoSprinkler from './articles/bao-hiem-chay-no-kho-hang-sprinkler.mjs';
 import * as kbVfWild from './articles/bao-hiem-xe-ban-tai-dien-vinfast-vf-wild.mjs';
 import * as kbSantaFe from './articles/bao-hiem-than-vo-hyundai-santa-fe.mjs';
+import * as kbLichSu from './articles/lich-su-nganh-bao-hiem.mjs';
 import { modelFeeArticles } from './articles/bao-hiem-xe-theo-hang.mjs';
 import * as kbDonVi from './articles/don-vi-thanh-vien-pvi.mjs';
 import * as kbPvi27045 from './articles/bao-hiem-pvi-ve-dich-som-2026.mjs';
@@ -49,7 +50,13 @@ const OWN_ZALO = 'https://zalo.me/2076363329232219188?src=qr&f=1';
 const checkNoOutbound = (rel, html) => {
   const main = html.slice(html.indexOf('<main'), html.indexOf('</main>'));
   const own = [OWN_ZALO, OWN_ZALO.replace(/&/g, '&amp;'), ZALO_TU_VAN].map((u) => `href="${u}"`);
-  const bad = [...main.matchAll(/<a\s[^>]*href="(https?:)?\/\/[^"]*"/gi)].map((m) => m[0]).filter((tag) => !own.some((x) => tag.includes(x)));
+  const approvedVideoPage = rel === kbLichSu.post.path.slice(1) + 'index.html';
+  const bad = [...main.matchAll(/<a\s[^>]*\bhref="((?:https?:)?\/\/[^"]*)"[^>]*>/gi)]
+    .filter(([tag, href]) => {
+      const approvedVideo = approvedVideoPage && href === kbLichSu.videoUrl
+        && /\srel="[^"]*\bnofollow\b[^"]*"/i.test(tag);
+      return !approvedVideo && !own.includes('href="' + href + '"');
+    }).map(([tag]) => tag);
   if (bad.length) throw new Error(`[${rel}] có link ra ngoài, không được phép:\n` + bad.join('\n'));
 };
 const write = (rel, html) => {
@@ -64,6 +71,7 @@ const write = (rel, html) => {
 const postUrl = (post) => post.path || `/tin-tuc/${post.slug}/`;
 
 export const posts = [
+  kbLichSu.post,
   kbNoGas.post,
   kbSantaFe.post,
   ...modelFeeArticles.map(({ post }) => post),
@@ -474,7 +482,7 @@ function renderKb(A) {
   const hubBlock = HB ? `<aside class="kb-hub" aria-label="Sản phẩm của bài viết"><span class="kb-hub-k">Bài này thuộc sản phẩm</span><b>${esc(HB.hub.name)}</b><span class="kb-hub-links"><a class="kb-hub-main" href="${HB.hub.product}">Xem sản phẩm, quyền lợi và phí <i aria-hidden="true">&rarr;</i></a><a href="/kien-thuc/${HB.hub.slug}/">Kiến thức, trải nghiệm, tin tức ${esc(HB.hub.short)} <i aria-hidden="true">&rarr;</i></a></span></aside>\n` : '';
   const H = A.hero;
   const heroSizes = H.besideTitle ? '(max-width:820px) 100vw, 55vw' : '(max-width:820px) 100vw, 1160px';
-  const heroHtml = `<figure class="kb-hero${H.besideTitle ? ' kb-hero-top' : ''}"${H.position ? ` style="--pos:${H.position}"` : ''}>${pic(H.name, { w: H.w, h: H.h, alt: p.alt, sizes: heroSizes, eager: true })}
+  const heroHtml = A.renderHero ? A.renderHero(pic, heroSizes) : `<figure class="kb-hero${H.besideTitle ? ' kb-hero-top' : ''}"${H.position ? ` style="--pos:${H.position}"` : ''}>${pic(H.name, { w: H.w, h: H.h, alt: p.alt, sizes: heroSizes, eager: true })}
 <figcaption>${t(H.caption)}${H.download ? ` <a class="kb-link" href="/assets/${H.name}.webp${av(H.name)}" download>Tải ảnh</a>` : ''}</figcaption></figure>`;
   const titleHtml = `<h1>${t(p.title)}</h1>`;
   const coverMeta = p.imageWidth && p.imageHeight && !p.socialImage
@@ -538,6 +546,7 @@ ${feedbackBlock(p)}
 }
 
 renderKb(kbSantaFe);
+renderKb(kbLichSu);
 for (const article of modelFeeArticles) renderKb(article);
 renderKb(kbCongTrinh);
 renderKb(kbTnNd220);
@@ -598,6 +607,11 @@ for (const article of pcccNoiLamViec) renderKb(article);
     const P = '/kien-thuc/';
     write(CAR_FEE_PATH.slice(1) + 'index.html', renderCarFeeDirectory());
     const main = `${hero('Kiến thức bảo hiểm PVI Thành Đô', 'Kiến thức theo từng sản phẩm.<br><em>Chọn sản phẩm, xem đủ ba mảng.</em>', 'Mỗi sản phẩm có ba mảng: kiến thức giải đáp, trải nghiệm thực tế có chứng từ và tin tức liên quan. Mỗi bài dẫn về trang sản phẩm để xem quyền lợi và phí.')}
+<section class="nl-section" id="kien-thuc-chung" aria-labelledby="kien-thuc-chung-h"><div class="fire-wrap">
+<div class="nl-head"><h2 id="kien-thuc-chung-h">Kiến thức chung</h2></div>
+<ul class="nl-photos kt-list"><li><a class="nl-card" href="${postUrl(kbLichSu.post)}"><span class="nl-photo">${cover(kbLichSu.post, '(max-width:600px) 120px, (max-width:960px) 50vw, 400px')}</span>
+<span class="nl-card-copy"><h3>${t(kbLichSu.post.title)}</h3><p class="kt-lead">${t(kbLichSu.seo.description)}</p>${time(kbLichSu.post)}</span></a></li></ul>
+</div></section>
 <section class="nl-section kt-index" aria-label="Chọn sản phẩm"><div class="fire-wrap">
 <ul class="kt-products">${live.map((h) => `<li><a class="kt-product" href="/kien-thuc/${h.slug}/"><span class="nl-photo">${cover(h, '(max-width:600px) 100vw, (max-width:960px) 50vw, 380px')}</span>
 <span class="kt-product-copy"><h2>${esc(h.name)}</h2><p>${esc(h.lead)}</p>
@@ -612,7 +626,7 @@ for (const article of pcccNoiLamViec) renderKb(article);
       image: live[0].image,
       head: `<script type="application/ld+json">${JSON.stringify({
         '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Kiến thức bảo hiểm theo sản phẩm', url: SITE + P,
-        hasPart: [...live.map((h) => ({ '@type': 'CollectionPage', name: 'Kiến thức ' + h.name, url: SITE + P + h.slug + '/' })),
+        hasPart: [{ '@type': 'Article', name: kbLichSu.post.title, url: SITE + postUrl(kbLichSu.post) }, ...live.map((h) => ({ '@type': 'CollectionPage', name: 'Kiến thức ' + h.name, url: SITE + P + h.slug + '/' })),
           { '@type': 'CollectionPage', name: CAR_FEE_TITLE, url: SITE + CAR_FEE_PATH }],
       }).replace(/</g, '\\u003c')}</script><script type="application/ld+json">${JSON.stringify({
         '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [

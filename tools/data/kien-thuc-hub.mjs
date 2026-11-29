@@ -26,6 +26,7 @@ export const STREAMS = [
 
 // slug bài → danh sách [hub, mảng]. Phần tử đầu là hub chính (dùng cho khối "Thuộc sản phẩm" và đường dẫn trên bài).
 export const POST_HUB = {
+  'lich-su-nganh-bao-hiem': [['hang-hoa', 'kien-thuc']],
   'thoi-diem-phat-sinh-trach-nhiem-bao-hiem': [['chay-no-bat-buoc', 'kien-thuc']],
   'cac-loai-bao-hiem-xe-o-to': [['bao-hiem-o-to', 'kien-thuc']],
   'dong-phi-bao-hiem-tre-han': [['chay-no-bat-buoc', 'kien-thuc']],
