@@ -12,16 +12,16 @@ export const post = {
   "dateText": "29/11/2026",
   "cat": "Kiến thức chung · Lịch sử bảo hiểm",
   "readMin": 3,
-  "image": "/assets/section-hang-hoa.webp",
+  "image": "/assets/lich-su-nganh-bao-hiem-bia.webp",
   "imageWidth": 1280,
-  "imageHeight": 853,
-  "alt": "Hình ảnh mô phỏng hoạt động vận chuyển hàng hóa đường biển",
+  "imageHeight": 720,
+  "alt": "Bìa video Lịch sử ngành bảo hiểm với minh họa thuyền buồm giữa sóng lớn và ba mốc 1343, 1688, 1838.",
   "canonical": "https://www.baohiempvi-vn.com/kien-thuc/lich-su-nganh-bao-hiem"
 };
 
-export const hero = { name: 'section-hang-hoa', w: 1280, h: 853, caption: "Hình ảnh mô phỏng vận chuyển hàng hóa đường biển hiện đại." };
+export const hero = { name: 'lich-su-nganh-bao-hiem-bia', w: post.imageWidth, h: post.imageHeight, caption: "Ảnh bìa video Lịch sử ngành bảo hiểm, minh họa những chuyến biển và ba mốc 1343, 1688, 1838." };
 export const crumb = 'Lịch sử bảo hiểm';
-export const seo = { title: `${post.title} | PVI Thành Đô`, description: "Ngành bảo hiểm ra đời từ khi nào? Xem video của PVI Thành Đô và khám phá sáu mốc lịch sử bảo hiểm hàng hải, từ Genoa năm 1343 đến bảo hiểm tương hỗ P&I." };
+export const seo = { title: `${post.title} | PVI Thành Đô`, description: "Bảo hiểm bắt nguồn từ đâu? Xem video PVI Thành Đô kể về hợp đồng hàng hải ở Genoa năm 1343, quán cà phê Lloyd năm 1688 và thảm kịch Clovelly năm 1838." };
 export const toc = [];
 export const renderHero = (pic, sizes) => `
 <figure class="kb-hero kb-video-embed">

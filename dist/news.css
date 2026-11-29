@@ -680,7 +680,7 @@
 .kb-photo.kb-chart img{aspect-ratio:16/9;object-fit:contain;background:#eef4fb}
 .kb-video-embed iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:16px;background:#000}
 .kb-video-embed .yt-play{display:grid;place-items:center;position:relative;width:100%;aspect-ratio:16/9;padding:0;overflow:hidden;border:0;border-radius:16px;background:#0b1b33;cursor:pointer}
-.kb-video-embed .yt-play img{width:100%;height:100%;object-fit:cover}
+.kb-video-embed .yt-play img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
 .kb-video-embed .yt-play span{position:absolute;display:grid;place-items:center;width:3.5rem;height:3.5rem;border-radius:50%;background:#ca1527;color:#fff;font-size:1.4rem}
 
 /* Mục lục dạng ô nằm đầu thân bài, cho bài một cột: bài tin, thông báo, trang khu vực (16/11/2026, tools/toc.mjs).
