@@ -10,6 +10,7 @@ const readData = name => JSON.parse(fs.readFileSync(new URL('./data/' + name + '
 const wards = readData('tphcm-moi-wards');
 const offices = readData('don-vi-thanh-vien-pvi');
 const covers = readData('tphcm-moi-approved-covers');
+const productPhotoAlts = readData('tphcm-moi-product-photos');
 const candidates = process.argv.includes('--review-covers')
   ? JSON.parse(fs.readFileSync(new URL('../../output/tphcm-moi-anh-that/real-sources.json', import.meta.url), 'utf8'))
   : {};
@@ -27,21 +28,21 @@ const consult = '<a class="bd-button" href="tel:0938072236">Liên hệ tư vấn
 const tn = localProductArticles.thudaumot.tndsoto;
 const productGroups = [
   ['xe', '🚘', 'Bảo hiểm xe ô tô', [
-    ['Bảo hiểm TNDS ô tô bắt buộc', 'tndsoto/', 'Tra phí theo loại xe, số chỗ hoặc tải trọng và mục đích sử dụng.', '/san-pham/bao-hiem-bat-buoc/#tinh-phi', 'Tra phí TNDS'],
-    ['Bảo hiểm vật chất xe ô tô', '/san-pham/bao-hiem-vat-chat-xe/', 'Xem quyền lợi thân vỏ, điều khoản bổ sung và mức khấu trừ.'],
+    ['tndsoto','Bảo hiểm TNDS ô tô bắt buộc', 'tndsoto/', 'Tra phí theo loại xe, số chỗ hoặc tải trọng và mục đích sử dụng.', '/san-pham/bao-hiem-bat-buoc/#tinh-phi', 'Tra phí TNDS'],
+    ['vatchatxe','Bảo hiểm vật chất xe ô tô', '/san-pham/bao-hiem-vat-chat-xe/', 'Xem quyền lợi thân vỏ, điều khoản bổ sung và mức khấu trừ.'],
   ]],
   ['tai-san', '🏭', 'Bảo hiểm nhà xưởng, công trình và hàng hóa', [
-    ['Bảo hiểm cháy nổ bắt buộc', '/san-pham/chay-no-bat-buoc/', 'Đối chiếu công năng, quy mô cơ sở và giá trị tài sản.', '/san-pham/chay-no-bat-buoc/#tra-cuu', 'Tra phí cháy nổ'],
-    ['Bảo hiểm tài sản nhà xưởng', '/san-pham/chay-no-bat-buoc/', 'Lập danh mục nhà xưởng, máy móc và hàng tồn kho trước khi báo phí.', '#nhan-bao-phi', 'Nhận báo phí tài sản'],
-    ['Bảo hiểm công trình và lắp đặt', '/san-pham/bao-hiem-cong-trinh/', 'Chuẩn bị dự toán, tiến độ thi công, lịch chạy thử và bàn giao.'],
-    ['Bảo hiểm hàng hóa xuất nhập khẩu', '/san-pham/hang-hoa-xuat-nhap-khau/', 'Khai giá trị lô hàng, hành trình, cách đóng gói và các điểm chuyển tải.'],
-    ['Bảo hiểm trách nhiệm', '/san-pham/bao-hiem-trach-nhiem/', 'Xem các phương án bảo hiểm trách nhiệm công cộng, trách nhiệm sản phẩm và trách nhiệm nghề nghiệp. Phạm vi và hạn mức theo hợp đồng.'],
+    ['chayno','Bảo hiểm cháy nổ bắt buộc', '/san-pham/chay-no-bat-buoc/', 'Đối chiếu công năng, quy mô cơ sở và giá trị tài sản.', '/san-pham/chay-no-bat-buoc/#tra-cuu', 'Tra phí cháy nổ'],
+    ['taisannhaxuong','Bảo hiểm tài sản nhà xưởng', '/san-pham/chay-no-bat-buoc/', 'Lập danh mục nhà xưởng, máy móc và hàng tồn kho trước khi báo phí.', '#nhan-bao-phi', 'Nhận báo phí tài sản'],
+    ['congtrinh','Bảo hiểm công trình và lắp đặt', '/san-pham/bao-hiem-cong-trinh/', 'Chuẩn bị dự toán, tiến độ thi công, lịch chạy thử và bàn giao.'],
+    ['hanghoa','Bảo hiểm hàng hóa xuất nhập khẩu', '/san-pham/hang-hoa-xuat-nhap-khau/', 'Khai giá trị lô hàng, hành trình, cách đóng gói và các điểm chuyển tải.'],
+    ['trachnhiem','Bảo hiểm trách nhiệm', '/san-pham/bao-hiem-trach-nhiem/', 'Xem các phương án bảo hiểm trách nhiệm công cộng, trách nhiệm sản phẩm và trách nhiệm nghề nghiệp. Phạm vi và hạn mức theo hợp đồng.'],
   ]],
   ['con-nguoi', '🛡️', 'Bảo hiểm người lao động, sức khỏe và du lịch', [
-    ['Bảo hiểm người lao động thi công', '/san-pham/bao-hiem-bat-buoc/#cong-truong', 'Lập danh sách người lao động theo địa điểm và thời gian thi công.'],
-    ['Bảo hiểm tai nạn 24/24', '/san-pham/bao-hiem-tai-nan/', 'Xem quyền lợi theo nhóm công việc, số người và thời hạn.'],
-    ['Bảo hiểm sức khỏe', '/san-pham/bao-hiem-suc-khoe/', 'Đối chiếu nội trú, ngoại trú và bảo lãnh viện phí.'],
-    ['Bảo hiểm du lịch quốc tế', '/san-pham/bao-hiem-du-lich/', 'Kiểm tra quyền lợi theo điểm đến và thời gian chuyến đi.'],
+    ['nguoilaodong','Bảo hiểm người lao động thi công', '/san-pham/bao-hiem-bat-buoc/#cong-truong', 'Lập danh sách người lao động theo địa điểm và thời gian thi công.'],
+    ['tainan','Bảo hiểm tai nạn 24/24', '/san-pham/bao-hiem-tai-nan/', 'Xem quyền lợi theo nhóm công việc, số người và thời hạn.'],
+    ['suckhoe','Bảo hiểm sức khỏe', '/san-pham/bao-hiem-suc-khoe/', 'Đối chiếu nội trú, ngoại trú và bảo lãnh viện phí.'],
+    ['dulich','Bảo hiểm du lịch quốc tế', '/san-pham/bao-hiem-du-lich/', 'Kiểm tra quyền lợi theo điểm đến và thời gian chuyến đi.'],
   ]],
 ];
 const groups = [
@@ -85,13 +86,30 @@ function officeFor(ward) {
   if (!office?.address || !/^\d[\d. ]+$/.test(office.phone)) throw Error('Thiếu dữ liệu văn phòng: ' + name);
   return { ...office, key };
 }
+const productPhotoSizes = '(max-width:620px) calc(100vw - 40px), (max-width:1248px) 48vw, 588px';
+const productPhotos = new Map();
+for (const [, , , products] of productGroups) {
+  for (const [key] of products) {
+    const alt = productPhotoAlts[key];
+    if (!alt || productPhotos.has(key)) throw Error('Dữ liệu ảnh sản phẩm không hợp lệ: ' + key);
+    const stem = '/assets/ward-product-' + key;
+    for (const suffix of ['', '-480', '-800']) {
+      if (!fs.existsSync('dist' + stem + suffix + '.webp')) throw Error('Thiếu ảnh sản phẩm: ' + key + suffix);
+    }
+    productPhotos.set(key,
+      '<div class="bd-product-photo ward-product-photo"><img src="' + stem + '-800.webp" srcset="' +
+      stem + '-480.webp 480w, ' + stem + '-800.webp 800w, ' + stem + '.webp 1200w" sizes="' +
+      productPhotoSizes + '" width="1200" height="630" alt="' + esc('Ảnh minh họa. ' + alt) +
+      '" loading="lazy" decoding="async"></div>');
+  }
+}
 function productCards(path, ward) {
   return productGroups.map(([id,icon,name,products]) =>
     '<section class="bd-group" aria-labelledby="' + id + '"><h2 id="' + id + '"><span aria-hidden="true">' + icon + '</span> ' + esc(name) +
-    '</h2>' + (id === 'xe' ? feesBox : '') + '<ul>' + products.map(([title,href,summary,actionUrl,action]) => {
+    '</h2>' + (id === 'xe' ? feesBox : '') + '<ul>' + products.map(([key,title,href,summary,actionUrl,action]) => {
       const detail = href.startsWith('/') ? href : publish ? '/san-pham/bao-hiem-bat-buoc/' : path + href;
       const text = title + ' tại ' + ward;
-      return '<li class="bd-product"><div class="bd-product-copy"><h3><a class="bd-product-title" href="' + detail + '">' + esc(text) +
+      return '<li class="bd-product">' + productPhotos.get(key) + '<div class="bd-product-copy"><h3><a class="bd-product-title" href="' + detail + '">' + esc(text) +
         '</a></h3>' + p(summary) + '<div class="bd-product-links"><a class="bd-product-primary" href="' + (actionUrl || '#nhan-bao-phi') +
         '">' + esc(action || 'Nhận tư vấn') + '</a><a class="bd-product-detail" href="' + detail + '" aria-label="Xem chi tiết ' + esc(text) +
         '">Xem chi tiết</a></div></div></li>';
@@ -193,7 +211,7 @@ for (const ward of wards) {
   write(path,page({...common,path,title,description:desc,image:cover ? '/assets/'+cover.stem+'.webp' : null,main,
     head:head+imageHead+localPageSchema({path,title,description:desc,trail,area,office,photo:cover,questions})}));
   if (publish) continue;
-  const [productName,,productSummary] = productGroups[0][3][0];
+  const [,productName,,productSummary] = productGroups[0][3][0];
   const product = ['tndsoto',productName,productSummary,'/san-pham/bao-hiem-bat-buoc/'];
   const article = {
     ...tn, lead:'Chủ xe tại '+name+' có thể tra phí TNDS theo loại xe, số chỗ hoặc tải trọng và mục đích sử dụng.',

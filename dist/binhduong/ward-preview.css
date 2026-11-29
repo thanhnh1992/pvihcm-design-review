@@ -21,3 +21,7 @@
   aspect-ratio: 1200 / 630;
   object-fit: contain;
 }
+
+.ward-preview-page .ward-product-photo {
+  aspect-ratio: 1200 / 630;
+}
