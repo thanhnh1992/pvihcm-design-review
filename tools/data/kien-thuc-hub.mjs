@@ -7,6 +7,7 @@ import { remainingModelFeeData } from './car-fee-models-batch5.mjs';
 import { individualModelFeeData } from './car-fee-models-batch6.mjs';
 import { mainstreamModelFeeData } from './car-fee-models-batch7.mjs';
 import { toyotaHyundaiModels } from './car-fee-toyota-hyundai.mjs';
+import { mercedesNewModels } from './car-fee-mercedes-benz.mjs';
 import { vinfastBusinessArticles } from './car-fee-vinfast-business.mjs';
 
 export const HUBS = [
@@ -97,7 +98,7 @@ export const POST_HUB = {
   'bao-hiem-vat-chat-vinfast-minio-green': [['bao-hiem-o-to', 'kien-thuc']],
   'bao-hiem-vat-chat-vinfast-ec-van': [['bao-hiem-o-to', 'kien-thuc']],
   'phi-bao-hiem-xe-dien-pvi': [['bao-hiem-o-to', 'kien-thuc']],
-  ...Object.fromEntries([...remainingModelFeeData, ...individualModelFeeData, ...mainstreamModelFeeData, ...vinfastBusinessArticles, ...toyotaHyundaiModels]
+  ...Object.fromEntries([...remainingModelFeeData, ...individualModelFeeData, ...mainstreamModelFeeData, ...vinfastBusinessArticles, ...toyotaHyundaiModels, ...mercedesNewModels]
     .filter(({ archiveFromListing }) => !archiveFromListing)
     .map(({ slug }) => ['bao-hiem-vat-chat-' + slug, [['bao-hiem-o-to', 'kien-thuc']]])),
   'bai-bo-thong-tu-04-2021-tt-btc-bao-hiem-xe-co-gioi': [['bao-hiem-o-to', 'tin-tuc']],

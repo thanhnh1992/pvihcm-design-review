@@ -6,6 +6,7 @@ import { individualModelFeeData } from '../data/car-fee-models-batch6.mjs';
 import { mainstreamModelFeeData, mainstreamWorkshopEvidence } from '../data/car-fee-models-batch7.mjs';
 import { vinfastBusinessArticles, vinfastBusinessRelated } from '../data/car-fee-vinfast-business.mjs';
 import { toyotaHyundaiModels } from '../data/car-fee-toyota-hyundai.mjs';
+import { mercedesNewModels, mercedesWorkshop } from '../data/car-fee-mercedes-benz.mjs';
 import { evFeePath } from './bao-hiem-o-to-dien-pvi.mjs';
 import { carFeeAtRate, carFeeBands, carFeeRows, carFeeText, formatCarMoney as money, carElectricTerms,
   isVinfastBusinessDefault, isVinfastElectric, vinfastBusinessLabel, vinfastBusinessProfile, vinfastBusinessRate, vinfastBusinessTerms } from '../car-fee-rates.mjs';
@@ -25,11 +26,11 @@ const models = [
   {
     brand: 'Mercedes-Benz', model: 'GLC', logo: 'mercedesbenz', slug: 'mercedes-benz-glc',
     aliases: ['GLC 200', 'GLC 300'],
-    variants: [['GLC 200 4MATIC', 1999, 85], ['GLC 300 4MATIC', 2499, 85]],
+    variants: [['GLC 200 4MATIC', 1999, 85], ['GLC 300 4MATIC', 2499, 85], ['GLC 350e 4MATIC', 2999, 85]],
     source: 'Mercedes-Benz Việt Nam · Bảng giá bán lẻ đề xuất tháng 10/2026',
-    context: 'Bảng giá hãng ghi mốc khởi điểm theo phiên bản. Xe có tùy chọn thêm hoặc đã qua sử dụng cần định giá lại theo chính chiếc xe.',
-    heading: 'Muốn sửa GLC tại xưởng Mercedes-Benz cần hỏi gì?',
-    advice: 'Gửi tên xưởng bạn định sử dụng, hỏi chào phí có điều khoản chọn xưởng hay không và mức tự trả mỗi vụ. Nếu xe có gói trang bị thêm, gửi danh sách để xác định phần nào được kê trong hợp đồng.',
+    context: 'Bảng giá tháng 10/2026 gồm GLC 200, GLC 300 và GLC 350e 4MATIC. GLC 350e là bản hybrid cắm sạc. Xe có tùy chọn thêm hoặc đã qua sử dụng cần định giá lại theo chính chiếc xe.',
+    heading: 'GLC 350e hybrid cắm sạc cần xác nhận quyền lợi gì?',
+    advice: 'Khai rõ bản 350e và hỏi riêng về phạm vi pin cao áp, mô-tơ, cổng sạc và bộ điều khiển. Bản ĐKBS 019 công khai kèm Quyết định 114 dành cho xe thuần điện. Muốn sửa tại xưởng Mercedes-Benz, hỏi quyền chọn xưởng và mức khấu trừ trên chào phí.',
     question: 'GLC 200 và GLC 300 cùng tỷ lệ thì phí có giống nhau không?',
     answer: 'Phí tính trên số tiền bảo hiểm của từng bản. Nếu hai mức giá trị chênh 500 triệu đồng và cùng đủ điều kiện tính 0,85%, phần chênh phí minh họa là 4.250.000 đồng/năm.',
     banner: ['SO PHÍ GLC 200 VÀ GLC 300', 'XEM ĐIỀU KIỆN SỬA CHỮA CHÍNH HÃNG'],
@@ -108,6 +109,7 @@ const models = [
   ...mainstreamModelFeeData,
   ...vinfastBusinessArticles,
   ...toyotaHyundaiModels,
+  ...mercedesNewModels,
 ];
 
 const feeText = (rate, value) => `${rate === carFeeBands.at(-1).rate ? 'Chỉ từ ' : ''}${money(carFeeAtRate(value * 1_000_000, rate))} đồng/năm`;
@@ -116,9 +118,11 @@ export const carFeeModelAnchor = (label) => label.normalize('NFD').replace(/\p{M
 export const modelFeeArticles = models.map((data) => {
   const { brand, model, logo, aliases = [], variants, slug, source, context, heading, advice, question, answer } = data;
   const name = data.fullName || brand + ' ' + (data.displayModel || model);
-  const workshop = data.workshop || (data.market2020 ? mainstreamWorkshopEvidence[brand] : null);
+  const mercedes = brand === 'Mercedes-Benz';
+  const workshop = mercedes ? mercedesWorkshop : data.workshop || (data.market2020 ? mainstreamWorkshopEvidence[brand] : null);
   const id = 'bao-hiem-vat-chat-' + slug;
   const title = `Phí bảo hiểm vật chất ${name} bao nhiêu?`;
+  const mercedesSeoTitle = `Bảo hiểm ${name} | Phí và xưởng PVI`;
   const business = isVinfastElectric(brand, model) && !data.archiveFromListing;
   const businessDefault = business && isVinfastBusinessDefault(brand, model);
   const [, firstValue, firstRate] = variants[0] || [];
@@ -127,12 +131,18 @@ export const modelFeeArticles = models.map((data) => {
   const reviewLabel = data.commercial ? 'Xe cần báo phí theo phân loại và công năng' : data.profile === 'service'
     ? 'Xe cần báo phí theo mục đích sử dụng' : reviewOnly ? 'Hồ sơ cần thẩm định riêng' : 'Xe kinh doanh, trên 3 năm hoặc tỷ lệ bồi thường cao';
   const example = businessDefault && firstValue ? feeText(vinfastBusinessRate, firstValue) : firstRate ? feeText(firstRate, firstValue) : 'Liên hệ chuyên viên để được báo phí';
-  const lead = businessDefault
+  const feeLead = businessDefault
     ? `Phí bảo hiểm vật chất ${name} dùng kinh doanh là 1,4% số tiền bảo hiểm cho 12 tháng, có bảo hiểm pin. ${data.overview ? 'Dùng bảng dưới để so phí của sáu dòng xe.' : `Với số tiền bảo hiểm ${money(firstValue)} triệu đồng, phí dự tính là ${example}.`}`
     : business ? `Tra phí bảo hiểm ${name} theo phiên bản và mục đích sử dụng. Xe chạy kinh doanh tính 1,4% số tiền bảo hiểm cho 12 tháng, có bảo hiểm pin. Bảng dưới cho phép nhập giá trị thực tế của xe.`
     : firstRate
     ? `Xem phí dự tính cho ${name} theo giá trị bảo hiểm và phiên bản. Với mốc ${money(firstValue)} triệu đồng, phí tham khảo là ${example.toLowerCase()} nếu hồ sơ đủ điều kiện.`
     : data.editorial ? context : `Xem giá hãng, điều khoản và hồ sơ cần gửi để được báo phí bảo hiểm ${name}. Mốc ${money(firstValue)} triệu đồng trong bài cần được báo phí riêng.`;
+  const lead = mercedes
+    ? `PVI liên kết với hệ thống xưởng Mercedes-Benz chính hãng. ${firstRate ? `Với số tiền bảo hiểm ${money(firstValue)} triệu đồng, phí ${name} tham khảo ${example.toLowerCase()} nếu hồ sơ đủ điều kiện.` : 'Gửi hồ sơ xe để tra phí theo phiên bản và xác nhận quyền chọn xưởng, phạm vi bảo lãnh theo hợp đồng.'}`
+    : feeLead;
+  const mercedesDescription = electric
+    ? `Tính phí bảo hiểm ${name} và xem khi nào PVI bồi thường pin cao áp, loại trừ nào áp dụng và cách xác nhận xưởng liên kết.`
+    : `Tra phí bảo hiểm ${name} theo phiên bản. Xem xưởng Mercedes-Benz liên kết với PVI và cách xác nhận bảo lãnh trước khi sửa xe.`;
   const cover = data.cover || 'phi-bao-hiem-' + slug + '-minh-hoa';
   const [coverWidth, coverHeight] = data.genericCover ? [1280, 853] : [1200, 630];
   const alt = data.genericCover ? 'Tư vấn hồ sơ bảo hiểm ô tô' : `Ảnh minh họa ${name} tại khu tiếp nhận dịch vụ`;
@@ -149,12 +159,18 @@ export const modelFeeArticles = models.map((data) => {
     data, brand, model, aliases, post, cover, internalLinksOnly: true,
     crumb: 'Bảo hiểm vật chất xe',
     hero: { name: cover, w: coverWidth, h: coverHeight, besideTitle: true, download: !data.genericCover, caption },
-    seo: { title, description: business ? `Tính phí bảo hiểm ${name}. Xe điện VinFast kinh doanh áp dụng mức 1,4% có bảo hiểm pin theo điều khoản PVI.` : electric ? `Tính phí bảo hiểm ${name}. Xem khi nào pin cao áp được bồi thường, các loại trừ và quyền lợi mô-tơ do nước.` : data.workshop ? `Tra phí bảo hiểm ${name} theo giá trị xe và xem cách xác nhận điều khoản, xưởng sửa chữa với PVI.` : `Tra phí bảo hiểm ${name} theo giá trị xe, xem các điều khoản và cách xác nhận xưởng ${brand} trong chương trình liên kết PVI.` },
+    seo: {
+      title: mercedes ? (mercedesSeoTitle.length <= 60 ? mercedesSeoTitle : `Phí bảo hiểm ${name} PVI`) : title,
+      description: mercedes ? mercedesDescription : business ? `Tính phí bảo hiểm ${name}. Xe điện VinFast kinh doanh áp dụng mức 1,4% có bảo hiểm pin theo điều khoản PVI.` : electric ? `Tính phí bảo hiểm ${name}. Xem khi nào pin cao áp được bồi thường, các loại trừ và quyền lợi mô-tơ do nước.` : data.workshop ? `Tra phí bảo hiểm ${name} theo giá trị xe và xem cách xác nhận điều khoản, xưởng sửa chữa với PVI.` : `Tra phí bảo hiểm ${name} theo giá trị xe, xem các điều khoản và cách xác nhận xưởng ${brand} trong chương trình liên kết PVI.`,
+    },
+    leadHighlight: mercedes ? 'PVI liên kết với hệ thống xưởng Mercedes-Benz chính hãng' : undefined,
     stylesheet: '/santa-fe-fee.css',
     script: '/santa-fe-fee.js',
     tocOptions: { startOpen: false, label: 'Tóm tắt nội dung' },
     toc: [['bang-tinh-phi', 'Bảng tính phí'], ['dieu-khoan', 'Điều khoản cần kiểm tra'], ['pin-cao-ap', 'Khi nào bồi thường pin'], ['pin-loai-tru', 'Các loại trừ về pin'], ['pin-va-mo-to-do-nuoc', 'Pin và mô-tơ khi ngập nước'], ['xuong-lien-ket', 'Kiểm tra xưởng']],
-    faqs: [{ question, answer }, ...(business ? [
+    faqs: [{ question, answer }, ...(mercedes ? [
+      { question: 'Mua bảo hiểm PVI có được đưa xe vào xưởng Mercedes-Benz không?', answer: mercedesWorkshop[0] },
+    ] : []), ...(business ? [
       { question: `Mức 1,4% có bảo hiểm pin ${name} không?`, answer: vinfastBusinessTerms },
     ] : []), ...(electric ? [
       { question: `Pin ${name} tự cháy khi đang sạc có được bảo hiểm không?`, answer: 'Pin tự phát sự cố thuộc nhóm loại trừ. Nếu xe cháy khi đang sạc, cần giám định để biết nguồn cháy và đối chiếu điều khoản pin đang áp dụng trên hồ sơ.' },
@@ -163,9 +179,9 @@ export const modelFeeArticles = models.map((data) => {
       { question: `Khi nào cần xác nhận xưởng cho ${name}?`, answer: `Hỏi trước khi mua nếu bạn có xưởng muốn chọn. Gửi tên cơ sở, địa chỉ và phiên bản xe để đối chiếu việc tiếp nhận, khả năng sửa chữa và các điều kiện bảo lãnh trên báo giá.` },
     ] : [])],
     sources: [
-      [source, '', data.published ? 'Đối chiếu 29/11/2026' : 'Đối chiếu 27/11/2026'],
+      [source, '', data.published ? (mercedes ? 'Đối chiếu 30/11/2026' : 'Đối chiếu 29/11/2026') : 'Đối chiếu 27/11/2026'],
       [workshop ? 'Tỷ lệ phí tham khảo' : 'Tỷ lệ phí tham khảo và chương trình liên kết', '', 'Thông tin do PVI Thành Đô cung cấp'],
-      ...(workshop ? [[workshop[1], '', data.published ? 'Đối chiếu 29/11/2026' : 'Đối chiếu 27/11/2026']] : []),
+      ...(workshop ? [[workshop[1], '', mercedes ? 'Đối chiếu 30/11/2026' : data.published ? 'Đối chiếu 29/11/2026' : 'Đối chiếu 27/11/2026']] : []),
       ...(electric ? [['Quy tắc Bảo hiểm tự nguyện xe ô tô, Điều 12–13', '', 'Tổng công ty Bảo hiểm PVI, Quyết định 500/QĐ-PVIBH năm 2025'], ['Các điều khoản bổ sung ĐKBS 008 và 019', '', 'Bản tham chiếu kèm Quyết định 114/QĐ-PVIBH']] : []),
     ],
     related: [{ href: '/kien-thuc/tinhphinhanhtheotenxe/', img: cover, w: coverWidth, h: coverHeight, k: 'Tra cứu theo mẫu xe', title: 'Tra cứu phí theo dòng xe', text: 'Chọn hãng và tìm mẫu xe khác để tính thử.' }],
@@ -209,7 +225,7 @@ ${electric ? `
 <p><a class="kb-link" href="${evFeePath}">Xem bảng phí xe điện và điều kiện bồi thường bộ pin cao áp</a>.</p>` : ''}
 ${business && !data.overview ? `<p><a class="kb-link" href="${vinfastBusinessRelated.href}">${vinfastBusinessRelated.text}</a>.</p>` : ''}
 ${data.editorial && !data.genericCover ? `<figure><img src="/assets/${cover}-800.webp" width="800" height="420" alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>Hình ảnh minh họa: ${esc(name)} tại khu tiếp nhận dịch vụ.</figcaption></figure>` : ''}
-<h2 id="xuong-lien-ket">${data.workshop ? `Cách xác nhận xưởng sửa chữa ${esc(brand)} với PVI` : `Kiểm tra xưởng ${esc(brand)} liên kết với PVI`}</h2>
+<h2 id="xuong-lien-ket">${mercedes ? 'Bảo hiểm PVI có liên kết với xưởng Mercedes-Benz nào?' : data.workshop ? `Cách xác nhận xưởng sửa chữa ${esc(brand)} với PVI` : `Kiểm tra xưởng ${esc(brand)} liên kết với PVI`}</h2>
 <p>${workshop ? esc(workshop[0]) : `PVI đã ký hợp tác với ${esc(brand)} theo thông tin từ PVI Thành Đô. Nếu muốn sửa tại một cơ sở cụ thể, gửi tên và địa chỉ xưởng để chuyên viên kiểm tra cơ sở tiếp nhận, điều kiện bảo lãnh và quyền lợi sửa chữa trên báo giá.`}</p>
 ${workshop ? '<p><a class="kb-link" href="/tin-tuc/gara-lien-ket-bao-hiem-pvi/">Tra cứu danh sách gara liên kết PVI</a>.</p>' : ''}
 <p>Để nhận báo phí, chuẩn bị phiên bản, năm sản xuất, mục đích sử dụng, hồ sơ bồi thường kỳ trước nếu có và tên xưởng muốn chọn. Xem <a class="kb-link" href="/san-pham/bao-hiem-vat-chat-xe/">quyền lợi bảo hiểm vật chất xe PVI</a>.</p>`;
