@@ -21,6 +21,7 @@ import * as kbNghiBu2027 from './articles/nghi-le-tet-2027-huong-luong-va-nghi-b
 import * as kbKhoSprinkler from './articles/bao-hiem-chay-no-kho-hang-sprinkler.mjs';
 import * as kbVfWild from './articles/bao-hiem-xe-ban-tai-dien-vinfast-vf-wild.mjs';
 import * as kbSantaFe from './articles/bao-hiem-than-vo-hyundai-santa-fe.mjs';
+import * as kbElectricCar from './articles/bao-hiem-o-to-dien-pvi.mjs';
 import * as kbLichSu from './articles/lich-su-nganh-bao-hiem.mjs';
 import { modelFeeArticles } from './articles/bao-hiem-xe-theo-hang.mjs';
 import * as kbDonVi from './articles/don-vi-thanh-vien-pvi.mjs';
@@ -74,6 +75,7 @@ export const posts = [
   kbLichSu.post,
   kbNoGas.post,
   kbSantaFe.post,
+  kbElectricCar.post,
   ...modelFeeArticles.map(({ post }) => post),
   kbLichLe2027.post,
   kbNghiBu2027.post,
@@ -546,6 +548,7 @@ ${feedbackBlock(p)}
 }
 
 renderKb(kbSantaFe);
+renderKb(kbElectricCar);
 renderKb(kbLichSu);
 for (const article of modelFeeArticles) renderKb(article);
 renderKb(kbCongTrinh);

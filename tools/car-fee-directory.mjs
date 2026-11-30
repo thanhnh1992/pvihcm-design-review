@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { normalizeCarName } from '../dist/car-fee-normalize.js';
 import carCatalogue from './data/car-fee-catalogue.json' with { type: 'json' };
 import { post as santaFe } from './articles/bao-hiem-than-vo-hyundai-santa-fe.mjs';
+import { evFeePath } from './articles/bao-hiem-o-to-dien-pvi.mjs';
 import { carElectricTerms, carFeeRows, isVinfastBusinessDefault, isVinfastElectric,
   vinfastBusinessLabel, vinfastBusinessPath, vinfastBusinessProfile, vinfastBusinessRate, vinfastBusinessTerms } from './car-fee-rates.mjs';
 import { carFeePriceExamples } from './data/car-fee-price-examples.mjs';
@@ -29,7 +30,7 @@ const published = {
 };
 const quoteOnly = new Set();
 const newPriceExamples = [];
-const curatedBrands = new Set(['Volvo', 'Mercedes-Benz', 'Subaru', 'VinFast', 'Kia', 'Mazda', 'Peugeot', 'Honda']);
+const curatedBrands = new Set(['Volvo', 'Mercedes-Benz', 'Subaru', 'VinFast', 'Kia', 'Mazda', 'Peugeot', 'Honda', 'Toyota', 'Hyundai']);
 
 for (const { brand, model, aliases, post, data } of modelFeeArticles) {
   if (data.archiveFromListing || data.overview) continue;
@@ -37,7 +38,7 @@ for (const { brand, model, aliases, post, data } of modelFeeArticles) {
   links[model] = post.path;
   for (const name of aliases) links[name] = post.path + (data.checks ? '#xe-' + carFeeModelAnchor(name) : '');
   if (!data.editorial && !isVinfastElectric(brand, model)) continue;
-  const review = data.profile?.startsWith('used') || data.profile === 'service';
+  const review = data.commercial || data.profile?.startsWith('used') || data.profile === 'service';
   for (const name of [model, ...aliases]) {
     const key = brand + ' ' + name;
     if (review || data.quoteOnlyAliases?.includes(name)) quoteOnly.add(key);
@@ -71,7 +72,7 @@ const feeCalculator = `<section class="car-fee-calculate" id="tinh-phi" data-car
     <label>Số tiền bảo hiểm (triệu đồng)<input type="number" min="1" step="any" required inputmode="decimal" placeholder="Ví dụ 650"></label>
   </div>
   <label class="car-fee-electric-choice"><input type="checkbox" data-electric-choice aria-controls="car-fee-electric-terms"> Xe điện · xem quyền lợi pin và động cơ</label>
-  <p id="car-fee-electric-terms" data-electric-terms>${carElectricTerms}</p>
+  <p id="car-fee-electric-terms" data-electric-terms>${carElectricTerms} <a href="${evFeePath}">Xem phí, quyền lợi và loại trừ pin xe điện</a>.</p>
   <p class="car-fee-result"><strong>Phí dự tính:</strong> <output>Nhập giá trị bảo hiểm để tính phí</output></p>
   <details class="car-fee-tariff">
     <summary>Xem các mốc tỷ lệ phí</summary>

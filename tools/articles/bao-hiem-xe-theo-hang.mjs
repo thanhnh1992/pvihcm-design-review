@@ -5,6 +5,8 @@ import { remainingModelFeeData } from '../data/car-fee-models-batch5.mjs';
 import { individualModelFeeData } from '../data/car-fee-models-batch6.mjs';
 import { mainstreamModelFeeData, mainstreamWorkshopEvidence } from '../data/car-fee-models-batch7.mjs';
 import { vinfastBusinessArticles, vinfastBusinessRelated } from '../data/car-fee-vinfast-business.mjs';
+import { toyotaHyundaiModels } from '../data/car-fee-toyota-hyundai.mjs';
+import { evFeePath } from './bao-hiem-o-to-dien-pvi.mjs';
 import { carFeeAtRate, carFeeBands, carFeeRows, carFeeText, formatCarMoney as money, carElectricTerms,
   isVinfastBusinessDefault, isVinfastElectric, vinfastBusinessLabel, vinfastBusinessProfile, vinfastBusinessRate, vinfastBusinessTerms } from '../car-fee-rates.mjs';
 
@@ -105,6 +107,7 @@ const models = [
   ...individualModelFeeData,
   ...mainstreamModelFeeData,
   ...vinfastBusinessArticles,
+  ...toyotaHyundaiModels,
 ];
 
 const feeText = (rate, value) => `${rate === carFeeBands.at(-1).rate ? 'Chỉ từ ' : ''}${money(carFeeAtRate(value * 1_000_000, rate))} đồng/năm`;
@@ -113,15 +116,15 @@ export const carFeeModelAnchor = (label) => label.normalize('NFD').replace(/\p{M
 export const modelFeeArticles = models.map((data) => {
   const { brand, model, logo, aliases = [], variants, slug, source, context, heading, advice, question, answer } = data;
   const name = data.fullName || brand + ' ' + (data.displayModel || model);
-  const workshop = data.market2020 ? mainstreamWorkshopEvidence[brand] : null;
+  const workshop = data.workshop || (data.market2020 ? mainstreamWorkshopEvidence[brand] : null);
   const id = 'bao-hiem-vat-chat-' + slug;
   const title = `Phí bảo hiểm vật chất ${name} bao nhiêu?`;
   const business = isVinfastElectric(brand, model) && !data.archiveFromListing;
   const businessDefault = business && isVinfastBusinessDefault(brand, model);
   const [, firstValue, firstRate] = variants[0] || [];
   const reviewOnly = Boolean(data.commercial || data.profile?.startsWith('used') || data.profile === 'service');
-  const electric = data.profile?.includes('electric') || (brand === 'VinFast' && data.profile === 'service');
-  const reviewLabel = data.commercial ? 'Xe chở hàng, cần báo phí riêng' : data.profile === 'service'
+  const electric = isVinfastElectric(brand, model) || data.profile?.includes('electric');
+  const reviewLabel = data.commercial ? 'Xe cần báo phí theo phân loại và công năng' : data.profile === 'service'
     ? 'Xe cần báo phí theo mục đích sử dụng' : reviewOnly ? 'Hồ sơ cần thẩm định riêng' : 'Xe kinh doanh, trên 3 năm hoặc tỷ lệ bồi thường cao';
   const example = businessDefault && firstValue ? feeText(vinfastBusinessRate, firstValue) : firstRate ? feeText(firstRate, firstValue) : 'Liên hệ chuyên viên để được báo phí';
   const lead = businessDefault
@@ -130,37 +133,42 @@ export const modelFeeArticles = models.map((data) => {
     : firstRate
     ? `Xem phí dự tính cho ${name} theo giá trị bảo hiểm và phiên bản. Với mốc ${money(firstValue)} triệu đồng, phí tham khảo là ${example.toLowerCase()} nếu hồ sơ đủ điều kiện.`
     : data.editorial ? context : `Xem giá hãng, điều khoản và hồ sơ cần gửi để được báo phí bảo hiểm ${name}. Mốc ${money(firstValue)} triệu đồng trong bài cần được báo phí riêng.`;
-  const cover = 'phi-bao-hiem-' + slug + '-minh-hoa';
-  const alt = `Ảnh minh họa ${name} tại khu tiếp nhận dịch vụ`;
+  const cover = data.cover || 'phi-bao-hiem-' + slug + '-minh-hoa';
+  const [coverWidth, coverHeight] = data.genericCover ? [1280, 853] : [1200, 630];
+  const alt = data.genericCover ? 'Tư vấn hồ sơ bảo hiểm ô tô' : `Ảnh minh họa ${name} tại khu tiếp nhận dịch vụ`;
+  const caption = data.genericCover ? 'Hình ảnh minh họa: tư vấn hồ sơ bảo hiểm ô tô.' : `Hình ảnh minh họa: ${name}.`;
   const post = {
-    slug: id, path: '/kien-thuc/bao-hiem-o-to/' + id + '/', date: data.updated || '2026-11-27',
-    dateText: data.updated ? '28/11/2026' : '27/11/2026', ...(business && !data.updated ? {updated:'2026-11-28'} : {}),
+    slug: id, path: '/kien-thuc/bao-hiem-o-to/' + id + '/', date: data.published || data.updated || '2026-11-27',
+    dateText: data.published ? data.published.split('-').reverse().join('/') : data.updated ? '28/11/2026' : '27/11/2026',
+    ...(business && !data.updated ? {updated:'2026-11-28'} : {}),
     cat: 'Kiến thức · Bảo hiểm vật chất xe', title, lead, image: '/assets/' + cover + '.webp',
-    imageWidth: 1200, imageHeight: 630, alt, readMin: 4,
+    imageWidth: coverWidth, imageHeight: coverHeight, alt, readMin: electric ? 5 : 4,
     noindex: Boolean(data.archiveFromListing),
   };
   return {
     data, brand, model, aliases, post, cover, internalLinksOnly: true,
     crumb: 'Bảo hiểm vật chất xe',
-    hero: { name: cover, w: 1200, h: 630, besideTitle: true, download: true, caption: `Hình ảnh minh họa: ${name}.` },
-    seo: { title, description: business ? `Tính phí bảo hiểm ${name}. Xe điện VinFast kinh doanh áp dụng mức 1,4% có bảo hiểm pin theo điều khoản PVI.` : `Tra phí bảo hiểm ${name} theo giá trị xe, xem các điều khoản và cách xác nhận xưởng ${brand} trong chương trình liên kết PVI.` },
+    hero: { name: cover, w: coverWidth, h: coverHeight, besideTitle: true, download: !data.genericCover, caption },
+    seo: { title, description: business ? `Tính phí bảo hiểm ${name}. Xe điện VinFast kinh doanh áp dụng mức 1,4% có bảo hiểm pin theo điều khoản PVI.` : electric ? `Tính phí bảo hiểm ${name}. Xem khi nào pin cao áp được bồi thường, các loại trừ và quyền lợi mô-tơ do nước.` : data.workshop ? `Tra phí bảo hiểm ${name} theo giá trị xe và xem cách xác nhận điều khoản, xưởng sửa chữa với PVI.` : `Tra phí bảo hiểm ${name} theo giá trị xe, xem các điều khoản và cách xác nhận xưởng ${brand} trong chương trình liên kết PVI.` },
     stylesheet: '/santa-fe-fee.css',
     script: '/santa-fe-fee.js',
     tocOptions: { startOpen: false, label: 'Tóm tắt nội dung' },
-    toc: [['bang-tinh-phi', 'Bảng tính phí'], ['dieu-khoan', 'Điều khoản cần kiểm tra'], ['xuong-lien-ket', 'Kiểm tra xưởng liên kết']],
+    toc: [['bang-tinh-phi', 'Bảng tính phí'], ['dieu-khoan', 'Điều khoản cần kiểm tra'], ['pin-cao-ap', 'Khi nào bồi thường pin'], ['pin-loai-tru', 'Các loại trừ về pin'], ['pin-va-mo-to-do-nuoc', 'Pin và mô-tơ khi ngập nước'], ['xuong-lien-ket', 'Kiểm tra xưởng']],
     faqs: [{ question, answer }, ...(business ? [
       { question: `Mức 1,4% có bảo hiểm pin ${name} không?`, answer: vinfastBusinessTerms },
+    ] : []), ...(electric ? [
+      { question: `Pin ${name} tự cháy khi đang sạc có được bảo hiểm không?`, answer: 'Pin tự phát sự cố thuộc nhóm loại trừ. Nếu xe cháy khi đang sạc, cần giám định để biết nguồn cháy và đối chiếu điều khoản pin đang áp dụng trên hồ sơ.' },
     ] : []), ...(data.editorial ? [
       { question: `Cần gửi thông tin nào để nhận báo phí bảo hiểm ${name}?`, answer: `Gửi đăng ký, năm sản xuất, phiên bản, mục đích sử dụng và ảnh hiện trạng. ${electric ? 'Với xe điện, gửi giấy tờ ghi nhận bộ pin cùng hồ sơ xe. ' : ''}Nếu đã có hợp đồng trước đó, bổ sung lịch sử bồi thường và tên xưởng muốn chọn để PVI kiểm tra.` },
       { question: `Khi nào cần xác nhận xưởng cho ${name}?`, answer: `Hỏi trước khi mua nếu bạn có xưởng muốn chọn. Gửi tên cơ sở, địa chỉ và phiên bản xe để đối chiếu việc tiếp nhận, khả năng sửa chữa và các điều kiện bảo lãnh trên báo giá.` },
     ] : [])],
     sources: [
-      [source, '', 'Đối chiếu 27/11/2026'],
+      [source, '', data.published ? 'Đối chiếu 29/11/2026' : 'Đối chiếu 27/11/2026'],
       [workshop ? 'Tỷ lệ phí tham khảo' : 'Tỷ lệ phí tham khảo và chương trình liên kết', '', 'Thông tin do PVI Thành Đô cung cấp'],
-      ...(workshop ? [[workshop[1], '', 'Đối chiếu 27/11/2026']] : []),
-      ...(business ? [['Điều khoản bổ sung Bảo hiểm tự nguyện xe ô tô, ĐKBS 019/XCG-PVI', '', 'Tổng công ty Bảo hiểm PVI']] : []),
+      ...(workshop ? [[workshop[1], '', data.published ? 'Đối chiếu 29/11/2026' : 'Đối chiếu 27/11/2026']] : []),
+      ...(electric ? [['Quy tắc Bảo hiểm tự nguyện xe ô tô, Điều 12–13', '', 'Tổng công ty Bảo hiểm PVI, Quyết định 500/QĐ-PVIBH năm 2025'], ['Các điều khoản bổ sung ĐKBS 008 và 019', '', 'Bản tham chiếu kèm Quyết định 114/QĐ-PVIBH']] : []),
     ],
-    related: [{ href: '/kien-thuc/tinhphinhanhtheotenxe/', img: cover, w: 1200, h: 630, k: 'Tra cứu theo mẫu xe', title: 'Tra cứu phí theo dòng xe', text: 'Chọn hãng và tìm mẫu xe khác để tính thử.' }],
+    related: [{ href: '/kien-thuc/tinhphinhanhtheotenxe/', img: cover, w: coverWidth, h: coverHeight, k: 'Tra cứu theo mẫu xe', title: 'Tra cứu phí theo dòng xe', text: 'Chọn hãng và tìm mẫu xe khác để tính thử.' }],
     disclaimer: 'Phép tính dùng để dự trù phí 12 tháng. Thuế, phí bổ sung, quyền lợi và điều kiện bảo lãnh theo báo giá và hợp đồng được PVI chấp thuận.',
     body() {
       return `
@@ -191,9 +199,17 @@ ${businessDefault ? '' : `<details><summary>Xem bốn mốc tỷ lệ phí${busi
 <h2 id="dieu-khoan">${esc(heading)}</h2>
 <p>${esc(advice)}</p>
 ${electric && !business ? `<p>${esc(carElectricTerms)}</p>` : ''}
+${electric ? `
+<h2 id="pin-cao-ap">Khi nào PVI xem xét bồi thường pin ${esc(name)}?</h2>
+<p>PVI có thể bồi thường pin cao áp nếu đã nhận bảo hiểm cho pin và thiệt hại do sự kiện thuộc phạm vi hợp đồng. Ví dụ, một cú va chạm làm hỏng gầm và bộ pin cùng lúc. Bản ĐKBS 019 công khai kèm Quyết định 114 yêu cầu pin đang lắp trên xe và hư cùng lúc, cùng nguyên nhân với bộ phận khác trong cùng vụ tai nạn.</p>
+<h2 id="pin-loai-tru">Những trường hợp hỏng pin nào bị loại trừ?</h2>
+<p>Pin tự cháy, tự nổ, quá tải hoặc đoản mạch thuộc nhóm loại trừ. Các trường hợp khác gồm hao mòn tự nhiên, lỗi sản xuất, thiết bị không tương thích, thao tác sai hướng dẫn kỹ thuật, pin đã tháo khỏi xe hoặc hồ sơ khai báo pin thiếu thông tin. Kiểm tra nguyên nhân ghi nhận sau giám định và điều khoản áp dụng.</p>
+<h2 id="pin-va-mo-to-do-nuoc">Xe điện ngập nước thì xem điều khoản nào?</h2>
+<p>ĐKBS 008 trong tài liệu của PVI đề cập đến thiệt hại mô-tơ do nước khi người lái vô ý đi vào vùng ngập. Nếu pin cũng hỏng, giám định riêng nguyên nhân phần pin. Hỏi rõ giá trị được bảo hiểm, mức khấu trừ pin từng vụ và cách tính nếu phải thay mới.</p>
+<p><a class="kb-link" href="${evFeePath}">Xem bảng phí xe điện và điều kiện bồi thường bộ pin cao áp</a>.</p>` : ''}
 ${business && !data.overview ? `<p><a class="kb-link" href="${vinfastBusinessRelated.href}">${vinfastBusinessRelated.text}</a>.</p>` : ''}
-${data.editorial ? `<figure><img src="/assets/${cover}-800.webp" width="800" height="420" alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>Hình ảnh minh họa: ${esc(name)} tại khu tiếp nhận dịch vụ.</figcaption></figure>` : ''}
-<h2 id="xuong-lien-ket">Kiểm tra xưởng ${esc(brand)} liên kết với PVI</h2>
+${data.editorial && !data.genericCover ? `<figure><img src="/assets/${cover}-800.webp" width="800" height="420" alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>Hình ảnh minh họa: ${esc(name)} tại khu tiếp nhận dịch vụ.</figcaption></figure>` : ''}
+<h2 id="xuong-lien-ket">${data.workshop ? `Cách xác nhận xưởng sửa chữa ${esc(brand)} với PVI` : `Kiểm tra xưởng ${esc(brand)} liên kết với PVI`}</h2>
 <p>${workshop ? esc(workshop[0]) : `PVI đã ký hợp tác với ${esc(brand)} theo thông tin từ PVI Thành Đô. Nếu muốn sửa tại một cơ sở cụ thể, gửi tên và địa chỉ xưởng để chuyên viên kiểm tra cơ sở tiếp nhận, điều kiện bảo lãnh và quyền lợi sửa chữa trên báo giá.`}</p>
 ${workshop ? '<p><a class="kb-link" href="/tin-tuc/gara-lien-ket-bao-hiem-pvi/">Tra cứu danh sách gara liên kết PVI</a>.</p>' : ''}
 <p>Để nhận báo phí, chuẩn bị phiên bản, năm sản xuất, mục đích sử dụng, hồ sơ bồi thường kỳ trước nếu có và tên xưởng muốn chọn. Xem <a class="kb-link" href="/san-pham/bao-hiem-vat-chat-xe/">quyền lợi bảo hiểm vật chất xe PVI</a>.</p>`;
