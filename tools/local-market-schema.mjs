@@ -5,6 +5,16 @@ export const localJsonLd = node => '<script type="application/ld+json">' +
 
 const ref = id => ({ '@id': id });
 const absolute = path => SITE + path;
+// Tuyên bố quyền trùng với XMP của bộ ảnh bìa địa phương do PVIHCM dựng.
+const PVIHCM_COVER_RIGHTS = 'Ảnh minh họa dựng riêng cho PVIHCM. Chủ sở hữu phần thiết kế trình bày: Công ty Bảo hiểm PVI Thành Đô.';
+
+export function localCoverAttribution(photo) {
+  if (photo.creator !== 'PVIHCM') return {};
+  return {
+    creator: { '@type': 'Organization', name: photo.creator },
+    copyrightNotice: PVIHCM_COVER_RIGHTS,
+  };
+}
 
 export function localBreadcrumb(trail) {
   return '<nav class="bd-crumb" aria-label="Đường dẫn">' + trail.map(([name, path], index) =>
@@ -49,6 +59,7 @@ export function localPageSchema({ path, title, description, trail, area, office,
   if (photo) graph.push({
     '@type': 'ImageObject', '@id': imageId, contentUrl: absolute('/assets/' + photo.stem + '.webp'),
     width: 1200, height: 630, name: photo.alt, caption: photo.caption, creditText: photo.creator,
+    ...localCoverAttribution(photo),
     ...(photo.place ? { contentLocation: { '@type': 'Place', name: photo.place, containedInPlace: ref(areaId) } } : {}),
   });
   if (serviceType) graph.push({
