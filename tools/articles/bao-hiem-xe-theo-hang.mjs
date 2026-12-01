@@ -7,6 +7,7 @@ import { mainstreamModelFeeData, mainstreamWorkshopEvidence } from '../data/car-
 import { vinfastBusinessArticles, vinfastBusinessRelated } from '../data/car-fee-vinfast-business.mjs';
 import { toyotaHyundaiModels } from '../data/car-fee-toyota-hyundai.mjs';
 import { mercedesNewModels, mercedesWorkshop } from '../data/car-fee-mercedes-benz.mjs';
+import photoCredits from '../data/car-fee-photo-credits.json' with { type: 'json' };
 import { evFeePath } from './bao-hiem-o-to-dien-pvi.mjs';
 import { carFeeAtRate, carFeeBands, carFeeRows, carFeeText, formatCarMoney as money, carElectricTerms,
   isVinfastBusinessDefault, isVinfastElectric, vinfastBusinessLabel, vinfastBusinessProfile, vinfastBusinessRate, vinfastBusinessTerms } from '../car-fee-rates.mjs';
@@ -143,10 +144,11 @@ export const modelFeeArticles = models.map((data) => {
   const mercedesDescription = electric
     ? `Tính phí bảo hiểm ${name} và xem khi nào PVI bồi thường pin cao áp, loại trừ nào áp dụng và cách xác nhận xưởng liên kết.`
     : `Tra phí bảo hiểm ${name} theo phiên bản. Xem xưởng Mercedes-Benz liên kết với PVI và cách xác nhận bảo lãnh trước khi sửa xe.`;
-  const cover = data.cover || 'phi-bao-hiem-' + slug + '-minh-hoa';
-  const [coverWidth, coverHeight] = data.genericCover ? [1280, 853] : [1200, 630];
-  const alt = data.genericCover ? 'Tư vấn hồ sơ bảo hiểm ô tô' : `Ảnh minh họa ${name} tại khu tiếp nhận dịch vụ`;
-  const caption = data.genericCover ? 'Hình ảnh minh họa: tư vấn hồ sơ bảo hiểm ô tô.' : `Hình ảnh minh họa: ${name}.`;
+  const cover = 'phi-bao-hiem-' + slug + '-minh-hoa';
+  const [coverWidth, coverHeight] = [1200, 630];
+  const photoCredit = photoCredits[slug];
+  const alt = photoCredit ? `${name} trên ảnh bìa bài phí bảo hiểm PVI` : `Ảnh minh họa ${name} tại khu tiếp nhận dịch vụ`;
+  const caption = `Hình ảnh minh họa: ${name}.${photoCredit ? ' Nguồn ảnh: ' + photoCredit + '.' : ''}`;
   const post = {
     slug: id, path: '/kien-thuc/bao-hiem-o-to/' + id + '/', date: data.published || data.updated || '2026-11-27',
     dateText: data.published ? data.published.split('-').reverse().join('/') : data.updated ? '28/11/2026' : '27/11/2026',
@@ -158,7 +160,7 @@ export const modelFeeArticles = models.map((data) => {
   return {
     data, brand, model, aliases, post, cover, internalLinksOnly: true,
     crumb: 'Bảo hiểm vật chất xe',
-    hero: { name: cover, w: coverWidth, h: coverHeight, besideTitle: true, download: !data.genericCover, caption },
+    hero: { name: cover, w: coverWidth, h: coverHeight, besideTitle: true, download: !photoCredit, caption },
     seo: {
       title: mercedes ? (mercedesSeoTitle.length <= 60 ? mercedesSeoTitle : `Phí bảo hiểm ${name} PVI`) : title,
       description: mercedes ? mercedesDescription : business ? `Tính phí bảo hiểm ${name}. Xe điện VinFast kinh doanh áp dụng mức 1,4% có bảo hiểm pin theo điều khoản PVI.` : electric ? `Tính phí bảo hiểm ${name}. Xem khi nào pin cao áp được bồi thường, các loại trừ và quyền lợi mô-tơ do nước.` : data.workshop ? `Tra phí bảo hiểm ${name} theo giá trị xe và xem cách xác nhận điều khoản, xưởng sửa chữa với PVI.` : `Tra phí bảo hiểm ${name} theo giá trị xe, xem các điều khoản và cách xác nhận xưởng ${brand} trong chương trình liên kết PVI.`,
@@ -224,7 +226,7 @@ ${electric ? `
 <p>ĐKBS 008 trong tài liệu của PVI đề cập đến thiệt hại mô-tơ do nước khi người lái vô ý đi vào vùng ngập. Nếu pin cũng hỏng, giám định riêng nguyên nhân phần pin. Hỏi rõ giá trị được bảo hiểm, mức khấu trừ pin từng vụ và cách tính nếu phải thay mới.</p>
 <p><a class="kb-link" href="${evFeePath}">Xem bảng phí xe điện và điều kiện bồi thường bộ pin cao áp</a>.</p>` : ''}
 ${business && !data.overview ? `<p><a class="kb-link" href="${vinfastBusinessRelated.href}">${vinfastBusinessRelated.text}</a>.</p>` : ''}
-${data.editorial && !data.genericCover ? `<figure><img src="/assets/${cover}-800.webp" width="800" height="420" alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>Hình ảnh minh họa: ${esc(name)} tại khu tiếp nhận dịch vụ.</figcaption></figure>` : ''}
+${data.editorial && !photoCredit ? `<figure><img src="/assets/${cover}-800.webp" width="800" height="420" alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>Hình ảnh minh họa: ${esc(name)} tại khu tiếp nhận dịch vụ.</figcaption></figure>` : ''}
 <h2 id="xuong-lien-ket">${mercedes ? 'Bảo hiểm PVI có liên kết với xưởng Mercedes-Benz nào?' : data.workshop ? `Cách xác nhận xưởng sửa chữa ${esc(brand)} với PVI` : `Kiểm tra xưởng ${esc(brand)} liên kết với PVI`}</h2>
 <p>${workshop ? esc(workshop[0]) : `PVI đã ký hợp tác với ${esc(brand)} theo thông tin từ PVI Thành Đô. Nếu muốn sửa tại một cơ sở cụ thể, gửi tên và địa chỉ xưởng để chuyên viên kiểm tra cơ sở tiếp nhận, điều kiện bảo lãnh và quyền lợi sửa chữa trên báo giá.`}</p>
 ${workshop ? '<p><a class="kb-link" href="/tin-tuc/gara-lien-ket-bao-hiem-pvi/">Tra cứu danh sách gara liên kết PVI</a>.</p>' : ''}

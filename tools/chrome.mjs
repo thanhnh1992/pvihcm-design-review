@@ -25,7 +25,10 @@ export const t = (s) => esc(clean(s));
 // Ảnh phải có sẵn /assets/<tên>-480.webp và -800.webp (tools/srcset.mjs, AGENTS.md mục Hiệu năng).
 // Ảnh đã thay nội dung nhưng giữ tên file: gắn ?v= để vượt cache 30 ngày của /assets/ (vercel.json).
 export const ASSET_VER = { 'bao-hiem-than-vo-hyundai-santa-fe-pvi-v2': 'watermark-1', 'bat-buoc': '20261110', 'tai-nan': '20261110', 'chay-no': '20261110', 'hang-hoa': '20261110', 'hero-cong-trinh': '20261110', 'hero-suc-khoe': '20261110', 'hero-du-lich': '20261110', 'tu-van-xe-o-to': '20261110', 'tn-bao-hiem-tai-nan-la-gi': '20261116', 'tn-bao-hiem-tai-nan-bao-nhieu-tien': '20261116', 'tn-te-xe-may-co-duoc-bao-hiem-tai-nan-chi-tra': '20261116' };
-export const av = (name) => (ASSET_VER[name] ? `?v=${ASSET_VER[name]}` : '');
+export function av(name) {
+  const version = /^phi-bao-hiem-.+-minh-hoa$/.test(name) ? '20261201' : ASSET_VER[name];
+  return version ? `?v=${version}` : '';
+}
 export const articleSrcset = (base, w) => {
   const parts = [480, 800].filter((x) => x < w).map((x) => `/assets/${base}-${x}.webp${av(base)} ${x}w`);
   return parts.length ? ` srcset="${parts.join(', ')}, /assets/${base}.webp${av(base)} ${w}w" sizes="(max-width:820px) 92vw, 720px"` : '';

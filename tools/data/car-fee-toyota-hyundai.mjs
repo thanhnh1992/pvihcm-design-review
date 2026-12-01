@@ -21,7 +21,6 @@ function model(brand, name, slug, variants, context, heading, advice, question, 
       ? [toyotaWorkshop, 'Toyota Việt Nam, danh sách đại lý chính hãng']
       : [hyundaiAutoCare, 'Hyundai Thành Công, thông báo ra mắt Hyundai Auto Care'],
     context, heading, advice, question, answer,
-    cover: 'tu-van-xe-o-to', genericCover: true,
     editorial: true, market2020: true, published: '2026-11-30',
     ...options,
   };

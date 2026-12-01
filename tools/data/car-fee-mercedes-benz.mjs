@@ -14,7 +14,6 @@ function mercedes(model, slug, price, context, heading, advice, question, answer
     variants: [['Giá khởi điểm hãng công bố', price, startingRate]],
     source, context, heading, advice, question, answer, profile,
     editorial: true, market2020: true, published: '2026-11-30',
-    cover: 'tu-van-xe-o-to', genericCover: true,
   };
 }
 

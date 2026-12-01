@@ -28,7 +28,7 @@ export const sources = [
 ];
 export const related = [
   { href: vinfastBusinessPath, img: cover, w: 1200, h: 630, k: 'VinFast', title: 'Phí bảo hiểm VinFast chạy dịch vụ', text: 'Xem ví dụ phí theo từng mẫu xe kinh doanh.' },
-  { href: ioniqPath, img: 'tu-van-xe-o-to', w: 1280, h: 853, k: 'Hyundai', title: 'Tính phí bảo hiểm Hyundai IONIQ 5', text: 'So giá tham chiếu của Exclusive và Prestige, kiểm tra quyền lợi pin cao áp.' },
+  { href: ioniqPath, img: 'phi-bao-hiem-hyundai-ioniq-5-minh-hoa', w: 1200, h: 630, k: 'Hyundai', title: 'Tính phí bảo hiểm Hyundai IONIQ 5', text: 'So giá tham chiếu của Exclusive và Prestige, kiểm tra quyền lợi pin cao áp.' },
 ];
 export const disclaimer = 'Phí dự tính và ví dụ bồi thường dùng để tham khảo. Mức phí, phạm vi và khấu trừ áp dụng theo báo giá và hợp đồng được PVI chấp thuận.';
 export const faqs = [
