@@ -66,7 +66,7 @@ if (calculator) {
   let selected;
   document.querySelector('.car-fee-groups').addEventListener('click', (event) => {
     const link = event.target.closest('.car-fee-model');
-    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (!link || link.getAttribute('href') !== '#tinh-phi' || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     const item = link.closest('[data-model]');
     const model = item.dataset.model;

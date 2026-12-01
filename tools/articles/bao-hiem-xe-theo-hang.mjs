@@ -186,7 +186,6 @@ export const modelFeeArticles = models.map((data) => {
       ...(workshop ? [[workshop[1], '', mercedes ? 'Đối chiếu 30/11/2026' : data.published ? 'Đối chiếu 29/11/2026' : 'Đối chiếu 27/11/2026']] : []),
       ...(electric ? [['Quy tắc Bảo hiểm tự nguyện xe ô tô, Điều 12–13', '', 'Tổng công ty Bảo hiểm PVI, Quyết định 500/QĐ-PVIBH năm 2025'], ['Các điều khoản bổ sung ĐKBS 008 và 019', '', 'Bản tham chiếu kèm Quyết định 114/QĐ-PVIBH']] : []),
     ],
-    related: [{ href: '/kien-thuc/tinhphinhanhtheotenxe/', img: cover, w: coverWidth, h: coverHeight, k: 'Tra cứu theo mẫu xe', title: 'Tra cứu phí theo dòng xe', text: 'Chọn hãng và tìm mẫu xe khác để tính thử.' }],
     disclaimer: 'Phép tính dùng để dự trù phí 12 tháng. Thuế, phí bổ sung, quyền lợi và điều kiện bảo lãnh theo báo giá và hợp đồng được PVI chấp thuận.',
     body() {
       return `

@@ -11,7 +11,7 @@ import { carFeeModelAnchor, modelFeeArticles } from './articles/bao-hiem-xe-theo
 
 export const CAR_FEE_PATH = '/kien-thuc/tinhphinhanhtheotenxe/';
 export const CAR_FEE_TITLE = 'Tra cứu phí bảo hiểm theo dòng xe';
-const stylesheet = '/car-fee-directory.css';
+const stylesheet = '/car-fee-directory.css?v=20261201';
 
 export const carFeeStyles = `<link rel="stylesheet" href="${stylesheet}">`;
 
@@ -99,8 +99,8 @@ export function renderCarFeeDirectory() {
         </nav>
         <div class="car-fee-directory-head">
           <h1>${CAR_FEE_TITLE}</h1>
-          <p>Tra phí vật chất cho ${count.toLocaleString('vi-VN')} dòng xe thuộc ${groups.length} hãng. Chọn mẫu xe để tính phí. Mẫu đã có bài riêng sẽ hiện thêm liên kết đọc bài.</p>
-          <p>Loạt hướng dẫn Volvo, Mercedes-Benz, Subaru, VinFast, Kia, Mazda, Peugeot và Honda tập trung vào xe phổ biến có đời sản xuất từ năm 2020.</p>
+          <p>Tra phí vật chất cho ${count.toLocaleString('vi-VN')} dòng xe thuộc ${groups.length} hãng. Chọn tên xe để mở bài hướng dẫn và bảng phí. Với mẫu đang chờ bài riêng, tên xe dẫn đến ô tính phí tham khảo.</p>
+          <p>Các bài theo mẫu tập trung vào xe sản xuất từ năm 2020 trở đi.</p>
           <p><a href="${vinfastBusinessPath}">So phí VinFast điện kinh doanh 1,4% có bảo hiểm pin</a></p>
         </div>
         ${feeCalculator}
@@ -122,7 +122,7 @@ export function renderCarFeeDirectory() {
             ${logo ? `<img class="car-fee-brand-mark" src="${logo}" alt="" width="170" height="105" loading="lazy" decoding="async">` : ''}
             <ul aria-label="Dòng xe ${esc(brand)}" tabindex="0">${models.map((model) => {
               const url = published[brand]?.[model];
-              return `<li data-model="${esc(model)}"${quoteOnly.has(brand + ' ' + model) ? ' data-quote-only' : ''}${isVinfastElectric(brand, model) ? ' data-vinfast-business' : ''}${isVinfastBusinessDefault(brand, model) ? ' data-vinfast-business-default' : ''}><a class="car-fee-model" href="#tinh-phi">${esc(model)}</a>${url ? `<a class="car-fee-guide" href="${url}" aria-label="Đọc bài về ${esc(brand + ' ' + model)}">Đọc bài <span aria-hidden="true">&rarr;</span></a>` : ''}</li>`;
+              return `<li data-model="${esc(model)}"${quoteOnly.has(brand + ' ' + model) ? ' data-quote-only' : ''}${isVinfastElectric(brand, model) ? ' data-vinfast-business' : ''}${isVinfastBusinessDefault(brand, model) ? ' data-vinfast-business-default' : ''}><a class="car-fee-model" href="${esc(url || '#tinh-phi')}"${url ? ' data-same-tab' : ''}>${esc(model)}${url ? ' <span aria-hidden="true">&rarr;</span>' : ''}</a></li>`;
             }).join('')}</ul>
             </div>
           </details>`;
@@ -138,7 +138,7 @@ export function renderCarFeeDirectory() {
     title: CAR_FEE_TITLE + ' | PVI Thành Đô',
     description: 'Tìm dòng xe theo hãng và xem hướng dẫn tính phí bảo hiểm vật chất ô tô cho từng mẫu tại PVI Thành Đô.',
     extraCss: carFeeStyles,
-    scripts: '<script src="/santa-fe-fee.js" defer></script><script type="module" src="/car-fee-directory.js"></script>',
+    scripts: '<script src="/santa-fe-fee.js" defer></script><script type="module" src="/car-fee-directory.js?v=20261201"></script>',
     head: breadcrumbJsonLd(CAR_FEE_PATH, CAR_FEE_TITLE),
     main,
   });

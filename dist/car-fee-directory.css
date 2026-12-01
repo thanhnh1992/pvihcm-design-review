@@ -360,11 +360,6 @@
   overflow-wrap: anywhere;
 }
 
-.car-fee-brand .car-fee-guide {
-  flex-shrink: 0;
-  font-size: 13px;
-}
-
 .car-fee-model[aria-current] {
   color: #a61c22;
 }

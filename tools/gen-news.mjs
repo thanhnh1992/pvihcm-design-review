@@ -24,6 +24,7 @@ import * as kbSantaFe from './articles/bao-hiem-than-vo-hyundai-santa-fe.mjs';
 import * as kbElectricCar from './articles/bao-hiem-o-to-dien-pvi.mjs';
 import * as kbLichSu from './articles/lich-su-nganh-bao-hiem.mjs';
 import { modelFeeArticles } from './articles/bao-hiem-xe-theo-hang.mjs';
+import { relatedCarArticles } from './car-fee-related.mjs';
 import * as kbDonVi from './articles/don-vi-thanh-vien-pvi.mjs';
 import * as kbPvi27045 from './articles/bao-hiem-pvi-ve-dich-som-2026.mjs';
 import { binhDuongGuides } from './articles/binh-duong-guides.mjs';
@@ -70,6 +71,12 @@ const write = (rel, html) => {
 
 /* ── Danh sách bài, mới nhất lên đầu ── */
 const postUrl = (post) => post.path || `/tin-tuc/${post.slug}/`;
+const carArticleEntries = [
+  ...modelFeeArticles,
+  { ...kbSantaFe, brand: 'Hyundai', model: 'Santa Fe', data: { slug: 'hyundai-santa-fe', variants: [['Santa Fe 2023', 917]] } },
+  { ...kbVfWild, brand: 'VinFast', model: 'VF Wild', data: { slug: 'vinfast-vf-wild', profile: 'electric', variants: [['VF Wild', 860]] } },
+];
+const carArticleBySlug = new Map(carArticleEntries.map((article) => [article.post.slug, article]));
 
 export const posts = [
   kbLichSu.post,
@@ -473,6 +480,14 @@ const img = (name, alt, sizes, eager = false) => pic(name, { alt, sizes, eager }
 function renderKb(A) {
   const p = A.post;
   const P = postUrl(p);
+  const carArticle = carArticleBySlug.get(p.slug);
+  const relatedHeading = carArticle ? 'Bài viết về các xe tương tự' : 'Sản phẩm liên quan';
+  const related = carArticle ? relatedCarArticles(carArticle, carArticleEntries, postUrl) : A.related;
+  const carLinks = carArticle ? `<nav class="kb-car-links" aria-label="Tra cứu bảo hiểm ô tô">
+<a href="${CAR_FEE_PATH}">Tra cứu phí theo tên xe</a>
+<a href="/san-pham/bao-hiem-vat-chat-xe/">Quyền lợi bảo hiểm vật chất xe</a>
+<a href="/kien-thuc/bao-hiem-o-to/">Kiến thức bảo hiểm ô tô</a>
+</nav>` : '';
   const topTools = P.startsWith('/kien-thuc/');
   // Khu Kiến thức theo sản phẩm (16/11/2026): bài kiến thức, trải nghiệm hiện đường dẫn Kiến thức › Sản phẩm; bài tin giữ Tin tức.
   const HB = hubOf(p.slug);
@@ -494,7 +509,7 @@ function renderKb(A) {
   const bodyHtml = ensureH2Ids(A.body({ img, pic, ctaRow }));
   const endHtml = A.endMatter ? ensureH2Ids(A.endMatter()) : '';
   const faq = !A.faqs.length ? '' : `<h2 id="cau-hoi">Câu hỏi thường gặp</h2><div class="kb-faq">${A.faqs.map((f) => `<details><summary>${t(f.question)}</summary><p>${t(f.answer)}</p></details>`).join('')}</div>`;
-  const toc = tocHtml(tocEntries(bodyHtml + '<h2 id="san-pham">Sản phẩm liên quan</h2>' + (A.faqs.length ? '<h2 id="cau-hoi">Câu hỏi thường gặp</h2>' : '') + endHtml, A.toc.map(([id, label]) => [id, clean(label)])), { inline: topTools, ...A.tocOptions });
+  const toc = tocHtml(tocEntries(bodyHtml + `<h2 id="san-pham">${relatedHeading}</h2>` + (A.faqs.length ? '<h2 id="cau-hoi">Câu hỏi thường gặp</h2>' : '') + endHtml, A.toc.map(([id, label]) => [id, id === 'san-pham' && carArticle ? relatedHeading : clean(label)])), { inline: topTools, ...A.tocOptions });
   const tocScript = '<script>(function(){var d=document.querySelector(\'.kb-toc details\');if(d&&window.matchMedia(\'(min-width:901px)\').matches)d.open=true;})();</script>';
   const rating = topTools || p.ratingTop ? `<p class="kb-rating" data-rating-top><strong>Đánh giá bài viết</strong>${p.ratingTop ? '<span aria-hidden="true">☆☆☆☆☆</span>' : ''}<span data-rating-status role="status">Đang tải đánh giá…</span><a href="#fb-h" data-rating-link hidden>Gửi đánh giá</a></p>` : '';
   const lead = t(p.lead);
@@ -517,8 +532,9 @@ ${topTools ? '' : toc + '\n' + tocScript}
 <div class="kb-main">
 <div class="kb-col">
 ${bodyHtml}
-${hubBlock}<h2 id="san-pham">Sản phẩm liên quan</h2>
-<ul class="kb-products">${A.related.map((r) => `<li><a href="${r.href}">${pic(r.img, { w: r.w, h: r.h, sizes: '(max-width:900px) 40vw, 200px' })}<span><em>${t(r.k)}</em><b>${t(r.title)}</b><small>${t(r.text)}</small></span><i aria-hidden="true">&rarr;</i></a></li>`).join('')}</ul>
+${hubBlock}<h2 id="san-pham">${relatedHeading}</h2>
+<ul class="kb-products${carArticle ? ' kb-car-related' : ''}">${related.map((r) => `<li><a href="${r.href}">${pic(r.img, { w: r.w, h: r.h, alt: r.alt, sizes: carArticle ? '(max-width:900px) 132px, 150px' : '(max-width:900px) 40vw, 200px' })}<span><em>${t(r.k)}</em><b>${t(r.title)}</b>${r.text ? `<small>${t(r.text)}</small>` : ''}</span><i aria-hidden="true">&rarr;</i></a></li>`).join('')}</ul>
+${carLinks}
 ${faq}
 <h2 id="nguon">Nguồn tham chiếu</h2>
 <ul class="art-sources">${A.sources.map(([name, href, org]) => href.startsWith('/') ? `<li><a href="${href}"><b>${esc(name)}</b><span>${esc(org)}</span><i aria-hidden="true">&rarr;</i></a></li>` : `<li><p class="src"><b>${esc(name)}</b><span>${esc(org)}</span></p></li>`).join('')}</ul>
