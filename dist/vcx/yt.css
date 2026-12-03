@@ -1,4 +1,11 @@
 /* Video YouTube đầu trang vật chất xe (ảnh bìa + nút phát, bấm mới tải YouTube) */
+/* Canh mép trên khung video gần hàng tiêu đề, dù phần mô tả bên trái dài hơn. */
+@media (width > 1024px) {
+  .vcx-heroGrid > .yt-facade { align-self: start; margin-block-start: 30px; }
+}
+@media (max-width: 1024px) {
+  .vcx-heroGrid { row-gap: 26px; }
+}
 .yt-facade .yt-play, .yt-facade .yt-frame { aspect-ratio: 16 / 9; border: 0; border-radius: 22px; box-shadow: 0 18px 50px rgba(17, 38, 66, .16); display: block; overflow: hidden; width: 100%; }
 .yt-facade .yt-play { background: #dfeaf6; cursor: pointer; padding: 0; position: relative; }
 .yt-facade .yt-frame { height: auto; }
