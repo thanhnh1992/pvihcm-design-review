@@ -108,7 +108,7 @@ console.log('wrote dist/san-pham/bao-hiem-o-to/index.html', html.length, 'byte')
 
 /* ── Trang đặt mua: bản chuyển của app/bao-hiem-o-to/dat-mua/page.tsx ──
    Form do dist/o-to/dat-mua.js vẽ (cần JavaScript); chưa chạy được JS thì khách vẫn có số gọi và Zalo.
-   Đơn gửi về api/dat-hang-tnds.mjs, ghi Google Sheet. noindex giống bản gốc. */
+   Đơn gửi về api/dat-hang-tnds.mjs, ghi Google Sheet. */
 const ORDER_PATH = PATH + 'dat-mua/';
 const orderMain = `<div class="oto-page"><div class="auto-page accident-page accident-order-page tnds-order-page">
 <section class="shell accident-order-shell"><div class="accident-order-intro"><span class="accident-order-eyebrow">ĐẶT MUA · TNDS BẮT BUỘC Ô TÔ</span><h1>Chốt đơn bảo hiểm TNDS cho xe của anh/chị</h1>
@@ -122,7 +122,6 @@ const orderHtml = page({
   path: ORDER_PATH, title: 'Đặt mua Bảo hiểm TNDS bắt buộc ô tô PVI | Giảm 10% mua online',
   description: 'Điền đơn đặt mua bảo hiểm trách nhiệm dân sự bắt buộc cho ô tô, xem ngay phí sau ưu đãi và gửi thẳng cho nhân viên Bảo hiểm PVI Thành Đô.',
   image: '/assets/o-to/og-o-to.webp', bodyClass: 'fire oto', extraCss: '<link rel="stylesheet" href="/o-to.css">',
-  head: '<meta name="robots" content="noindex, follow">',
   scripts: '<script type="module" src="/o-to/dat-mua.js"></script>', main: orderMain,
 });
 fs.mkdirSync(path.join(DIST, 'san-pham/bao-hiem-o-to/dat-mua'), { recursive: true });
