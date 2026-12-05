@@ -175,7 +175,8 @@ const main = `<div class="vcx-page">
 <p class="vcx-tagline">An tâm bảo vệ xe cùng Bảo hiểm PVI</p>
 <p class="vcx-lead">Bảo hiểm PVI dẫn đầu thị phần bảo hiểm phi nhân thọ Việt Nam năm 2025 và có hơn 20 năm kinh nghiệm bảo hiểm xe cơ giới. Với mạng lưới hơn 700 gara và showroom liên kết trên toàn quốc cùng đội ngũ tư vấn, giám định và bồi thường giàu kinh nghiệm, chúng tôi đồng hành cùng chủ xe từ khi chọn quyền lợi đến khi cần sửa chữa và giải quyết bồi thường.</p>
 <div class="vcx-heroActions"><a class="vcx-primary" href="#bao-phi">Nhận báo phí</a><a class="vcx-secondary" href="#quyen-loi">Xem quyền lợi</a></div>
-<dl class="vcx-facts"><div><dt>Khấu trừ chung</dt><dd>500.000 đ/vụ</dd></div><div><dt>Bảo lãnh sửa chữa</dt><dd><a href="${GARA_URL}" target="_blank" rel="nofollow" aria-label="Mở danh sách gara liên kết PVI trong tab mới">Gara liên kết PVI <span aria-hidden="true">↗</span></a></dd></div><div><dt>Quy tắc bảo hiểm</dt><dd><a href="${currentRulesPdf}" target="_blank" rel="nofollow" aria-label="Mở PDF quy tắc bảo hiểm tự nguyện xe ô tô, hiệu lực 01/07/2025, trong tab mới">Hiệu lực 01/07/2025 <span aria-hidden="true">↗</span></a></dd></div></dl>
+<dl class="vcx-facts"><div><dt>Khấu trừ chung</dt><dd>500.000 đ/vụ</dd></div><div><dt>Bảo lãnh sửa chữa</dt><dd><a href="${GARA_URL}" target="_blank" rel="nofollow" aria-label="Mở danh sách gara liên kết PVI trong tab mới">Gara liên kết PVI <span aria-hidden="true">↗</span></a></dd></div>
+<div class="vcx-ruleFact"><dt>Quy tắc bảo hiểm</dt><dd><a class="vcx-ruleLink" href="${currentRulesPdf}" target="_blank" aria-label="Mở PDF quy tắc bảo hiểm tự nguyện xe ô tô, hiệu lực 01/07/2025, trong tab mới">Hiệu lực <time datetime="2025-07-01">01/07/2025</time> <span aria-hidden="true">↗</span></a></dd></div></dl>
 </div>
 <figure class="vcx-video yt-facade"><button type="button" class="yt-play" data-yt="${YT.id}" data-title="${esc(YT.title)}" aria-label="Phát video: ${esc(YT.title)} (1 phút 57 giây)"><img src="${YT.poster}.webp" srcset="${YT.poster}-480.webp 480w, ${YT.poster}-800.webp 800w, ${YT.poster}.webp 1280w" sizes="(max-width: 900px) 100vw, 640px" width="1280" height="720" alt="Ảnh bìa video bảo hiểm thân xe PVI: sửa 10 triệu, chủ xe trả 500.000đ miễn thường"><span class="yt-icon" aria-hidden="true"></span></button>
 <figcaption>Video: Bảo hiểm thân xe PVI, sửa xe ở đâu, trả bao nhiêu? · 1 phút 57 giây</figcaption></figure>
@@ -266,6 +267,14 @@ function buildCss() {
 .vcx-page a{text-decoration:none}
 .vcx-page .vcx-facts a{display:inline-flex;align-items:center;gap:.35em;min-height:44px;color:#1f4a8c;text-decoration:underline;text-underline-offset:.18em}
 .vcx-facts a span{flex:none}
+.vcx-facts .vcx-ruleFact{position:relative;border-inline-start-color:#a61d2b;border-radius:0 10px 10px 0;background:#fff0f0;padding-inline-end:8px;padding-block-end:4px}
+.vcx-ruleFact dt{color:#a61d2b;font-weight:700}
+.vcx-page .vcx-facts .vcx-ruleLink{display:inline;min-height:0;color:#a61d2b}
+.vcx-ruleLink time{white-space:nowrap}
+.vcx-ruleLink::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.vcx-ruleFact:hover,.vcx-ruleFact:focus-within{background:#ffe2e4}
+.vcx-page .vcx-ruleLink:focus-visible{outline:none}
+.vcx-ruleLink:focus-visible::after{outline:2px solid #a61d2b;outline-offset:2px}
 .vcx-page img,.vcx-page video{max-width:100%}
 .vcx-page [hidden]{display:none!important}
 /* style.css của pvihcm đặt kiểu chung cho mọi <header> (đầu trang cũ): gỡ cho các header bên trong trang này. */

@@ -270,6 +270,14 @@
 .vcx-page a{text-decoration:none}
 .vcx-page .vcx-facts a{display:inline-flex;align-items:center;gap:.35em;min-height:44px;color:#1f4a8c;text-decoration:underline;text-underline-offset:.18em}
 .vcx-facts a span{flex:none}
+.vcx-facts .vcx-ruleFact{position:relative;border-inline-start-color:#a61d2b;border-radius:0 10px 10px 0;background:#fff0f0;padding-inline-end:8px;padding-block-end:4px}
+.vcx-ruleFact dt{color:#a61d2b;font-weight:700}
+.vcx-page .vcx-facts .vcx-ruleLink{display:inline;min-height:0;color:#a61d2b}
+.vcx-ruleLink time{white-space:nowrap}
+.vcx-ruleLink::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.vcx-ruleFact:hover,.vcx-ruleFact:focus-within{background:#ffe2e4}
+.vcx-page .vcx-ruleLink:focus-visible{outline:none}
+.vcx-ruleLink:focus-visible::after{outline:2px solid #a61d2b;outline-offset:2px}
 .vcx-page img,.vcx-page video{max-width:100%}
 .vcx-page [hidden]{display:none!important}
 /* style.css của pvihcm đặt kiểu chung cho mọi <header> (đầu trang cũ): gỡ cho các header bên trong trang này. */
