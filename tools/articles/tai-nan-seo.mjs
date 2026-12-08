@@ -44,15 +44,26 @@ const FIGS = {
   bot: { name: 'tn-hinh-bo-bot', w: 800, h: 533, alt: 'Hình ảnh mô phỏng người đàn ông bó bột cánh tay cầm giấy tờ, ngồi ở hành lang cơ sở y tế', caption: 'Hình ảnh mô phỏng người bị bó bột cánh tay sau tai nạn; không phải khách hàng hay vụ việc thực tế của PVI.' },
 };
 
+const ARTICLE_FIGURES = {
+  'nhan-su': { name: 'tnld-doanh-nghiep-nhan-su', w: 1200, h: 675, alt: 'Nhân sự kiểm tra bảng lương và hồ sơ bảo hiểm', caption: 'Hình ảnh minh họa: nhân sự kiểm tra bảng lương và hồ sơ bảo hiểm.', },
+  'cong-truong': { name: 'tnld-doanh-nghiep-cong-truong', w: 1200, h: 675, alt: 'Cán bộ công trường kiểm tra danh sách cùng tổ đội thi công', caption: 'Hình ảnh minh họa: cán bộ công trường kiểm tra danh sách cùng tổ đội thi công.', },
+  'kho': { name: 'tnld-doanh-nghiep-kho', w: 1200, h: 675, alt: 'Quản lý kho và nhân sự trao đổi về công việc của đội vận hành', caption: 'Hình ảnh minh họa: quản lý kho và nhân sự trao đổi về công việc của đội vận hành.', },
+};
+
 const B2B = new Set(['doanh-nghiep-co-bat-buoc-mua-bao-hiem-tai-nan', 'bao-hiem-tai-nan-lao-dong-la-gi']);
 
+function renderFigure(fig) {
+  const base = `/assets/${fig.name}`;
+  return `<figure class="wp-block-image size-large tn-fig${fig.h > fig.w ? ' is-portrait' : ''}"><img src="${base}-800.webp" srcset="${base}-480.webp 480w, ${base}-800.webp 800w" sizes="(max-width:820px) 92vw, 560px" width="${fig.w}" height="${fig.h}" alt="${esc(fig.alt)}" loading="lazy" decoding="async"><figcaption class="wp-element-caption">${esc(fig.caption)}</figcaption></figure>`;
+}
+
 function wordCount(a) {
-  const parts = [a.lead, ...a.sections.flatMap((s) => [s.title, ...(s.paragraphs || []), ...(s.items || []), ...(s.table ? s.table.rows.flat() : [])])];
+  const parts = [a.lead, ...a.sections.flatMap((s) => [s.title, ...(s.paragraphs || []), ...(s.items || []), ...(s.table ? s.table.rows.flat() : []), ...(s.subsections || []).flatMap((sub) => [sub.title, ...(sub.paragraphs || []), ...(sub.items || [])])])];
   return parts.join(' ').split(/\s+/).length;
 }
 
 function build(a, i) {
-  const ids = a.sections.map((s) => slugify(s.title));
+  const ids = a.sections.map((s) => s.id || slugify(s.title));
   const fig = FIGS[a.figure];
   const heroName = a.heroImage || `tn-${a.slug}`;
   const b2b = B2B.has(a.slug);
@@ -78,8 +89,13 @@ function build(a, i) {
     ...(s.paragraphs || []).map(block.para),
     s.table ? block.table(s.table, s.title) : '',
     s.items ? block.list(s.items, s.steps) : '',
-    k === 1 ? `<figure class="wp-block-image size-large tn-fig${fig.h > fig.w ? ' is-portrait' : ''}"><img src="/assets/${fig.name}-800.webp" srcset="/assets/${fig.name}-480.webp 480w, /assets/${fig.name}-800.webp 800w" sizes="(max-width:820px) 92vw, 560px" width="${fig.w}" height="${fig.h}" alt="${esc(fig.alt)}" loading="lazy" decoding="async"><figcaption class="wp-element-caption">${esc(fig.caption)}</figcaption></figure>` : '',
-    k === 2 ? cta(1) : '',
+    ...(s.subsections || []).flatMap((sub) => [
+      `<h3 class="wp-block-heading">${esc(sub.title)}</h3>`,
+      ...(sub.paragraphs || []).map(block.para),
+      sub.items ? block.list(sub.items, false) : '',
+    ]),
+    s.figure ? renderFigure(ARTICLE_FIGURES[s.figure]) : k === 1 && fig ? renderFigure(fig) : '',
+    k === 2 && !a.contactText ? cta(1) : '',
   ].filter(Boolean).join('\n')).join('\n\n');
 
   const relatedLinks = a.related.map((r) => ({ href: mapHref(r.href), label: r.label })).filter((r) => r.href && !r.href.startsWith('/tin-tuc/'));
@@ -92,6 +108,7 @@ function build(a, i) {
       slug: a.slug,
       date: '2026-11-16',
       dateText: '16/11/2026',
+      ...(a.updated ? { updated: a.updated, updatedText: a.updatedText } : {}),
       cat: b2b ? 'Kiến thức · Tai nạn doanh nghiệp' : 'Kiến thức · Bảo hiểm tai nạn',
       title: a.title,
       lead: a.lead,
@@ -102,7 +119,7 @@ function build(a, i) {
     },
     crumb: b2b ? 'Tai nạn doanh nghiệp' : 'Bảo hiểm tai nạn',
     hero: { name: heroName, w: 1200, h: 630, caption: a.heroCaption || 'Hình ảnh mô phỏng: đồ họa tiêu đề bài viết do PVI Thành Đô biên soạn.' },
-    seo: { title: a.title, description: a.description },
+    seo: { title: a.seoTitle || a.title, description: a.description },
     toc: [...a.sections.map((s, k) => [ids[k], s.title.replace(/\?$/, '')]), ['doc-them', 'Đọc thêm'], ['san-pham', 'Sản phẩm liên quan'], ['cau-hoi', 'Câu hỏi thường gặp']],
     faqs: a.faq.map((f) => ({ question: f.q, answer: f.a })),
     sources: a.sources.map((s) => {
@@ -127,7 +144,7 @@ ${readMore}
 <section class="kb-cta kb-wide" aria-labelledby="tu-van">
 <div>
 <h2 id="tu-van">${b2b ? 'Gửi danh sách nhân viên để nhận báo phí' : 'Nhận tư vấn bảo hiểm tai nạn'}</h2>
-<p>Nhắn <a href="${ZALO_TU_VAN}" target="_blank">Zalo 0938 072 236</a> ${b2b ? 'danh sách họ tên, ngày sinh, CCCD và nhóm nghề. PVI Thành Đô gửi báo phí chính thức, giấy chứng nhận và hóa đơn VAT phát hành trong ngày làm việc sau khi thanh toán.' : 'để được tư vấn gói phù hợp. Khi xảy ra tai nạn, gọi tổng đài bồi thường PVI 1900 54 54 58.'}</p>
+<p>${a.contactText ? esc(a.contactText) : `Nhắn <a href="${ZALO_TU_VAN}" target="_blank">Zalo 0938 072 236</a> ${b2b ? 'danh sách họ tên, ngày sinh, CCCD và nhóm nghề. PVI Thành Đô gửi báo phí chính thức, giấy chứng nhận và hóa đơn VAT phát hành trong ngày làm việc sau khi thanh toán.' : 'để được tư vấn gói phù hợp. Khi xảy ra tai nạn, gọi tổng đài bồi thường PVI 1900 54 54 58.'}`}</p>
 </div>
 ${ctaRow('Gọi tư vấn 0938 072 236')}
 </section>

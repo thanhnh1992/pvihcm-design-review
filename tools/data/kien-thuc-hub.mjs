@@ -39,7 +39,7 @@ export const POST_HUB = {
   'tai-nan-choi-the-thao-co-duoc-boi-thuong': [['tai-nan-24-24', 'kien-thuc']],
   'bao-hiem-tai-nan-va-bao-hiem-y-te-khac-nhau': [['tai-nan-24-24', 'kien-thuc']],
   'bao-hiem-tai-nan-co-bat-buoc-khong': [['tai-nan-24-24', 'kien-thuc']],
-  'doanh-nghiep-co-bat-buoc-mua-bao-hiem-tai-nan': [['tai-nan-24-24', 'kien-thuc']],
+  'doanh-nghiep-co-bat-buoc-mua-bao-hiem-tai-nan': [['tai-nan-24-24', 'kien-thuc'], ['tai-nan-24-24', 'tin-tuc']],
   'bao-hiem-tai-nan-lao-dong-la-gi': [['tai-nan-24-24', 'kien-thuc']],
   'bi-cho-meo-can-co-duoc-boi-thuong-khong': [['tai-nan-24-24', 'kien-thuc']],
   'loi-ich-bao-hiem-tai-nan-ca-nhan': [['tai-nan-24-24', 'kien-thuc']],

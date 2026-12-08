@@ -1394,253 +1394,154 @@
   "slug": "doanh-nghiep-co-bat-buoc-mua-bao-hiem-tai-nan",
   "path": "/kien-thuc/doanh-nghiep-co-bat-buoc-mua-bao-hiem-tai-nan",
   "productSlug": "tai-nan-24-24",
-  "title": "Quy định mua bảo hiểm tai nạn cho công nhân: có bắt buộc?",
-  "description": "Xem quy định mua bảo hiểm tai nạn cho công nhân, nghĩa vụ của doanh nghiệp với quỹ tai nạn lao động và trường hợp nhà thầu phải mua bảo hiểm công trường.",
-  "heroImage": "tn-quy-dinh-bao-hiem-tai-nan-cong-nhan",
-  "heroAlt": "Nhân viên nhân sự xem hồ sơ cùng hai công nhân đội mũ bảo hộ tại khu nghỉ của nhà xưởng",
-  "heroCaption": "Ảnh minh họa bộ phận nhân sự trao đổi hồ sơ với công nhân tại nhà xưởng.",
+  "title": "Bảo hiểm tai nạn lao động có bắt buộc không? Mua mức bao nhiêu?",
+  "description": "Doanh nghiệp khi nào phải đóng quỹ tai nạn lao động? Nhà thầu mua mức 100 triệu đồng/người/vụ ra sao và khi nào nên chọn bảo hiểm 24/24?",
+  "heroImage": "tnld-doanh-nghiep-hero",
+  "heroAlt": "Công nhân đội mũ bảo hộ nghe phổ biến công việc trước ca thi công",
+  "heroCaption": "Hình ảnh minh họa: Tổ đội nghe phổ biến công việc trước ca thi công.",
   "keyword": "quy định mua bảo hiểm tai nạn cho công nhân",
   "keywords": "quy định mua bảo hiểm tai nạn cho công nhân, bảo hiểm tai nạn bắt buộc, quy định về bảo hiểm tai nạn lao động, bảo hiểm tai nạn cho người lao động",
   "category": "Tai nạn 24/24",
   "goal": "Giúp HR, kế toán và chủ doanh nghiệp tách bạch nghĩa vụ bắt buộc theo luật với phần bảo hiểm tai nạn tự nguyện, rồi gửi danh sách nhân viên qua Zalo để nhận báo phí bảo hiểm tai nạn 24/24 PVI.",
-  "reviewedAt": "2026-11-16",
-  "lead": "Pháp luật không buộc mọi doanh nghiệp mua bảo hiểm tai nạn 24/24 cho người lao động. Phần bắt buộc là đóng quỹ tai nạn lao động, bệnh nghề nghiệp qua BHXH, tự chi trả một số khoản khi có tai nạn lao động, và nhà thầu thi công phải mua bảo hiểm cho người lao động công trường.",
+  "lead": "Có. Doanh nghiệp phải đóng quỹ tai nạn lao động, bệnh nghề nghiệp cho người thuộc diện áp dụng. Nhà thầu còn phải mua bảo hiểm bắt buộc cho người lao động thi công trên công trường, với giới hạn 100 triệu đồng/người/vụ. Nếu mua thêm bảo hiểm tai nạn 24/24 làm phúc lợi, doanh nghiệp chọn mức theo công việc và quyền lợi cần có.",
   "sections": [
    {
-    "title": "Doanh nghiệp đang có những nghĩa vụ nào về tai nạn của người lao động?",
-    "paragraphs": [
-     "Có bốn lớp, trong đó ba lớp đầu do pháp luật quy định, lớp thứ tư là lựa chọn của doanh nghiệp. Nhiều người gọi chung là “bảo hiểm tai nạn lao động”, nên dễ nghĩ đóng BHXH là đủ, hoặc mua bảo hiểm tai nạn là thay được BHXH.",
-     "Bảng dưới tóm tắt bốn lớp để HR và kế toán đối chiếu nhanh."
-    ],
+    "title": "Vì sao bảo hiểm tai nạn lao động bắt buộc và ai phải đóng?",
     "table": {
      "headers": [
-      "Lớp",
-      "Bắt buộc hay không",
-      "Ai bỏ tiền",
-      "Căn cứ"
+      "Tình huống",
+      "Ai đóng hoặc mua?",
+      "Căn cứ xác định số tiền"
      ],
      "rows": [
       [
-       "1. Đóng quỹ tai nạn lao động, bệnh nghề nghiệp",
-       "Bắt buộc với người lao động thuộc diện BHXH bắt buộc",
-       "Doanh nghiệp đóng, người lao động không đóng",
-       "Luật BHXH 41/2024/QH15 Điều 4; Luật ATVSLĐ 84/2015/QH13 Điều 44; Nghị định 58/2020/NĐ-CP Điều 4"
+       "Người lao động thuộc diện tham gia chế độ tai nạn lao động, bệnh nghề nghiệp bắt buộc",
+       "Người sử dụng lao động đóng vào quỹ qua hệ thống BHXH",
+       "Tính đến 08/12/2026, mức thông thường là 0,5% tiền lương làm căn cứ đóng BHXH bắt buộc. Mức 0,3% áp dụng với doanh nghiệp ngành nghề có nguy cơ cao đáp ứng điều kiện và được chấp thuận. Mức đóng thay đổi từ 01/02/2027."
       ],
       [
-       "2. Trách nhiệm khi xảy ra tai nạn lao động",
-       "Bắt buộc, phát sinh khi có vụ việc",
-       "Doanh nghiệp trả bằng tiền của mình",
-       "Luật ATVSLĐ 84/2015/QH13 Điều 38, Điều 40"
+       "Người lao động thi công trên công trường thuộc diện phải mua",
+       "Nhà thầu thi công xây dựng mua hợp đồng bảo hiểm công trường",
+       "Giới hạn theo quy định 100 triệu đồng cho một người trong một vụ. Phí mua căn cứ nhóm nghề, thời hạn và điều kiện của hồ sơ."
       ],
       [
-       "3. Bảo hiểm cho người lao động thi công trên công trường",
-       "Bắt buộc với nhà thầu thi công xây dựng",
-       "Nhà thầu mua tại doanh nghiệp bảo hiểm",
-       "Luật Xây dựng 135/2025/QH15 Điều 10; Nghị định 67/2023/NĐ-CP Điều 48–53, sửa đổi bởi Nghị định 220/2026/NĐ-CP"
-      ],
-      [
-       "4. Bảo hiểm tai nạn 24/24",
-       "Tự nguyện",
-       "Doanh nghiệp chọn mua cho danh sách nhân viên",
-       "Hợp đồng theo Quy tắc bảo hiểm Tai nạn cá nhân PVI (Quyết định 498/QĐ-PVIBH)"
+       "Doanh nghiệp muốn tăng phúc lợi tai nạn cho nhân viên",
+       "Doanh nghiệp có thể mua thêm bảo hiểm tai nạn 24/24",
+       "Doanh nghiệp chọn số tiền bảo hiểm và phạm vi theo phương án được PVI xác nhận."
       ]
      ]
-    }
-   },
-   {
-    "title": "Lớp 1: Đóng quỹ tai nạn lao động, bệnh nghề nghiệp có bắt buộc không?",
+    },
     "paragraphs": [
-     "Có. Khoản 2 Điều 4 Luật Bảo hiểm xã hội 2024 (41/2024/QH15, hiệu lực 01/7/2025) xếp bảo hiểm tai nạn lao động, bệnh nghề nghiệp vào các chế độ của BHXH bắt buộc, thực hiện theo Luật An toàn, vệ sinh lao động.",
-     "Điều 44 Luật An toàn, vệ sinh lao động giao người sử dụng lao động đóng quỹ này hằng tháng, tối đa 1% quỹ tiền lương làm căn cứ đóng BHXH. Mức cụ thể nằm ở khoản 1 Điều 4 Nghị định 58/2020/NĐ-CP: mức thông thường 0,5%. Doanh nghiệp thuộc ngành nghề có nguy cơ cao, đủ điều kiện tại Điều 5 nghị định này, có thể đề nghị đóng 0,3%.",
-     "Bộ Nội vụ đang soạn nghị định thay thế Nghị định 58/2020, đề xuất mức 0,3% đến hết năm 2027 rồi trở lại 0,5% từ 01/01/2028. Tại ngày 16/11/2026 dự thảo này chưa được ban hành, nên kế toán vẫn tính theo Nghị định 58/2020."
-    ]
-   },
-   {
-    "title": "Lớp 2: Khi công nhân bị tai nạn lao động, doanh nghiệp phải tự trả những gì?",
-    "paragraphs": [
-     "Ngoài phần quỹ BHXH chi trả, doanh nghiệp còn nghĩa vụ riêng theo Điều 38 Luật An toàn, vệ sinh lao động. Đây là tiền của doanh nghiệp, không phải tiền của quỹ. Các khoản chính gồm:"
+     "Pháp luật quy định đóng quỹ để người lao động có nguồn hưởng chế độ khi bị tai nạn lao động hoặc bệnh nghề nghiệp và đủ điều kiện. Với bảo hiểm công trường, nhà thầu mua bảo hiểm để có nguồn bồi thường cho những khoản thuộc trách nhiệm của mình khi công nhân bị thương tật hoặc tử vong do tai nạn lao động, bệnh nghề nghiệp phát sinh từ công việc thi công, trong phạm vi được bảo hiểm.",
+     "Ví dụ, với người lao động có tiền lương làm căn cứ đóng BHXH bắt buộc là 10 triệu đồng/tháng, doanh nghiệp áp dụng mức thông thường tháng 12/2026 đóng 10 triệu × 0,5% = 50.000 đồng/tháng cho người đó vào quỹ. Khoản này là mức đóng BHXH tính trên căn cứ tiền lương.",
+     "Khi xảy ra tai nạn lao động, người sử dụng lao động còn có trách nhiệm riêng về sơ cấp cứu, chi phí y tế theo quy định, tiền lương trong thời gian điều trị và bồi thường hoặc trợ cấp tùy trường hợp. Nếu doanh nghiệp đã mua bảo hiểm thương mại cho người bị tai nạn và doanh nghiệp bảo hiểm trả thấp hơn mức luật quy định, người sử dụng lao động trả phần còn thiếu trong trường hợp quy định tại khoản 3 Điều 39."
     ],
+    "figure": "nhan-su"
+   },
+   {
+    "title": "Nhà thầu mua bảo hiểm công trường mức bao nhiêu thì phù hợp?",
+    "paragraphs": [
+     "Bắt đầu từ 100 triệu đồng/người/vụ cho bảo hiểm bắt buộc đối với người lao động thi công trên công trường. Sau đó, đối chiếu mục bảo hiểm trong hồ sơ mời thầu hoặc hợp đồng thi công. Nếu hồ sơ yêu cầu 150 triệu đồng/người/vụ, hãy đề nghị doanh nghiệp bảo hiểm báo phương án đáp ứng mức 150 triệu đồng và ghi riêng phần bắt buộc, phần tăng thêm cùng các điều kiện áp dụng trong hợp đồng.",
+     "Ví dụ, nhà thầu có 20 người đi thi công và hồ sơ chỉ yêu cầu mức theo quy định. Giấy chứng nhận cần thể hiện 100 triệu đồng cho mỗi người trong một vụ, bên cạnh công trình và thời hạn bảo hiểm. Khi có người mới vào thay ca hoặc chuyển sang công việc khác, nhà thầu cần thông báo thay đổi và thực hiện nghĩa vụ phí phát sinh theo quy định.",
+     "Mức 100 triệu đồng là giới hạn trách nhiệm, còn số chi thực tế được xác định theo nguyên tắc bồi thường. Với trường hợp thuộc phạm vi bảo hiểm, tử vong hoặc suy giảm khả năng lao động từ 81% trở lên áp dụng mức 100 triệu đồng/người/vụ ở phương án cơ bản. Trường hợp suy giảm dưới 81% được đối chiếu bảng tỷ lệ áp dụng. Các khoản đủ điều kiện như chi phí y tế và phụ cấp nghỉ việc trong thời gian điều trị chịu giới hạn chung theo quy định."
+    ],
+    "figure": "cong-truong"
+   },
+   {
+    "title": "Mua thêm bảo hiểm tai nạn 24/24 cho nhân viên nên chọn mức nào?",
+    "paragraphs": [
+     "Nếu mua làm phúc lợi, hãy chọn mức theo công việc thực tế và khoản hỗ trợ doanh nghiệp muốn nhân viên nhận được. Cùng là gói 100 triệu đồng, mức chi khi bị thương có thể thấp hơn nhiều vì còn phụ thuộc bảng tỷ lệ thương tật và phương thức chi trả.",
+     "Ví dụ, doanh nghiệp muốn phương án có giới hạn 10 triệu đồng với tình huống thương tật giả định áp dụng tỷ lệ 10%. Về phép tính, mức bảo hiểm 100 triệu đồng × 10% = 10 triệu đồng. Nếu hợp đồng chi trả theo chi phí y tế và chi phí đủ điều kiện chỉ là 6 triệu đồng, khoản được xem xét trong ví dụ là 6 triệu đồng. Tỷ lệ 10% dùng để minh họa, còn tỷ lệ thực tế phải tra theo thương tật và bảng áp dụng.",
+     "Khi so báo giá cho nhân viên văn phòng, đội giao nhận hoặc người vận hành máy, hãy yêu cầu ghi rõ nhóm nghề, quyền lợi điều trị và cách tính tiền thương tật. Với công việc có nguy cơ cao, cần xác nhận công việc cụ thể thuộc phạm vi trước khi cân nhắc tăng số tiền bảo hiểm. Căn cứ nghiệp vụ là Quy tắc Bảo hiểm Tai nạn cá nhân PVI theo Quyết định 498/QĐ-PVIBH, Phần III và Phụ lục 1, nếu hợp đồng dẫn chiếu quy tắc này."
+    ],
+    "subsections": [
+     {
+      "title": "Phí PVI cho quyền lợi chính là bao nhiêu?",
+      "paragraphs": [
+       "Phí quyền lợi chính của phương án bảo hiểm tai nạn 24/24 PVI dành cho doanh nghiệp tối đa 0,25% số tiền bảo hiểm/người/năm. Ví dụ, với mức bảo hiểm 100 triệu đồng/người trong một năm, phí quyền lợi chính tính ở tỷ lệ 0,25% là 250.000 đồng/người/năm. Ví dụ này tính riêng phí quyền lợi chính. Phí bổ sung nếu có, thuế áp dụng và tổng tiền thanh toán được thể hiện trên báo giá PVI cho từng hồ sơ."
+      ]
+     },
+     {
+      "title": "Có thể bổ sung quyền lợi và cập nhật danh sách như thế nào?",
+      "items": [
+       "Tai nạn trong và ngoài giờ làm việc — PVI xem xét sự kiện xảy ra trong thời hạn bảo hiểm theo phạm vi 24/24, các điều kiện và loại trừ của hợp đồng.",
+       "Tai nạn do vật nuôi cắn — Có thể thỏa thuận bổ sung. Hãy kiểm tra điều khoản trong hợp đồng để biết các tình huống được bảo hiểm và cách áp dụng quyền lợi y tế.",
+       "Báo tăng hoặc giảm người được bảo hiểm — Với hợp đồng nhóm có thỏa thuận thời hạn 30 ngày, doanh nghiệp có thể khai báo trong 30 ngày. Cách tính thời hạn, ngày hiệu lực của từng thay đổi và phần phí chênh lệch theo điều khoản PVI xác nhận.",
+       "Trợ cấp nằm viện do tai nạn — Nếu tham gia quyền lợi bổ sung này, mức trợ cấp là 0,1% số tiền bảo hiểm của quyền lợi chính mỗi ngày điều trị nội trú đủ điều kiện, tối đa 60 ngày/năm theo biểu quyền lợi đi kèm Quy tắc 498. Với mức 100 triệu đồng, khoản trợ cấp minh họa là 100.000 đồng/ngày."
+      ]
+     }
+    ],
+    "figure": "kho"
+   },
+   {
+    "title": "Cần kiểm tra gì trước khi lấy báo giá?",
     "items": [
-     "Sơ cứu, cấp cứu kịp thời cho người bị nạn.",
-     "Chi phí y tế từ khi sơ cứu đến khi điều trị ổn định: phần đồng chi trả và phần ngoài danh mục BHYT nếu người lao động có BHYT; toàn bộ chi phí nếu người lao động không có BHYT.",
-     "Trả đủ tiền lương trong thời gian người lao động nghỉ việc để điều trị.",
-     "Bồi thường khi tai nạn không do lỗi người lao động và suy giảm khả năng lao động từ 5% trở lên: ít nhất 1,5 tháng lương nếu suy giảm 5–10%, cộng thêm 0,4 tháng lương cho mỗi 1% từ 11% đến 80%; ít nhất 30 tháng lương nếu suy giảm từ 81% trở lên hoặc tử vong.",
-     "Trợ cấp khi tai nạn do lỗi của chính người lao động: ít nhất bằng 40% mức bồi thường nói trên.",
-     "Giới thiệu người lao động đi giám định y khoa và bố trí công việc phù hợp sau điều trị."
-    ]
-   },
-   {
-    "title": "Trường hợp nào doanh nghiệp không phải bồi thường theo Điều 38?",
-    "paragraphs": [
-     "Khoản 1 Điều 40 Luật An toàn, vệ sinh lao động loại ba nguyên nhân: tai nạn do mâu thuẫn của chính nạn nhân với người gây tai nạn mà không liên quan đến công việc; người lao động cố ý tự hủy hoại sức khỏe; sử dụng ma túy, chất gây nghiện khác trái pháp luật.",
-     "Ngoài ba trường hợp này, nghĩa vụ ở Lớp 2 vẫn còn, kể cả khi doanh nghiệp đã đóng quỹ đầy đủ. Đây là khoản dễ làm doanh nghiệp nhỏ hụt tiền mặt nhất, vì không có trong dự toán."
-    ]
-   },
-   {
-    "title": "Lớp 3: Khi nào pháp luật bắt buộc mua bảo hiểm thương mại cho người lao động?",
-    "paragraphs": [
-     "Trường hợp rõ nhất là nhà thầu thi công xây dựng. Điểm c khoản 1 Điều 10 Luật Xây dựng 2025 (135/2025/QH15, hiệu lực 01/7/2026) xếp bảo hiểm cho người lao động thi công trên công trường vào nhóm bảo hiểm bắt buộc, do nhà thầu thi công mua.",
-     "Chi tiết nằm ở Điều 48 đến Điều 53 Nghị định 67/2023/NĐ-CP, đã được sửa đổi, bổ sung một số điều bởi Nghị định 220/2026/NĐ-CP (hiệu lực 01/7/2026). Đối tượng bảo hiểm là trách nhiệm dân sự của nhà thầu đối với người lao động thi công trên công trường. Thời hạn tính từ khi bắt đầu thi công trên công trường đến hết thời gian bảo hành công trình.",
-     "Điểm cần lưu ý: đây là bảo hiểm trách nhiệm của nhà thầu theo mẫu và biểu phí của nghị định, khác với gói tai nạn 24/24 tự nguyện. Nhà thầu nên gửi hồ sơ mời thầu để PVI Thành Đô đối chiếu đúng loại giấy chứng nhận chủ đầu tư yêu cầu, xem thêm trang bảo hiểm xây dựng lắp đặt."
-    ]
-   },
-   {
-    "title": "Lớp 4: Bảo hiểm tai nạn 24/24 tự nguyện giúp doanh nghiệp điều gì?",
-    "paragraphs": [
-     "Bảo hiểm tai nạn 24/24 không thay nghĩa vụ ở ba lớp trên. Nó là hợp đồng thương mại, bảo vệ người có tên trong danh sách, kể cả lao động thời vụ, 24 giờ mỗi ngày trong lãnh thổ Việt Nam. Tiền bảo hiểm trả một lần theo số tiền bảo hiểm và Bảng tỷ lệ thương tật, độc lập với quyền lợi BHXH. Muốn biết phí cho nhóm của mình, gửi danh sách nhân viên qua Zalo 0938 072 236 để nhận báo phí.",
-     "Doanh nghiệp dùng nó để chuyển một phần rủi ro chi phí sang Bảo hiểm PVI, nhất là các vụ ngoài giờ làm như té xe cuối tuần, vốn không thuộc chế độ tai nạn lao động nhưng doanh nghiệp vẫn hay hỗ trợ. Điểm loại trừ cần phổ biến cho công nhân: vi phạm luật giao thông như không đội mũ bảo hiểm, có nồng độ cồn; vi phạm quy chế an toàn lao động theo kết luận của nơi làm việc."
-    ]
-   },
-   {
-    "title": "Ví dụ con số: xưởng 50 công nhân tại TP.HCM",
-    "paragraphs": [
-     "Giả định 50 công nhân cùng đóng BHXH trên mức lương 8 triệu đồng/tháng. Con số lương chỉ để minh họa; phí bảo hiểm tai nạn lấy theo biểu phí tham khảo của Bảo hiểm PVI đang công bố trên site.",
-     "Nếu một công nhân bị tai nạn lao động, không do lỗi của mình, giám định suy giảm 20%, mức bồi thường tối thiểu theo Điều 38 là 1,5 + (20 − 10) × 0,4 = 5,5 tháng lương, tức 44 triệu đồng. Nếu người này có thẻ bảo hiểm tai nạn 100 triệu và bị gãy xương chày có phẫu thuật, Bảng tỷ lệ PVI ghi 18%, tức tối đa 18 triệu đồng trả cho người lao động. Hai khoản được xét riêng; tỷ lệ của Bảo hiểm PVI khác tỷ lệ giám định y khoa."
+     "Xác định mục đích mua là đáp ứng hồ sơ công trường hay bổ sung phúc lợi cho nhân viên.",
+     "Ghi số người, công việc thực tế, ngày bắt đầu và thời hạn cần bảo hiểm. Nếu mua cho công trường, chuẩn bị tên công trình, gói thầu và mục yêu cầu bảo hiểm.",
+     "Đối chiếu báo giá và dự thảo giấy chứng nhận về loại hợp đồng, giới hạn mỗi người mỗi vụ, phạm vi bảo hiểm, điều khoản bổ sung và tổng phí."
     ],
-    "table": {
-     "headers": [
-      "Khoản",
-      "Ai trả",
-      "Số tiền minh họa"
-     ],
-     "rows": [
-      [
-       "Đóng quỹ TNLĐ-BNN 0,5%",
-       "Doanh nghiệp, hằng tháng",
-       "8 triệu × 0,5% × 50 người = 2.000.000 đồng/tháng, 24 triệu đồng/năm"
-      ],
-      [
-       "Bồi thường theo Điều 38 khi suy giảm 20%",
-       "Doanh nghiệp, khi có vụ việc",
-       "Tối thiểu 44 triệu đồng, chưa gồm chi phí y tế và lương ngày nghỉ"
-      ],
-      [
-       "Bảo hiểm tai nạn 24/24, số tiền bảo hiểm 100 triệu",
-       "Doanh nghiệp mua tự nguyện",
-       "250.000 đồng gốc, giảm 20% cho nhóm 20–100 người: 200.000 đồng/người, 10 triệu đồng/năm cho 50 người"
-      ],
-      [
-       "Quyền lợi khi gãy xương chày có phẫu thuật",
-       "Bảo hiểm PVI trả cho người lao động",
-       "Tối đa 18% × 100 triệu = 18 triệu đồng"
-      ]
-     ]
-    }
-   },
-   {
-    "title": "Doanh nghiệp nên làm gì tiếp theo?",
     "steps": true,
-    "paragraphs": [
-     "Bốn bước dưới giúp rà đủ cả phần bắt buộc lẫn phần tự nguyện."
-    ],
-    "items": [
-     "Bước 1: Kế toán đối chiếu danh sách đóng BHXH với danh sách đang làm việc, bảo đảm ai thuộc diện bắt buộc đều có đóng quỹ TNLĐ-BNN.",
-     "Bước 2: HR lập quy trình xử lý tai nạn lao động và dự trù quỹ cho các khoản ở Điều 38.",
-     "Bước 3: Nếu là nhà thầu thi công, kiểm tra hồ sơ mời thầu về bảo hiểm cho người lao động trên công trường trước khi khởi công.",
-     "Bước 4: Gửi danh sách nhân viên (họ tên, ngày sinh, số CCCD, nhóm nghề) qua Zalo 0938 072 236 để nhận báo phí bảo hiểm tai nạn 24/24; giấy chứng nhận và hóa đơn VAT phát hành trong ngày làm việc sau khi thanh toán."
-    ]
-   },
-   {
-    "title": "Căn cứ pháp lý đã đối chiếu",
-    "paragraphs": [
-     "Nội dung cập nhật theo quy định có hiệu lực tại ngày 16/11/2026."
-    ],
-    "items": [
-     "Luật Bảo hiểm xã hội số 41/2024/QH15, khoản 2 Điều 4; hiệu lực 01/7/2025.",
-     "Luật An toàn, vệ sinh lao động số 84/2015/QH13, Điều 38, Điều 40, Điều 44; hiệu lực 01/7/2016. Dự án luật sửa đổi đang trình Quốc hội, dự kiến hiệu lực 01/3/2027.",
-     "Nghị định 58/2020/NĐ-CP về mức đóng vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp, Điều 4, Điều 5; hiệu lực 15/7/2020.",
-     "Luật Xây dựng số 135/2025/QH15, điểm c khoản 1 Điều 10; hiệu lực 01/7/2026.",
-     "Nghị định 67/2023/NĐ-CP, Điều 48–53; sửa đổi, bổ sung bởi Nghị định 220/2026/NĐ-CP, hiệu lực 01/7/2026."
-    ]
+    "paragraphs": []
    }
   ],
   "faq": [
    {
-    "q": "Đã mua bảo hiểm tai nạn 24/24 thì có được thôi đóng quỹ TNLĐ-BNN không?",
-    "a": "Không. Đóng quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp là nghĩa vụ theo Luật BHXH và Luật An toàn, vệ sinh lao động. Bảo hiểm tai nạn 24/24 là hợp đồng tự nguyện, chỉ bổ sung thêm quyền lợi cho người lao động."
+    "q": "Đã đóng BHXH thì nhà thầu còn phải mua bảo hiểm công trường không?",
+    "a": "Có. Nhà thầu thuộc diện mua bảo hiểm công trường vẫn phải mua hợp đồng bảo hiểm bắt buộc cho người lao động thi công. Khoản đóng vào quỹ BHXH và trách nhiệm của nhà thầu trên công trường được áp dụng theo từng quy định riêng."
    },
    {
-    "q": "Có bảo hiểm tai nạn rồi, doanh nghiệp còn phải bồi thường theo Điều 38 không?",
-    "a": "Nghĩa vụ ở Điều 38 Luật An toàn, vệ sinh lao động vẫn là của doanh nghiệp. Tiền bảo hiểm tai nạn PVI trả cho người được bảo hiểm theo hợp đồng, xét độc lập. Nên hỏi luật sư hoặc cơ quan lao động nếu muốn bù trừ hai khoản."
+    "q": "Có thể dùng giấy chứng nhận tai nạn cá nhân 24/24 để nộp hồ sơ công trường không?",
+    "a": "Nếu hồ sơ yêu cầu bảo hiểm bắt buộc đối với người lao động thi công, hãy yêu cầu giấy chứng nhận thể hiện đúng loại bảo hiểm bắt buộc, công trình, thời hạn và giới hạn tương ứng. Chỉ ghi “tai nạn 24/24” và một số tiền bảo hiểm chưa đủ để xác định hợp đồng đáp ứng yêu cầu đó."
    },
    {
-    "q": "Gói tai nạn 24/24 có thay được bảo hiểm bắt buộc cho công nhân công trường không?",
-    "a": "Không nên mặc định như vậy. Bảo hiểm bắt buộc theo Nghị định 67/2023/NĐ-CP có đối tượng là trách nhiệm dân sự của nhà thầu đối với người lao động. Hãy gửi hồ sơ mời thầu để được đối chiếu đúng loại giấy chứng nhận."
-   },
-   {
-    "q": "Mức đóng quỹ TNLĐ-BNN có sắp giảm không?",
-    "a": "Có dự thảo nghị định đề xuất 0,3% đến hết năm 2027. Tại ngày 16/11/2026 dự thảo chưa được ban hành, nên mức thông thường vẫn là 0,5% theo Nghị định 58/2020/NĐ-CP."
-   },
-   {
-    "q": "Doanh nghiệp dưới 20 người mua bảo hiểm tai nạn có được giảm phí không?",
-    "a": "Theo biểu giảm phí của Bảo hiểm PVI áp dụng từ 01/01/2026, nhóm 1–19 người không giảm; nhóm 20–100 người giảm 20%; 101–300 người giảm 35%. Phí chính thức còn tùy nhóm nghề từng người."
+    "q": "Mức đóng quỹ thay đổi thế nào từ 01/02/2027?",
+    "a": "Theo Nghị định 424/2026/NĐ-CP, mức đóng theo lộ trình chung là 0,3% từ 01/02/2027 đến 31/12/2027, sau đó là 0,5% từ 01/01/2028. Quyết định áp dụng mức 0,3% đã ban hành trước ngày hiệu lực có quy định chuyển tiếp riêng. Mức 0% trong 12 tháng áp dụng cho doanh nghiệp mới thành lập từ hợp tác xã hoặc chuyển đổi từ hộ kinh doanh trong giai đoạn 01/02/2027–31/12/2030, có từ 1 đến 10 lao động thuộc diện BHXH bắt buộc. Nếu vượt 10 người trong thời gian ưu đãi, doanh nghiệp áp dụng mức tương ứng kể từ tháng vượt ngưỡng. Căn cứ là các điều 3, 7 và 8 Nghị định 424/2026/NĐ-CP."
    }
   ],
   "related": [
    {
-    "href": "/kien-thuc/bao-hiem-tai-nan-lao-dong-la-gi",
-    "label": "Bảo hiểm tai nạn lao động là gì, điều kiện hưởng và khoảng trống cần biết"
-   },
-   {
-    "href": "/kien-thuc/bao-hiem-tai-nan-24-24-cong-nhan-nhan-vien",
-    "label": "Bảo hiểm tai nạn 24/24 cho công nhân, nhân viên: chi trả gì, khác gì BHXH"
-   },
-   {
-    "href": "/bao-hiem-tai-nan-24-24",
-    "label": "Tính phí tham khảo bảo hiểm tai nạn 24/24 PVI theo danh sách"
-   },
-   {
     "href": "/bao-hiem-xay-dung-lap-dat",
-    "label": "Bảo hiểm xây dựng lắp đặt và bảo hiểm bắt buộc cho nhà thầu"
+    "label": "Bảo hiểm xây dựng lắp đặt và các bảo hiểm bắt buộc cho nhà thầu"
    }
   ],
   "sources": [
    {
-    "url": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/175027/Lu%E1%BA%ADt%20BHXH%202024.docx",
-    "label": "Bộ Tư pháp (vbpl) — Luật Bảo hiểm xã hội số 41/2024/QH15, hiệu lực 01/7/2025"
+    "label": "Quốc hội — Luật An toàn, vệ sinh lao động số 84/2015/QH13, các điều 38, 39 và 43",
+    "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-14-vbhn-vpqh-42949-52251?format=pdf"
    },
    {
-    "url": "https://thuvienphapluat.vn/van-ban/lao-dong-tien-luong/Luat-an-toan-ve-sinh-lao-dong-2015-281961.aspx",
-    "label": "Thư viện Pháp luật — Luật An toàn, vệ sinh lao động số 84/2015/QH13, hiệu lực 01/7/2016"
+    "label": "Bộ Nội vụ — Văn bản hợp nhất 05/VBHN-BNV, các điều 4 và 5 về mức đóng quỹ",
+    "url": "https://vanban.chinhphu.vn/?docid=216885&pageid=27160"
    },
    {
-    "url": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/142815/58_2020_ND-CP_443731.doc",
-    "label": "Bộ Tư pháp (vbpl) — Nghị định 58/2020/NĐ-CP về mức đóng vào Quỹ bảo hiểm TNLĐ-BNN, hiệu lực 15/7/2020"
+    "label": "Quốc hội — Luật Xây dựng số 135/2025/QH15, Điều 10",
+    "url": "https://vanban.chinhphu.vn/?docid=216514&pageid=27160"
    },
    {
-    "url": "https://baohiemxahoi.gov.vn/tintuc/Pages/linh-vuc-bao-hiem-xa-hoi.aspx?ItemID=14943&CateID=168",
-    "label": "BHXH Việt Nam — Quy định về mức đóng BHXH bắt buộc vào Quỹ bảo hiểm TNLĐ-BNN"
+    "label": "Bộ Tài chính — Văn bản hợp nhất 64/2026/VBHN-NĐ-BTC, các điều 3 và 48–53",
+    "url": "https://vanban.chinhphu.vn/?docid=220213&pageid=27160"
    },
    {
-    "url": "https://www.moc.gov.vn/Images/editor/files/Phobienphapluat/2026/Tai%20lieu%20gioi%20thieu%20noi%20dung%20co%20ban%20cua%20Luat%20XD.pdf",
-    "label": "Bộ Xây dựng — Tài liệu giới thiệu Luật Xây dựng số 135/2025/QH15, hiệu lực 01/7/2026"
+    "label": "Chính phủ — Nghị định 220/2026/NĐ-CP sửa đổi, bổ sung Nghị định 67/2023/NĐ-CP, hiệu lực 01/07/2026",
+    "url": "https://vanban.chinhphu.vn/?docid=218555&pageid=27160"
    },
    {
-    "url": "https://vanban.chinhphu.vn/?docid=208599&pageid=27160",
-    "label": "Chính phủ — Nghị định 67/2023/NĐ-CP về bảo hiểm bắt buộc, ban hành 06/9/2023"
+    "label": "Chính phủ — Nghị định 424/2026/NĐ-CP về mức đóng quỹ, hiệu lực 01/02/2027",
+    "url": "https://vanban.chinhphu.vn/?docid=220428&pageid=27160"
    },
    {
-    "url": "https://vanban.chinhphu.vn/?docid=218555&pageid=27160",
-    "label": "Chính phủ — Nghị định 220/2026/NĐ-CP sửa đổi Nghị định 67/2023, hiệu lực 01/7/2026"
+    "label": "Tổng công ty Bảo hiểm PVI — Quy tắc Bảo hiểm Tai nạn cá nhân, Quyết định 498/QĐ-PVIBH",
+    "url": "/tai-lieu/pvi-quy-tac-bao-hiem-tai-nan-ca-nhan-01-07-2025.pdf"
    },
    {
-    "url": "https://portal.mof.gov.vn/hoidapcstc/home/cthoidap/166851",
-    "label": "Bộ Tài chính — Hỏi đáp về bảo hiểm bắt buộc đối với người lao động thi công trên công trường (Điều 48–53 Nghị định 67/2023)"
-   },
-   {
-    "url": "https://nhandan.vn/ap-dung-2-muc-dong-bao-hiem-tai-nan-lao-dong-benh-nghe-nghiep-theo-lo-trinh-post990919.html",
-    "label": "Báo Nhân Dân — Dự thảo áp dụng 2 mức đóng bảo hiểm TNLĐ-BNN theo lộ trình"
-   },
-   {
-    "url": "https://www.baohiempvi-vn.com/tai-lieu/pvi-quy-tac-bao-hiem-tai-nan-ca-nhan-01-07-2025.pdf",
-    "label": "Tổng công ty Bảo hiểm PVI — Quy tắc bảo hiểm Tai nạn cá nhân, Quyết định 498/QĐ-PVIBH, hiệu lực 01/7/2025"
-   },
-   {
-    "url": "https://www.baohiempvi-vn.com/tai-lieu/pvi-bang-ty-le-thuong-tat-tai-nan-ca-nhan-01-07-2025.pdf",
-    "label": "Tổng công ty Bảo hiểm PVI — Bảng tỷ lệ trả tiền bảo hiểm thương tật, hiệu lực 01/7/2025"
+    "label": "Tổng công ty Bảo hiểm PVI — Bảng tỷ lệ trả tiền bảo hiểm thương tật",
+    "url": "/tai-lieu/pvi-bang-ty-le-thuong-tat-tai-nan-ca-nhan-01-07-2025.pdf"
    }
   ],
-  "figure": "ct"
+  "seoTitle": "Bảo hiểm tai nạn lao động có bắt buộc? Mua mức nào?",
+  "updated": "2026-12-08",
+  "updatedText": "08/12/2026",
+  "contactText": "Gửi số người, nhóm công việc, thời hạn và yêu cầu bảo hiểm của gói thầu nếu có. PVI Thành Đô kiểm tra phương án và báo phí theo hồ sơ."
  },
  {
   "slug": "bao-hiem-tai-nan-lao-dong-la-gi",

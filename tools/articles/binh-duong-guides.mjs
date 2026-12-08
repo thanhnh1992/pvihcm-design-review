@@ -44,7 +44,7 @@ export const binhDuongGuides = guides.map((guide) => {
   const name = `binh-duong-${guide.id}`;
   const caption = `Hình ảnh minh họa: ${guide.image.charAt(0).toLowerCase() + guide.image.slice(1)}.`;
   const product = productPaths[guide.product];
-  const cover = productCovers[product];
+  const cover = productCovers[product === '/san-pham/bao-hiem-bat-buoc/' ? '/san-pham/bao-hiem-o-to/' : product];
   const productImage = products.find((item) => item.href === product)?.img ?? 'bat-buoc';
   const productCaption = `Hình ảnh minh họa: ${cover.alt.toLowerCase()}`;
   const next = guides.find((item) => item.id === guide.next);
