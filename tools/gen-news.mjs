@@ -21,6 +21,7 @@ import * as kbNghiBu2027 from './articles/nghi-le-tet-2027-huong-luong-va-nghi-b
 import * as kbKhoSprinkler from './articles/bao-hiem-chay-no-kho-hang-sprinkler.mjs';
 import * as kbVfWild from './articles/bao-hiem-xe-ban-tai-dien-vinfast-vf-wild.mjs';
 import * as kbSantaFe from './articles/bao-hiem-than-vo-hyundai-santa-fe.mjs';
+import * as kbTndsFee from './articles/bieu-phi-tnds-o-to.mjs';
 import * as kbElectricCar from './articles/bao-hiem-o-to-dien-pvi.mjs';
 import * as kbLichSu from './articles/lich-su-nganh-bao-hiem.mjs';
 import { modelFeeArticles } from './articles/bao-hiem-xe-theo-hang.mjs';
@@ -488,13 +489,13 @@ function renderKb(A) {
 <a href="/san-pham/bao-hiem-vat-chat-xe/">Quyền lợi bảo hiểm vật chất xe</a>
 <a href="/kien-thuc/bao-hiem-o-to/">Kiến thức bảo hiểm ô tô</a>
 </nav>` : '';
-  const topTools = P.startsWith('/kien-thuc/');
+  const topTools = A.topTools || P.startsWith('/kien-thuc/');
   // Khu Kiến thức theo sản phẩm (16/11/2026): bài kiến thức, trải nghiệm hiện đường dẫn Kiến thức › Sản phẩm; bài tin giữ Tin tức.
   const HB = hubOf(p.slug);
   const kn = HB && HB.stream !== 'tin-tuc';
-  const crumbs = kn
+  const crumbs = A.crumbs || (kn
     ? [['Kiến thức', '/kien-thuc/'], [HB.hub.short, `/kien-thuc/${HB.hub.slug}/`]]
-    : [['Tin tức', '/tin-tuc/']];
+    : [['Tin tức', '/tin-tuc/']]);
   const crumbHtml = `<p class="kb-crumb">${crumbs.map(([n, h]) => `<a href="${h}">${esc(n)}</a><span aria-hidden="true">/</span>`).join('')}<span>${t(kn ? (STREAMS.find((x) => x.key === HB.stream).name) : A.crumb)}</span></p>`;
   const hubBlock = HB ? `<aside class="kb-hub" aria-label="Sản phẩm của bài viết"><span class="kb-hub-k">Bài này thuộc sản phẩm</span><b>${esc(HB.hub.name)}</b><span class="kb-hub-links"><a class="kb-hub-main" href="${HB.hub.product}">Xem sản phẩm, quyền lợi và phí <i aria-hidden="true">&rarr;</i></a><a href="/kien-thuc/${HB.hub.slug}/">Kiến thức, trải nghiệm, tin tức ${esc(HB.hub.short)} <i aria-hidden="true">&rarr;</i></a></span></aside>\n` : '';
   const H = A.hero;
@@ -565,6 +566,7 @@ ${feedbackBlock(p)}
 
 renderKb(kbSantaFe);
 renderKb(kbElectricCar);
+renderKb(kbTndsFee);
 renderKb(kbLichSu);
 for (const article of modelFeeArticles) renderKb(article);
 renderKb(kbCongTrinh);

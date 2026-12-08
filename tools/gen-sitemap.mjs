@@ -37,7 +37,7 @@ const info = (p) => {
 };
 const groups = [
   ['Sản phẩm bảo hiểm', (p) => p.startsWith('/san-pham/')],
-  ['Tin tức và kiến thức', (p) => p.startsWith('/tin-tuc/')],
+  ['Tin tức và kiến thức', (p) => p.startsWith('/tin-tuc/') || p === '/baohiemoto/phibaohiemdansuchitiet/'],
   ['Đơn vị và hướng dẫn', () => true],
 ];
 const left = new Set(pages);

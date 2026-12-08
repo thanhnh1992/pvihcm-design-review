@@ -47,6 +47,7 @@ Tầng 3  BÀI HỖ TRỢ (nếu có)      bài viết bổ trợ cho đúng 1 t
 
 **`/san-pham/` Sản phẩm**
 - `/san-pham/bao-hiem-o-to/` (con: `/san-pham/bao-hiem-o-to/dat-mua/`, trang đặt mua, noindex)
+  - `/baohiemoto/phibaohiemdansuchitiet/` · Kiến thức tra biểu phí TNDS theo loại xe, mở từ ô Kiến thức dưới câu hỏi thường gặp.
 - `/san-pham/bao-hiem-bat-buoc/`
 - `/san-pham/bao-hiem-vat-chat-xe/`
 - `/san-pham/chay-no-bat-buoc/` (con: `/san-pham/chay-no-bat-buoc/bao-gia-theo-co-so/`, báo giá theo loại cơ sở và mẫu giấy chứng nhận)

@@ -18,10 +18,10 @@ fs.copyFileSync(path.join(HERE, 'data/tnds.mjs'), path.join(DIST, 'o-to/tnds-dat
 fs.copyFileSync(path.join(HERE, 'data/order-input-rules.mjs'), path.join(DIST, 'o-to/order-input-rules.js'));
 const D = await import(pathToFileURL(path.join(DIST, 'o-to/tnds-data.js')).href);
 const { renderDashboard, initialState } = await import(pathToFileURL(path.join(DIST, 'o-to/tra-phi.js')).href);
-const { CLAIMS_HOTLINE, ONLINE_DISCOUNT_RATE, SALES_PHONE, SALES_TEL, feeWithVat, formatVnd, officialDocuments, tndsFaqs, tndsLimits, tndsReference, tndsVehicleClasses } = D;
+const { CLAIMS_HOTLINE, ONLINE_DISCOUNT_RATE, SALES_PHONE, SALES_TEL, officialDocuments, tndsFaqs, tndsLimits, tndsReference } = D;
 
 export const PATH = '/san-pham/bao-hiem-o-to/';
-const TNDS = '#tnds-fee-tables-title';
+const TNDS = '/baohiemoto/phibaohiemdansuchitiet/';
 const VCX = '/san-pham/bao-hiem-vat-chat-xe/';
 // Danh sách gara liên kết PVI: số đếm từ app/gara-data.json của baohiempvi-vn (09/11/2026).
 // pvihcm chưa có trang tra gara nên dẫn sang trang danh sách chính thức của PVI.
@@ -63,11 +63,12 @@ const story = `<section aria-labelledby="mach-ke" class="auto-section st-khoi"><
 <ol class="st-danhSach">${buoc.map((b) => `<li class="st-buoc" data-buoc="${b.so}"><span class="st-soBuoc">${b.so}</span><h3>${t(b.tieuDe)}</h3><p>${t(b.mo)}</p><p class="st-manh">${t(b.manh)}</p></li>`).join('')}</ol></div>
 <p class="shell st-chanKhoi">Xem trước nơi sửa xe: <a href="${GARA_URL}" ${ext}>danh sách ${GARA_COUNT} gara liên kết PVI</a>.</p></section>`;
 
+const feeGuide = '<section class="auto-side-card auto-sidebar-faqs" id="kien-thuc-tnds" aria-labelledby="kien-thuc-tnds-title"><span id="kien-thuc-tnds-title">KIẾN THỨC BẢO HIỂM Ô TÔ</span><p><a class="auto-sidebar-more" href="/baohiemoto/phibaohiemdansuchitiet/">Xem biểu phí TNDS ô tô theo loại xe <i aria-hidden="true">→</i></a></p><p>Tra phí đã gồm VAT cho xe gia đình, taxi, xe tải, đầu kéo và xe chuyên dùng.</p></section>';
+
 const knowledge = `<section class="auto-knowledge-grid" aria-label="Thông tin TNDS quan trọng"><article><span>01</span><h2>TNDS là gì?</h2><p>Bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, bảo vệ thiệt hại của bên thứ ba và hành khách trong phạm vi pháp luật quy định.</p><a href="${TNDS}">Đọc trang TNDS <i>→</i></a></article><article><span>02</span><h2>Không thay thế vật chất xe</h2><p>Thiệt hại của chính xe cần được tư vấn bằng bảo hiểm vật chất xe, dựa trên giá trị xe và các điều khoản lựa chọn.</p><a href="${VCX}">Tìm hiểu vật chất xe <i>→</i></a></article><article><span>03</span><h2>Giới hạn trách nhiệm</h2><div class="auto-limit-list">${tndsLimits.map((l) => `<p><span>${esc(l.label)}</span><b>${esc(l.value)} <small>${esc(l.note)}</small></b></p>`).join('')}</div></article></section>
-<section class="auto-faq-docs" id="faq"><div class="auto-faqs"><div class="auto-section-heading"><span>CÂU HỎI THƯỜNG GẶP</span><h2>Những điều chủ xe cần nắm vững về bảo hiểm TNDS</h2></div>${tndsFaqs.map((f) => `<details><summary>${t(f.question)}<i>+</i></summary><p>${t(f.answer)}</p></details>`).join('')}</div>
+<section class="auto-faq-docs" id="faq"><div class="auto-faqs"><div class="auto-section-heading"><span>CÂU HỎI THƯỜNG GẶP</span><h2>Những điều chủ xe cần nắm vững về bảo hiểm TNDS</h2></div>${tndsFaqs.map((f) => `<details><summary>${t(f.question)}<i>+</i></summary><p>${t(f.answer)}</p></details>`).join('')}${feeGuide}</div>
 <aside class="auto-docs"><span>TÀI LIỆU CHÍNH THỨC & PHÁP LÝ</span><h2>Tài liệu bảo hiểm ô tô từ Bảo hiểm PVI và Cổng thông tin Chính phủ.</h2>${officialDocuments.map((d) => `<a href="${esc(docHref(d.href))}" ${ext}><small>${t(d.type)}</small><b>${t(d.title)}</b><i>↗</i></a>`).join('')}</aside></section>`;
 
-const feeTables = `<section class="auto-fee-tables" aria-labelledby="tnds-fee-tables-title"><div class="auto-section-heading"><span>BIỂU PHÍ THAM KHẢO · HTML</span><h2 id="tnds-fee-tables-title">Biểu phí TNDS hiển thị sẵn trên trang</h2><p>Phí cơ bản, VAT 10% và tổng phí được cùng một nguồn dữ liệu cung cấp cho bảng này và khu vực tra cứu phía trên.</p></div><div class="auto-fee-table-stack">${tndsVehicleClasses.flatMap((v) => v.usages.map((u) => `<article class="auto-fee-table-card"><div><span>${esc(v.label)}</span><h3>${esc(u.label)}</h3><p>${t(v.description)}</p></div><div class="auto-table-scroll"><table><thead><tr><th>${esc(u.controlLabel)}</th><th>Phí cơ bản</th><th>VAT (10%)</th><th>Đã gồm VAT</th></tr></thead><tbody>${u.rows.map((r) => `<tr><th>${esc(r.label)}</th><td>${r.baseFee ? formatVnd(r.baseFee) : t(r.note)}</td><td>${r.baseFee ? formatVnd(Math.round(r.baseFee * 0.1)) : '—'}</td><td>${r.baseFee ? formatVnd(feeWithVat(r.baseFee)) : 'Theo xe gốc'}</td></tr>`).join('')}</tbody></table></div></article>`)).join('')}</div><div class="auto-reference-note"><span>i</span><p><b>${esc(tndsReference.legalBasis)}.</b> ${esc(tndsReference.vat)}. Dữ liệu hiển thị để tham khảo và cần đối chiếu giấy chứng nhận/phương án phát hành tại thời điểm tham gia.</p><a href="${esc(tndsReference.sourceUrl)}" ${ext}>Đọc nguồn PVI ↗</a></div></section>`;
 
 const main = `<div class="oto-page"><div class="auto-page">
 <section class="auto-hero"><div class="auto-hero-orb orb-one"></div><div class="auto-hero-orb orb-two"></div><div class="shell auto-hero-copy"><span class="auto-kicker">BẢO HIỂM XE CƠ GIỚI · PVI</span><h1>Bảo hiểm ô tô <em>PVI</em></h1><p>Lựa chọn giải pháp bảo vệ phù hợp cho bạn và chiếc xe thân yêu. Bảo vệ trách nhiệm với người khác và bảo vệ chính chiếc xe trước mọi rủi ro.</p><div class="auto-hero-links"><a href="#tnds-tra-cuu">Tra cứu phí TNDS <i>↓</i></a><a href="${VCX}">Xem vật chất xe <i>→</i></a></div></div></section>
@@ -75,7 +76,6 @@ const main = `<div class="oto-page"><div class="auto-page">
 <section class="auto-section auto-intro"><div class="shell auto-intro-grid"><div><span class="auto-kicker blue">HIỂU ĐÚNG TRƯỚC KHI CHỌN</span><h2>Hai lớp bảo vệ.<br><em>Một hành trình rõ ràng.</em></h2></div><div><p>TNDS bắt buộc giúp chủ xe thực hiện trách nhiệm với bên thứ ba và hành khách theo quy định. Bảo hiểm vật chất xe tập trung vào thiệt hại của chính chiếc xe theo quy tắc, điều khoản và hồ sơ được xác nhận.</p><p>Trang này ưu tiên trải nghiệm chọn nhanh; hai trang chuyên sâu tách riêng phần dữ liệu và nội dung cần đọc kỹ: <a href="${TNDS}">TNDS bắt buộc</a> và <a href="${VCX}">vật chất xe</a>.</p></div></div></section>
 ${story}
 <section class="auto-section auto-soft-section"><div class="shell">${knowledge}</div></section>
-<section class="auto-section"><div class="shell">${feeTables}</div></section>
 <section class="auto-cta"><div class="shell auto-cta-inner"><div><span>KHÔNG CẦN TỰ ĐOÁN</span><h2>Đúng dữ liệu trước.<br>Đúng phương án sau.</h2><p>Thông tin biểu phí là điểm bắt đầu; phương án thực tế luôn cần đối chiếu hồ sơ xe và mục đích sử dụng.</p></div><a href="tel:0938072236">Trao đổi cùng chuyên viên <i>→</i></a></div></section>
 </div></div>`;
 
