@@ -15,7 +15,7 @@ export const groups = [
 ];
 
 export const products = [
-  { href: '/san-pham/bao-hiem-bat-buoc/', title: 'Bảo hiểm TNDS ô tô bắt buộc', group: 'bat-buoc', img: 'bat-buoc', alt: 'Mô hình 3D xe tải và hồ sơ bảo hiểm bắt buộc' },
+  { href: '/san-pham/bao-hiem-o-to/', title: 'Bảo hiểm TNDS ô tô bắt buộc', group: 'bat-buoc', img: 'bat-buoc', alt: 'Mô hình 3D xe tải và hồ sơ bảo hiểm bắt buộc' },
   { href: '/san-pham/chay-no-bat-buoc/', title: 'Bảo hiểm cháy nổ bắt buộc', group: 'bat-buoc', img: 'chay-no', alt: 'Mô hình 3D nhà xưởng có bình chữa cháy, khiên sáng bảo vệ và vòng sáng đỏ trên đế kính' },
   { href: '/san-pham/bao-hiem-tai-nan/', title: 'Bảo hiểm tai nạn 24/24', group: 'con-nguoi', img: 'tai-nan', alt: 'Mô hình 3D mũ bảo hộ đỏ, nhóm nhân viên và vòng sáng đỏ trên đế kính' },
   { href: '/san-pham/bao-hiem-suc-khoe/', title: 'Bảo hiểm sức khỏe PVI Care', group: 'con-nguoi', img: 'hero-suc-khoe', alt: 'Mô hình 3D trái tim đỏ, ống nghe và gia đình nhỏ trên đế kính' },

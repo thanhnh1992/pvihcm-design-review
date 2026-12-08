@@ -21,7 +21,7 @@ const { renderDashboard, initialState } = await import(pathToFileURL(path.join(D
 const { CLAIMS_HOTLINE, ONLINE_DISCOUNT_RATE, SALES_PHONE, SALES_TEL, feeWithVat, formatVnd, officialDocuments, tndsFaqs, tndsLimits, tndsReference, tndsVehicleClasses } = D;
 
 export const PATH = '/san-pham/bao-hiem-o-to/';
-const TNDS = '/san-pham/bao-hiem-bat-buoc/';
+const TNDS = '#tnds-fee-tables-title';
 const VCX = '/san-pham/bao-hiem-vat-chat-xe/';
 // Danh sách gara liên kết PVI: số đếm từ app/gara-data.json của baohiempvi-vn (09/11/2026).
 // pvihcm chưa có trang tra gara nên dẫn sang trang danh sách chính thức của PVI.
@@ -115,7 +115,7 @@ const orderMain = `<div class="oto-page"><div class="auto-page accident-page acc
 <p>${t('Điền thông tin bên dưới, phí hiện ngay theo loại xe. Đơn gửi thẳng cho nhân viên Bảo hiểm PVI Thành Đô — không thanh toán trên trang này, nhân viên gọi lại xác nhận trước khi phát hành.')}</p>
 <ul class="accident-order-points"><li><b>Giảm ${Math.round(ONLINE_DISCOUNT_RATE * 100)}%</b> khi đặt mua online</li>${tndsLimits.map((l) => `<li>${esc(l.label)}: <b>${esc(l.value)}</b> ${esc(l.note)}</li>`).join('')}</ul>
 <p class="accident-order-legal">Căn cứ ${esc(tndsReference.legalBasis)} · ${esc(tndsReference.vat)}. <a href="${esc(tndsReference.sourceUrl)}" ${ext}>Xem nguồn PVI ↗</a></p>
-<p class="accident-order-legal"><a href="${PATH}">← Về trang bảo hiểm ô tô</a> · <a href="${TNDS}">Biểu phí TNDS</a></p></div>
+<p class="accident-order-legal"><a href="${PATH}">← Về trang bảo hiểm ô tô</a> · <a href="${PATH}${TNDS}">Biểu phí TNDS</a></p></div>
 <div data-dat-mua><div class="accident-order-form"><p class="accident-order-note">Đang mở form đặt mua… Nếu form không hiện, anh/chị gọi <a href="${SALES_TEL}">${SALES_PHONE}</a> hoặc nhắn Zalo để đặt mua.</p></div></div>
 </section></div></div>`;
 const orderHtml = page({

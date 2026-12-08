@@ -1,6 +1,6 @@
 // Ảnh đại diện cho trang sản phẩm và thẻ trong danh mục.
 export const productCovers = {
-  "/san-pham/bao-hiem-bat-buoc/": {
+  "/san-pham/bao-hiem-o-to/": {
     "base": "product-covers/tnds-o-to",
     "alt": "TRA PHÍ TNDS THEO ĐÚNG LOẠI XE. CHUẨN BỊ HỒ SƠ TRƯỚC KHI MUA."
   },
