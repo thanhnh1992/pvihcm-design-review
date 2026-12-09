@@ -45,6 +45,12 @@ const FIGS = {
 };
 
 const ARTICLE_FIGURES = {
+  'cap-danh-sach': { name: 'tn-cap-danh-sach', w: 1200, h: 675, alt: 'Nhân sự xem danh sách để cấp bảo hiểm', caption: 'Hình ảnh minh họa: Chuẩn bị danh sách người tham gia theo mẫu PVI.' },
+  'cap-giay': { name: 'tn-cap-giay', w: 1200, h: 675, alt: 'Kế toán mở chứng từ điện tử trên máy tính', caption: 'Hình ảnh minh họa: Đối chiếu ngày giờ hiệu lực trên giấy chứng nhận.' },
+  'cap-hoa-don': { name: 'tn-cap-hoa-don', w: 1200, h: 675, alt: 'Kế toán kiểm tra thông tin hóa đơn', caption: 'Hình ảnh minh họa: Rà thông tin hóa đơn trước khi gửi yêu cầu.' },
+  'td-quyen-loi': { name: 'tn-td-quyen-loi', w: 1200, h: 675, alt: 'Nhóm tài chính rà các cột quyền lợi', caption: 'Hình ảnh minh họa: So sánh các hạn mức của phương án bảo hiểm.' },
+  'td-y-te': { name: 'tn-td-y-te', w: 1200, h: 675, alt: 'Bác sĩ trao đổi với người bị chấn thương ở phòng khám', caption: 'Hình ảnh minh họa: Chi phí điều trị đủ điều kiện được đối chiếu hạn mức y tế.' },
+  'td-nhan-su': { name: 'tn-td-nhan-su', w: 1200, h: 675, alt: 'Nhân sự và quản lý trao đổi với nhân viên về nhóm công việc', caption: 'Hình ảnh minh họa: Xác định nhu cầu bảo hiểm theo công việc thực tế.' },
   'phi-du-toan': { name: 'phi-tai-nan-nhan-vien-du-toan', w: 1200, h: 675, alt: 'Máy tính và bảng dự toán phí trên bàn làm việc', caption: 'Hình ảnh minh họa: Tính ngân sách bảo hiểm theo số người và mức bảo hiểm.' },
   'phi-nhom-nghe': { name: 'phi-tai-nan-nhan-vien-nhom-nghe', w: 1200, h: 675, alt: 'Nhân sự trao đổi với quản lý kho về công việc của nhân viên', caption: 'Hình ảnh minh họa: Nhân sự và quản lý kho đối chiếu công việc trước khi xin báo phí.' },
   'phi-ngo-doc': { name: 'phi-tai-nan-nhan-vien-ngo-doc', w: 1200, h: 675, alt: 'Các khay cơm trưa tại căng tin dành cho nhân viên', caption: 'Hình ảnh minh họa: Bữa trưa tại căng tin của doanh nghiệp.' },
@@ -53,7 +59,7 @@ const ARTICLE_FIGURES = {
   'kho': { name: 'tnld-doanh-nghiep-kho', w: 1200, h: 675, alt: 'Quản lý kho và nhân sự trao đổi về công việc của đội vận hành', caption: 'Hình ảnh minh họa: quản lý kho và nhân sự trao đổi về công việc của đội vận hành.', },
 };
 
-const B2B = new Set(['doanh-nghiep-co-bat-buoc-mua-bao-hiem-tai-nan', 'bao-hiem-tai-nan-lao-dong-la-gi']);
+const B2B = new Set(['doanh-nghiep-co-bat-buoc-mua-bao-hiem-tai-nan', 'bao-hiem-tai-nan-lao-dong-la-gi', 'mua-bao-hiem-tai-nan-pvi-can-giay-to-gi', 'bao-hiem-tai-nan-toan-dien-pvi']);
 
 function renderFigure(fig) {
   const base = `/assets/${fig.name}`;
@@ -109,8 +115,8 @@ function build(a, i) {
   return {
     post: {
       slug: a.slug,
-      date: '2026-11-16',
-      dateText: '16/11/2026',
+      date: a.date || '2026-11-16',
+      dateText: a.dateText || '16/11/2026',
       ...(a.byline ? { byline: a.byline } : {}),
       ...(a.reviewer ? { reviewer: a.reviewer } : {}),
       ...(a.updated ? { updated: a.updated, updatedText: a.updatedText } : {}),

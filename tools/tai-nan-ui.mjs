@@ -265,6 +265,15 @@ const related = (ac) => `
 const cta = (ac) => `
 <section class="auto-cta"><div class="shell auto-cta-inner"><div><span>DANH SÁCH XONG LÀ CẤP ĐƯỢC</span><h2>Gửi danh sách trước.<br>Phí và giấy chứng nhận theo sau.</h2><p>Phí trên trang là phí tham chiếu. Báo phí chính thức được phát hành sau khi nhân viên soát nhóm nghề của từng người trong danh sách.</p></div><a href="${ac.CUSTOMER_CARE_TEL}">Gọi ${esc(ac.CUSTOMER_CARE_PHONE)} <i>→</i></a></div></section>`;
 
+const comprehensiveAccident = () => `
+<section class="auto-section auto-soft-section" id="tai-nan-toan-dien"><div class="shell accident-stack">
+<div class="accident-product-docs"><div class="accident-product-docs-copy">
+<h2>Bảo hiểm tai nạn toàn diện PVI</h2>
+<p>Phương án tai nạn mức trách nhiệm cao có thể bố trí hạn mức riêng cho tử vong, thương tật và chi phí y tế do tai nạn. Doanh nghiệp có thể yêu cầu báo thêm trợ cấp nội trú và chọn mức theo từng nhóm nhân sự. Hợp đồng dẫn chiếu Quy tắc 497 áp dụng phạm vi và giới hạn ghi trên bảng quyền lợi.</p>
+<p><a href="/tin-tuc/bao-hiem-tai-nan-toan-dien-pvi/">Xem quyền lợi tai nạn toàn diện</a> · <a href="/tin-tuc/mua-bao-hiem-tai-nan-pvi-can-giay-to-gi/">Xem hồ sơ và thời gian cấp giấy chứng nhận</a></p>
+<a href="/tai-nan-doanh-nghiep/">Yêu cầu tư vấn phương án doanh nghiệp →</a>
+</div><img src="/assets/tn-td-quyen-loi-800.webp" srcset="/assets/tn-td-quyen-loi-480.webp 480w, /assets/tn-td-quyen-loi-800.webp 800w" sizes="(max-width:720px) 90vw, 400px" width="1200" height="675" alt="Nhóm tài chính xem các hạn mức của phương án bảo hiểm tai nạn" loading="lazy" decoding="async"></div></div></section>`;
+
 /* ── Ghép trang (thứ tự như page.tsx của baohiempvi-vn) ── */
 export function taiNanMain(ac, up) {
   return `<div class="auto-page accident-page">
@@ -273,6 +282,7 @@ ${hero(ac)}
 <section class="auto-section"><div class="shell accident-stack">${answer()}</div></section>
 <section class="auto-section auto-soft-section"><div class="shell">${legal(ac, up)}</div></section>
 <section class="auto-section"><div class="shell accident-stack">${benefits(ac)}${scenarios(ac)}${exclusions(ac)}</div></section>
+${comprehensiveAccident()}
 <section class="auto-section auto-soft-section"><div class="shell accident-stack">${feeTable(ac)}${comparison(ac)}</div></section>
 <section class="auto-section"><div class="shell accident-stack">${buy(ac)}${claim(ac)}</div></section>
 <section class="auto-section auto-soft-section"><div class="shell">${faqs(ac)}</div></section>
