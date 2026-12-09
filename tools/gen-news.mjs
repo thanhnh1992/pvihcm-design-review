@@ -516,7 +516,7 @@ function renderKb(A) {
   const lead = t(p.lead);
   const highlight = A.leadHighlight && t(A.leadHighlight);
   const articleIntro = `<p class="kb-lead">${highlight ? lead.replace(highlight, `<strong class="kb-lead-highlight">${highlight}</strong>`) : lead}</p>
-<p class="kb-meta"><span>Công ty Bảo hiểm PVI Thành Đô</span><time datetime="${p.date}">${esc(p.dateText)}</time>${p.updated ? `<time datetime="${p.updated}">Cập nhật ${esc(p.updatedText)}</time>` : ''}<span>${p.readMin} phút đọc</span></p>`;
+<p class="kb-meta"><span>${esc(p.byline || "Công ty Bảo hiểm PVI Thành Đô")}</span>${p.reviewer ? `<span>Kiểm duyệt nội dung · ${esc(p.reviewer)}</span>` : ''}<time datetime="${p.date}">${esc(p.dateText)}</time>${p.updated ? `<time datetime="${p.updated}">Cập nhật ${esc(p.updatedText)}</time>` : ''}<span>${p.readMin} phút đọc</span></p>`;
   const main = `
 <article class="kb"${A.internalLinksOnly ? ' data-internal-links-only' : ''}>
 <div class="kb-head"><div class="kb-shell">
@@ -552,7 +552,7 @@ ${feedbackBlock(p)}
     description: A.seo.description,
     image: p.socialImage || p.image,
     canonical: p.canonical,
-    head: `${p.noindex ? '<meta name="robots" content="noindex,follow">' : ''}${coverMeta}${articleJsonLd({ type: p.schemaType || 'Article', path: P, canonical: p.canonical, title: p.title, description: p.lead, image: p.image, date: p.date, updated: p.updated })}<script type="application/ld+json">${JSON.stringify({
+    head: `${p.noindex ? '<meta name="robots" content="noindex,follow">' : ''}${coverMeta}${articleJsonLd({ type: p.schemaType || 'Article', path: P, canonical: p.canonical, title: p.title, description: p.lead, image: p.image, date: p.date, updated: p.updated, byline: p.byline, reviewer: p.reviewer })}<script type="application/ld+json">${JSON.stringify({
       '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: SITE + '/' },
         ...crumbs.map(([n, h], i) => ({ '@type': 'ListItem', position: i + 2, name: n, item: SITE + h })),

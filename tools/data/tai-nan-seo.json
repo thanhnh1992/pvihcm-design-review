@@ -222,241 +222,105 @@
   "slug": "bao-hiem-tai-nan-bao-nhieu-tien",
   "path": "/kien-thuc/bao-hiem-tai-nan-bao-nhieu-tien",
   "productSlug": "tai-nan-24-24",
-  "title": "Bảo hiểm tai nạn bao nhiêu tiền một năm? Bảng phí PVI",
-  "description": "Bảo hiểm tai nạn bao nhiêu tiền? Phí tham khảo PVI từ 50.000 đ/năm cho gói 20 triệu, kèm bảng giảm phí theo nhóm, phí ngắn hạn và ví dụ tính cụ thể.",
+  "title": "Mua bảo hiểm tai nạn cho nhân viên hết bao nhiêu tiền?",
+  "description": "Tính chi phí bảo hiểm tai nạn 24/24 PVI cho nhân viên theo số người và mức bảo hiểm. Xem ví dụ cho 30 người và dữ liệu cần gửi để báo giá.",
   "keyword": "bảo hiểm tai nạn bao nhiêu tiền",
   "keywords": "bảo hiểm tai nạn bao nhiêu tiền, giá bảo hiểm tai nạn, phí bảo hiểm tai nạn, bảo hiểm tai nạn giá bao nhiêu, mức phí bảo hiểm tai nạn con người, bảo hiểm tai nạn cá nhân bao nhiêu tiền, bảo hiểm tai nạn 100 triệu",
   "category": "Tai nạn 24/24",
   "goal": "Giúp cá nhân và doanh nghiệp ước tính nhanh phí bảo hiểm tai nạn PVI theo số tiền bảo hiểm, số người và thời hạn, rồi dẫn sang công cụ tính phí và Zalo để nhận báo phí chính thức.",
-  "reviewedAt": "2026-11-16",
-  "lead": "Bảo hiểm tai nạn PVI có phí tham khảo bằng 0,25% số tiền bảo hiểm mỗi năm: gói 20 triệu đồng là 50.000 đồng, gói 100 triệu đồng là 250.000 đồng, gói 200 triệu đồng là 500.000 đồng mỗi người. Đây là phí tham khảo cho thời hạn 1 năm, chưa gồm thẩm định nhóm nghề.",
+  "lead": "Với 30 nhân viên, mức bảo hiểm 100 triệu đồng/người, phí tham khảo cho quyền lợi chính của bảo hiểm tai nạn 24/24 PVI là 6 triệu đồng cho 12 tháng, nếu áp dụng mức giảm 20% theo quy mô nhóm. Phí phát hành còn phụ thuộc vào công việc thực tế và các quyền lợi doanh nghiệp chọn thêm.",
   "sections": [
    {
-    "title": "Bảng phí bảo hiểm tai nạn theo số tiền bảo hiểm",
+    "id": "bang-phi-bao-hiem-tai-nan-theo-so-tien-bao-hiem",
+    "title": "Tính phí bảo hiểm tai nạn 24/24 cho nhân viên thế nào?",
     "paragraphs": [
-     "Phí tham khảo tính theo một tỷ lệ cố định: 0,25% số tiền bảo hiểm cho 1 người trong 1 năm. Chọn số tiền bảo hiểm càng cao thì phí càng cao, và quyền lợi cũng tính theo số tiền đó.",
-     "Bảng dưới là phí gốc đang công bố trên website, áp dụng cho thời hạn 1 năm. Báo phí chính thức do nhân viên Bảo hiểm PVI phát hành sau khi kiểm tra nhóm nghề."
+     "Để dự trù ngân sách, lấy số tiền bảo hiểm × 0,25% × số người × tỷ lệ phí còn lại sau giảm. Trong ví dụ mua 12 tháng cho 30 nhân viên, biểu phí tham khảo của PVI Thành Đô xếp nhóm 20–100 người vào bậc giảm 20%, tương đương còn 80% phí gốc. Công thức này dùng cho quyền lợi chính theo bảng tham khảo.",
+     "Ví dụ gói 100 triệu đồng, phép tính là 100.000.000 đồng × 0,25% × 80% × 30 người = 6.000.000 đồng. Các mức trong bảng là số dùng để dự trù theo biểu tham khảo, chưa tính phần quyền lợi bổ sung. Thuế áp dụng và tổng tiền thanh toán được xác nhận trên báo giá PVI."
     ],
     "table": {
      "headers": [
-      "Số tiền bảo hiểm",
-      "Phí gốc/người/năm",
-      "Trả khi tử vong do tai nạn"
+      "Số tiền bảo hiểm mỗi người",
+      "Phí gốc mỗi người/12 tháng",
+      "Phí tham khảo mỗi người sau giảm 20%",
+      "Tổng phí tham khảo cho 30 người/12 tháng"
      ],
      "rows": [
       [
-       "20 triệu đồng",
-       "50.000 đồng",
-       "20 triệu đồng"
-      ],
-      [
        "50 triệu đồng",
        "125.000 đồng",
-       "50 triệu đồng"
+       "100.000 đồng",
+       "3.000.000 đồng"
       ],
       [
        "100 triệu đồng",
        "250.000 đồng",
-       "100 triệu đồng"
+       "200.000 đồng",
+       "6.000.000 đồng"
       ],
       [
        "150 triệu đồng",
        "375.000 đồng",
-       "150 triệu đồng"
-      ],
-      [
-       "200 triệu đồng",
-       "500.000 đồng",
-       "200 triệu đồng"
+       "300.000 đồng",
+       "9.000.000 đồng"
       ]
      ]
-    }
+    },
+    "figure": "phi-du-toan"
    },
    {
-    "title": "Mua cho nhiều người thì được giảm bao nhiêu?",
-    "paragraphs": [
-     "Từ 20 người trở lên được giảm phí, nhóm càng đông giảm càng nhiều. Mức giảm theo quy mô nhóm áp dụng từ 01/01/2026. Cột cuối tính sẵn cho gói 100 triệu đồng."
-    ],
-    "table": {
-     "headers": [
-      "Số người trong danh sách",
-      "Mức giảm",
-      "Phí/người/năm, gói 100 triệu"
-     ],
-     "rows": [
-      [
-       "1–19 người",
-       "0%",
-       "250.000 đồng"
-      ],
-      [
-       "20–100 người",
-       "20%",
-       "200.000 đồng"
-      ],
-      [
-       "101–300 người",
-       "35%",
-       "162.500 đồng"
-      ],
-      [
-       "301–500 người",
-       "50%",
-       "125.000 đồng"
-      ],
-      [
-       "Từ 501 người",
-       "55%",
-       "112.500 đồng"
-      ]
-     ]
-    }
-   },
-   {
+    "id": "mot-nguoi-mua-goi-100-trieu-dong-bao-nhieu",
     "title": "Một người mua gói 100 triệu đóng bao nhiêu?",
     "paragraphs": [
-     "Đóng 250.000 đồng cho 1 năm, theo phí tham khảo. Cách tính: 100.000.000 × 0,25% = 250.000 đồng. Mua lẻ 1 người không thuộc mức giảm theo nhóm.",
-     "Với số tiền này, nếu không may tử vong do tai nạn thuộc phạm vi bảo hiểm, người thụ hưởng được trả 100 triệu đồng. Thương tật được trả theo tỷ lệ trong bảng tỷ lệ thương tật, ví dụ gãy xương chày có phẫu thuật, can tốt, trục thẳng là 18%, tức tối đa 18 triệu đồng. Cách tính chi tiết có trong bài mức bồi thường bảo hiểm tai nạn.",
-     "Nếu ngân sách hạn chế, gói 50 triệu đồng có phí 125.000 đồng/năm, quyền lợi tính theo 50 triệu đồng."
+     "Với thời hạn 12 tháng, phí gốc tham khảo cho một người là 250.000 đồng ở mức bảo hiểm 100 triệu đồng. Gói 20 triệu đồng và 200 triệu đồng lần lượt có phí gốc tham khảo 50.000 đồng và 500.000 đồng/người/năm. Phí phát hành theo nhóm nghề và quyền lợi được PVI xác nhận."
     ]
    },
    {
-    "title": "Công ty 50 nhân viên mua gói 100 triệu hết bao nhiêu?",
+    "id": "phi-bao-hiem-tai-nan-phu-thuoc-vao-nhung-gi",
+    "title": "Nên chọn mức 50, 100 hay 150 triệu đồng cho nhân viên?",
     "paragraphs": [
-     "Tổng khoảng 10.000.000 đồng/năm, trước thẩm định nhóm nghề. Nhóm 50 người thuộc mức 20–100 người, được giảm 20%.",
-     "Cách tính: 250.000 × (100% − 20%) = 200.000 đồng/người/năm. Nhân 50 người: 200.000 × 50 = 10.000.000 đồng. Nếu không có giảm phí nhóm, tổng sẽ là 12.500.000 đồng, tức tiết kiệm 2.500.000 đồng.",
-     "Doanh nghiệp có công nhân sản xuất hoặc thi công, phí thật có thể khác con số trên vì còn tùy nhóm nghề của từng người. Cách nhanh nhất là gửi danh sách nhân viên qua Zalo 0938 072 236 để nhận báo phí."
-    ]
+     "Doanh nghiệp có thể lấy 100 triệu đồng/người làm một phương án để so với ngân sách và rủi ro theo nhóm công việc. Với ví dụ 30 người đủ điều kiện trên, mỗi lần tăng số tiền bảo hiểm thêm 50 triệu đồng/người làm ngân sách quyền lợi chính tăng khoảng 3 triệu đồng cho 12 tháng. Hãy yêu cầu tư vấn viên xác nhận phạm vi của các công việc như đi giao nhận, vận hành máy hoặc thường xuyên đi hiện trường trước khi chốt phương án.",
+     "Khi so hai báo giá, xem cả phương thức chi trả thương tật tạm thời. Với hợp đồng dẫn chiếu Quy tắc 498, số tiền bảo hiểm trên 100 triệu đồng áp dụng phương thức chi trả theo chi phí y tế đối với thương tật tạm thời, trừ khi có thỏa thuận khác bằng văn bản. Khi áp dụng cách này, PVI xem xét chi phí điều trị đủ điều kiện trong giới hạn tính theo bảng tỷ lệ thương tật. Vì vậy, khi so gói 100 triệu với 150 triệu, hãy yêu cầu ghi rõ cách chi trả của từng gói."
+    ],
+    "figure": "phi-nhom-nghe"
    },
    {
-    "title": "Chỉ mua 3 tháng thì phí tính thế nào?",
+    "id": "quyen-loi-bo-sung",
+    "title": "Quyền lợi bổ sung nào cần ghi riêng trong báo giá?",
     "paragraphs": [
-     "Mua 3 tháng đóng 40% phí năm. Với gói 100 triệu đồng, phí 3 tháng là 250.000 × 40% = 100.000 đồng.",
-     "Lưu ý phí ngắn hạn không chia đều theo tháng. Mua 4 lần, mỗi lần 3 tháng, tổng là 400.000 đồng, cao hơn mua một lần cả năm 250.000 đồng. Mua ngắn hạn hợp với công việc thời vụ, công trình ngắn ngày. Bảng dưới tính cho 1 người, gói 100 triệu đồng."
+     "Nếu muốn hỗ trợ thêm khi nhân viên phải điều trị nội trú do tai nạn, doanh nghiệp có thể chọn trợ cấp nằm viện. Theo biểu quyền lợi đi kèm Quy tắc 498, trợ cấp là 0,1% số tiền bảo hiểm của quyền lợi chính mỗi ngày nội trú đủ điều kiện, tối đa 60 ngày/năm. Với mức bảo hiểm 100 triệu đồng, mức trợ cấp minh họa là 100.000 đồng/ngày.",
+     "Hãy yêu cầu PVI xác nhận phạm vi tai nạn trong và ngoài giờ làm việc theo hợp đồng 24/24. Nếu doanh nghiệp muốn bổ sung tai nạn do vật nuôi cắn, cần xem điều khoản được chấp thuận ghi những tình huống nào và quyền lợi y tế được áp dụng ra sao. Báo giá nên thể hiện riêng phí quyền lợi chính và phí của các phần bổ sung được chọn.",
+     "Doanh nghiệp cũng có thể mua thêm quyền lợi ngộ độc – trúng độc để PVI xem xét chi trả khi nhân viên bị ngộ độc thức ăn, đồ uống hoặc hít phải khói độc, hơi độc hay khí độc. Quyền lợi áp dụng theo phạm vi, giới hạn và điều khoản loại trừ trên hợp đồng hoặc giấy chứng nhận bảo hiểm. Khi xin báo giá, hãy yêu cầu PVI ghi rõ quyền lợi này và phí bổ sung."
     ],
-    "table": {
-     "headers": [
-      "Thời hạn",
-      "Tỷ lệ so với phí năm",
-      "Phí gói 100 triệu"
-     ],
-     "rows": [
-      [
-       "1 tháng",
-       "20%",
-       "50.000 đồng"
-      ],
-      [
-       "2 tháng",
-       "30%",
-       "75.000 đồng"
-      ],
-      [
-       "3 tháng",
-       "40%",
-       "100.000 đồng"
-      ],
-      [
-       "4 tháng",
-       "50%",
-       "125.000 đồng"
-      ],
-      [
-       "5 tháng",
-       "60%",
-       "150.000 đồng"
-      ],
-      [
-       "6 tháng",
-       "70%",
-       "175.000 đồng"
-      ],
-      [
-       "7 tháng",
-       "75%",
-       "187.500 đồng"
-      ],
-      [
-       "8 tháng",
-       "80%",
-       "200.000 đồng"
-      ],
-      [
-       "9 tháng",
-       "85%",
-       "212.500 đồng"
-      ],
-      [
-       "10 tháng",
-       "90%",
-       "225.000 đồng"
-      ],
-      [
-       "11 tháng",
-       "95%",
-       "237.500 đồng"
-      ],
-      [
-       "12 tháng",
-       "100%",
-       "250.000 đồng"
-      ]
-     ]
-    }
+    "figure": "phi-ngo-doc"
    },
    {
-    "title": "Phí bảo hiểm tai nạn phụ thuộc vào những gì?",
-    "paragraphs": [
-     "Có năm yếu tố chính. Biểu phí tham khảo ở trên mới tính hai yếu tố đầu là số tiền bảo hiểm và số người; các yếu tố còn lại được xác định khi làm báo phí chính thức."
-    ],
+    "id": "muon-biet-phi-chinh-xac-thi-lam-gi",
+    "title": "Gửi gì để PVI báo phí sát với danh sách thực tế?",
+    "paragraphs": [],
     "items": [
-     "Số tiền bảo hiểm: phí gốc bằng 0,25% số tiền bảo hiểm mỗi năm.",
-     "Nhóm nghề: nhóm 1 văn phòng, gián tiếp; nhóm 2 lao động phổ thông, sản xuất nhẹ; nhóm 3 thi công xây dựng, làm việc trên cao; nhóm 4 nghề đặc thù cần thẩm định riêng. Nghề rủi ro hơn thì phí có thể khác phí gốc.",
-     "Số người trong danh sách: từ 20 người được giảm 20%, từ 501 người giảm 55%.",
-     "Thời hạn: dưới 1 năm tính theo tỷ lệ phí ngắn hạn.",
-     "Quyền lợi bổ sung: trợ cấp nằm viện nội trú do tai nạn, bảo hiểm cho hoạt động rủi ro cao, ngộ độc thức ăn, đồ uống, khí độc. Các quyền lợi này chỉ có khi ghi trên hợp đồng và đã đóng phí."
-    ]
-   },
-   {
-    "title": "Muốn biết phí chính xác thì làm gì?",
-    "steps": true,
-    "paragraphs": [
-     "Tính thử trước, rồi gửi thông tin để nhận báo phí chính thức. Quy trình tại PVI Thành Đô:"
+     "Số người theo công việc thực tế. Ví dụ, 18 người làm văn phòng, 8 người vận hành kho và 4 người giao nhận. Nếu có người kiêm nhiệm, mô tả các việc người đó thường làm.",
+     "Thời hạn và mức bảo hiểm muốn so. Ghi ngày dự kiến bắt đầu, số tháng cần mua và hai mức trách nhiệm doanh nghiệp đang cân nhắc.",
+     "Quyền lợi và cách cập nhật danh sách. Ghi rõ có cần trợ cấp nằm viện, ngộ độc – trúng độc, điều khoản vật nuôi cắn hoặc cơ chế báo tăng giảm nhân sự hay không. Trao đổi trước với tư vấn viên về thông tin cá nhân và kênh nộp khi cần phát hành."
     ],
-    "items": [
-     "Bước 1: Tính phí tham khảo bằng công cụ trên trang bảo hiểm tai nạn 24/24.",
-     "Bước 2: Gửi họ tên, ngày sinh, số CCCD, nghề nghiệp của từng người (file Excel hoặc ảnh chụp) qua Zalo.",
-     "Bước 3: Nhân viên kiểm tra nhóm nghề, gửi báo phí chính thức và bản nháp giấy chứng nhận để soát tên.",
-     "Bước 4: Thanh toán phí, nhận giấy chứng nhận và hóa đơn VAT trong ngày làm việc."
-    ]
-   },
-   {
-    "title": "Cần tư vấn chọn gói?",
-    "paragraphs": [
-     "Mua cho bản thân hoặc người nhà, anh chị nhắn Zalo 0938 072 236 để được tư vấn gói phù hợp. Muốn hiểu thêm sản phẩm trước khi chọn, đọc bài bảo hiểm tai nạn là gì."
-    ]
+    "steps": true
    }
   ],
   "faq": [
    {
-    "q": "Mua gói 200 triệu thì phí bao nhiêu và được trả tối đa bao nhiêu?",
-    "a": "Phí tham khảo 500.000 đồng/người/năm. Tử vong do tai nạn thuộc phạm vi bảo hiểm được trả 200 triệu đồng. Thương tật trả theo tỷ lệ trong bảng tỷ lệ thương tật nhân với 200 triệu đồng."
+    "q": "Mua 6 tháng thì có tính bằng một nửa phí năm không?",
+    "a": "Biểu tham khảo PVI tính 6 tháng bằng 70% phí năm. Chẳng hạn, cùng nhóm 30 người và gói 100 triệu đồng, nếu đủ điều kiện giảm 20%, phí quyền lợi chính tham khảo là 6.000.000 đồng × 70% = 4.200.000 đồng cho 6 tháng. Phí phát hành, quyền lợi bổ sung và thuế theo báo giá chính thức."
+   },
+   {
+    "q": "Nhân viên mới vào giữa kỳ thì tính phí và hiệu lực thế nào?",
+    "a": "Doanh nghiệp gửi thông tin thay đổi để PVI xác nhận ngày hiệu lực và phần phí chênh lệch theo hợp đồng. Nếu hợp đồng nhóm có điều khoản báo tăng giảm trong 30 ngày, cần kiểm tra thời điểm bắt đầu tính 30 ngày và cách ghi nhận người mới trên phụ lục. Với nhân viên sắp nhận việc, HR có thể gửi yêu cầu trước ngày cần hiệu lực để dễ theo dõi."
+   },
+   {
+    "q": "Báo giá ban đầu có cần gửi CCCD của từng nhân viên không?",
+    "a": "Để tư vấn sơ bộ, doanh nghiệp có thể gửi số lượng, nhóm công việc, ngày cần hiệu lực và mức bảo hiểm dự kiến. Khi chốt phương án, PVI hướng dẫn thông tin danh sách cần thiết và kênh gửi để phát hành."
    },
    {
     "q": "Công ty 20 người có được giảm phí không?",
-    "a": "Có. Danh sách từ 20 đến 100 người được giảm 20%. Với gói 100 triệu đồng, phí còn 200.000 đồng/người/năm, chưa gồm thẩm định nhóm nghề."
-   },
-   {
-    "q": "Phí 250.000 đồng đã gồm trợ cấp nằm viện chưa?",
-    "a": "Chưa. Trợ cấp khi nằm viện nội trú do tai nạn là quyền lợi bổ sung, chỉ có khi ghi trên hợp đồng hoặc giấy chứng nhận và đã đóng phí cho quyền lợi đó."
-   },
-   {
-    "q": "Đóng phí xong thì bảo hiểm có hiệu lực từ khi nào?",
-    "a": "Từ ngày bắt đầu ghi trên hợp đồng hoặc giấy chứng nhận, với điều kiện đã đóng phí đủ và đúng hạn. Giấy chứng nhận và hóa đơn VAT được phát hành trong ngày làm việc sau khi thanh toán."
-   },
-   {
-    "q": "Hủy giữa chừng có được trả lại phí không?",
-    "a": "Có. Nếu bên mua yêu cầu chấm dứt và chưa có khiếu nại bồi thường, Bảo hiểm PVI hoàn 80% phí của thời gian còn lại. Cần báo trước 30 ngày."
+    "a": "Theo biểu phí tham khảo của PVI Thành Đô, nhóm 20–100 người được áp dụng mức giảm 20% trên phí gốc nếu đủ điều kiện. PVI xác nhận mức áp dụng theo hồ sơ."
    }
   ],
   "related": [
@@ -489,11 +353,23 @@
    {
     "url": "https://www.pvi.com.vn/vi/products/personal/personal-accident",
     "label": "Tổng công ty Bảo hiểm PVI — Trang sản phẩm Bảo hiểm tai nạn cá nhân"
+   },
+   {
+    "url": "/san-pham/bao-hiem-tai-nan/",
+    "label": "Bảo hiểm PVI Thành Đô — Biểu phí tham khảo bảo hiểm tai nạn 24/24 theo quy mô nhóm"
    }
   ],
-  "figure": "nhansu",
-  "heroAlt": "Hình ảnh mô phỏng người phụ nữ ngồi quán cà phê vỉa hè Sài Gòn, xem điện thoại và ghi chép chi tiêu vào sổ",
-  "heroCaption": "Hình ảnh mô phỏng người tính toán chi phí bảo hiểm cho gia đình; không phải khách hàng thực tế của PVI."
+  "heroAlt": "Nhân sự và kế toán kiểm tra dự toán bảo hiểm tai nạn cho nhân viên",
+  "heroCaption": "Hình ảnh minh họa: Nhân sự và kế toán trao đổi về ngân sách bảo hiểm cho nhân viên.",
+  "seoTitle": "Phí bảo hiểm tai nạn PVI 24/24 cho nhân viên",
+  "updated": "2026-12-09",
+  "updatedText": "09/12/2026",
+  "byline": "Phòng Kinh doanh bảo hiểm con người",
+  "reviewer": "Nguyễn Hoàng Anh",
+  "heroImage": "phi-tai-nan-nhan-vien-hero",
+  "contactText": "Gửi số người, nhóm công việc và ngày cần hiệu lực để nhận báo phí theo hồ sơ.",
+  "contactHref": "/tai-nan-doanh-nghiep/",
+  "contactLabel": "Yêu cầu tư vấn bảo hiểm tai nạn cho doanh nghiệp"
  },
  {
   "slug": "te-xe-may-co-duoc-bao-hiem-tai-nan-chi-tra",

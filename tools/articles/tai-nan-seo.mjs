@@ -45,6 +45,9 @@ const FIGS = {
 };
 
 const ARTICLE_FIGURES = {
+  'phi-du-toan': { name: 'phi-tai-nan-nhan-vien-du-toan', w: 1200, h: 675, alt: 'Máy tính và bảng dự toán phí trên bàn làm việc', caption: 'Hình ảnh minh họa: Tính ngân sách bảo hiểm theo số người và mức bảo hiểm.' },
+  'phi-nhom-nghe': { name: 'phi-tai-nan-nhan-vien-nhom-nghe', w: 1200, h: 675, alt: 'Nhân sự trao đổi với quản lý kho về công việc của nhân viên', caption: 'Hình ảnh minh họa: Nhân sự và quản lý kho đối chiếu công việc trước khi xin báo phí.' },
+  'phi-ngo-doc': { name: 'phi-tai-nan-nhan-vien-ngo-doc', w: 1200, h: 675, alt: 'Các khay cơm trưa tại căng tin dành cho nhân viên', caption: 'Hình ảnh minh họa: Bữa trưa tại căng tin của doanh nghiệp.' },
   'nhan-su': { name: 'tnld-doanh-nghiep-nhan-su', w: 1200, h: 675, alt: 'Nhân sự kiểm tra bảng lương và hồ sơ bảo hiểm', caption: 'Hình ảnh minh họa: nhân sự kiểm tra bảng lương và hồ sơ bảo hiểm.', },
   'cong-truong': { name: 'tnld-doanh-nghiep-cong-truong', w: 1200, h: 675, alt: 'Cán bộ công trường kiểm tra danh sách cùng tổ đội thi công', caption: 'Hình ảnh minh họa: cán bộ công trường kiểm tra danh sách cùng tổ đội thi công.', },
   'kho': { name: 'tnld-doanh-nghiep-kho', w: 1200, h: 675, alt: 'Quản lý kho và nhân sự trao đổi về công việc của đội vận hành', caption: 'Hình ảnh minh họa: quản lý kho và nhân sự trao đổi về công việc của đội vận hành.', },
@@ -108,6 +111,8 @@ function build(a, i) {
       slug: a.slug,
       date: '2026-11-16',
       dateText: '16/11/2026',
+      ...(a.byline ? { byline: a.byline } : {}),
+      ...(a.reviewer ? { reviewer: a.reviewer } : {}),
       ...(a.updated ? { updated: a.updated, updatedText: a.updatedText } : {}),
       cat: b2b ? 'Kiến thức · Tai nạn doanh nghiệp' : 'Kiến thức · Bảo hiểm tai nạn',
       title: a.title,
@@ -133,7 +138,7 @@ function build(a, i) {
       b2b
         ? { href: '/san-pham/bao-hiem-tai-nan/', img: 'tn-hinh-xe-may', w: 760, h: 950, k: 'Cho cá nhân', title: 'Bảo hiểm tai nạn 24/24', text: 'Gói cho cá nhân, gia đình, bảo vệ 24 giờ mỗi ngày.' }
         : { href: '/tai-nan-doanh-nghiep/', img: 'tn-hinh-van-phong', w: 760, h: 950, k: 'Cho doanh nghiệp', title: 'Bảo hiểm tai nạn cho doanh nghiệp', text: 'Mua theo danh sách nhân viên, giảm phí từ 20 người.' },
-    ],
+    ].filter((r) => r.href !== a.contactHref),
     body: ({ ctaRow }) => `
 <div class="entry-content wp-block-post-content is-layout-constrained">
 ${sections}
@@ -146,7 +151,7 @@ ${readMore}
 <h2 id="tu-van">${b2b ? 'Gửi danh sách nhân viên để nhận báo phí' : 'Nhận tư vấn bảo hiểm tai nạn'}</h2>
 <p>${a.contactText ? esc(a.contactText) : `Nhắn <a href="${ZALO_TU_VAN}" target="_blank">Zalo 0938 072 236</a> ${b2b ? 'danh sách họ tên, ngày sinh, CCCD và nhóm nghề. PVI Thành Đô gửi báo phí chính thức, giấy chứng nhận và hóa đơn VAT phát hành trong ngày làm việc sau khi thanh toán.' : 'để được tư vấn gói phù hợp. Khi xảy ra tai nạn, gọi tổng đài bồi thường PVI 1900 54 54 58.'}`}</p>
 </div>
-${ctaRow('Gọi tư vấn 0938 072 236')}
+${a.contactHref ? `<a class="kb-link" href="${esc(a.contactHref)}">${esc(a.contactLabel)}</a>` : ctaRow('Gọi tư vấn 0938 072 236')}
 </section>
 
 <div class="kb-col">
