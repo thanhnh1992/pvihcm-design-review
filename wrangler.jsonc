@@ -10,8 +10,18 @@
       "/news/category.html",
       "/news/category.html/",
       "/pvi-care",
-      "/pvi-care/"
+      "/pvi-care/",
+      "/api/luot-truy-cap",
+      "/api/luot-truy-cap/"
     ]
   },
-  "main": "legacy-product-redirects.mjs"
+  "main": "legacy-product-redirects.mjs",
+  "durable_objects": {
+    "bindings": [
+      { "name": "FOOTER_TRAFFIC", "class_name": "FooterTraffic" }
+    ]
+  },
+  "migrations": [
+    { "tag": "footer-traffic-v1", "new_sqlite_classes": ["FooterTraffic"] }
+  ]
 }

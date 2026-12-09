@@ -107,6 +107,9 @@
     current = next;
   });
   notify();
+  import('/footer-traffic.js')
+    .then(({ mountFooterTraffic }) => mountFooterTraffic(() => optionalAllowed('analytics')))
+    .catch(() => { /* Thống kê không ảnh hưởng phần chọn quyền riêng tư. */ });
   clearOptionalCookies();
   let dismissed = false;
   try { dismissed = sessionStorage.getItem(KEY + '.dismissed') === VERSION; } catch { /* show notice if storage is unavailable */ }

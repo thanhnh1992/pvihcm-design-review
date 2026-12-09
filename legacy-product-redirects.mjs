@@ -1,3 +1,7 @@
+import { handleFooterTraffic } from './footer-traffic-worker.mjs';
+
+export { FooterTraffic } from './footer-traffic-worker.mjs';
+
 const productsByCategory = new Map([
   ['bảo hiểm xe cơ giới', '/san-pham/bao-hiem-o-to/'],
   ['điều kiện điều khoản tài liệu, quy tắc bảo hiểm xe cơ giới', '/san-pham/bao-hiem-o-to/'],
@@ -10,6 +14,8 @@ export default {
   fetch(request, env) {
     const url = new URL(request.url);
     const legacyPath = url.pathname.replace(/\/$/, '');
+    if (legacyPath === '/api/luot-truy-cap') return handleFooterTraffic(request, env);
+
     let destination;
     if (legacyPath === '/pvi-care') {
       destination = '/san-pham/bao-hiem-suc-khoe/';
