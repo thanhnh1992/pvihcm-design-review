@@ -676,18 +676,18 @@ export const bmwAudiModels = [
     "question": "Nếu Q5 phải thay đèn Matrix LED, báo phí cần thể hiện gì?",
     "answer": "Hỏi quyền lựa chọn xưởng, cách duyệt phụ tùng và khoản khấu trừ. Đề nghị xưởng liệt kê riêng cụm đèn, kiểm tra và hiệu chỉnh sau thay nếu cần. Đối chiếu các hạng mục được bảo hiểm chấp thuận trên hồ sơ bồi thường.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT AUDI Q5",
+      "SO PHÍ Q5 SUV VÀ Q5 SPORTBACK",
       "KIỂM ĐIỀU KIỆN SỬA ĐÈN MATRIX LED"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở Audi muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "Audi Q5 SUV TFSI quattro S line 2026"
   },
   {
     "brand": "Audi",
@@ -808,18 +808,18 @@ export const bmwAudiModels = [
     "question": "A6 Sedan và A6 e-tron có thể báo phí chung không?",
     "answer": "Gửi đúng phiên bản và loại truyền động. Chào phí sedan xăng nên xác nhận hạng mục thủy kích nếu chọn. Với biến thể điện, yêu cầu ghi rõ pin và mô-tơ cùng điều khoản được chấp thuận trước khi tính tổng.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT AUDI A6",
+      "SO PHÍ AUDI A6 SEDAN VÀ TNDS",
       "PHÂN BIỆT A6 XĂNG VÀ E-TRON"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở Audi muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "Audi A6 Sedan S line 2026"
   },
   {
     "brand": "Audi",
@@ -942,11 +942,10 @@ export const bmwAudiModels = [
     "question": "Cấu hình S6 Sportback e-tron cần khai gì ngoài giá xe?",
     "answer": "Gửi phiên bản, giấy tờ ghi nhận bộ pin, cấu hình hệ truyền động và tên xưởng mong muốn. Yêu cầu báo giá thể hiện phạm vi đối với pin, mô-tơ và các bộ phận liên quan. Hỏi quy trình kiểm tra và cứu hộ nếu xe bị va gầm hoặc xuất hiện cảnh báo.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT AUDI A6 E-TRON",
-      "XÁC NHẬN PIN VÀ KHẢ NĂNG TIẾP NHẬN XE ĐIỆN"
+      "TRA PHÍ S6 SPORTBACK E-TRON",
+      "XÁC NHẬN PHẠM VI BẢO HIỂM PIN"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
@@ -954,7 +953,8 @@ export const bmwAudiModels = [
     "workshop": [
       "Gửi tên và địa chỉ cơ sở Audi muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "Audi S6 Sportback e-tron quattro 2026"
   },
   {
     "brand": "BMW",
