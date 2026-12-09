@@ -38,7 +38,7 @@ for (const { brand, model, aliases, post, data } of modelFeeArticles) {
   links[model] = post.path;
   for (const name of aliases) links[name] = post.path + (data.checks ? '#xe-' + carFeeModelAnchor(name) : '');
   if (!data.editorial && !isVinfastElectric(brand, model)) continue;
-  const review = data.commercial || data.profile?.startsWith('used') || data.profile === 'service';
+  const review = data.reviewOnly || data.commercial || data.profile?.startsWith('used') || data.profile === 'service';
   for (const name of [model, ...aliases]) {
     const key = brand + ' ' + name;
     if (review || data.quoteOnlyAliases?.includes(name)) quoteOnly.add(key);

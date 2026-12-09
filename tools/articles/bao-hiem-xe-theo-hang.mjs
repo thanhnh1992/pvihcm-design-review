@@ -1,4 +1,5 @@
 import { esc } from '../chrome.mjs';
+import { feeWithVat, tndsVehicleClasses, VAT_RATE } from '../data/tnds.mjs';
 import { moreModelFeeData } from '../data/car-fee-models-batch3.mjs';
 import { additionalModelFeeData } from '../data/car-fee-models-batch4.mjs';
 import { remainingModelFeeData } from '../data/car-fee-models-batch5.mjs';
@@ -6,6 +7,7 @@ import { individualModelFeeData } from '../data/car-fee-models-batch6.mjs';
 import { mainstreamModelFeeData, mainstreamWorkshopEvidence } from '../data/car-fee-models-batch7.mjs';
 import { vinfastBusinessArticles, vinfastBusinessRelated } from '../data/car-fee-vinfast-business.mjs';
 import { toyotaHyundaiModels } from '../data/car-fee-toyota-hyundai.mjs';
+import { bmwAudiModels } from '../data/car-fee-bmw-audi.mjs';
 import { mercedesNewModels, mercedesWorkshop } from '../data/car-fee-mercedes-benz.mjs';
 import photoCredits from '../data/car-fee-photo-credits.json' with { type: 'json' };
 import { evFeePath } from './bao-hiem-o-to-dien-pvi.mjs';
@@ -111,11 +113,35 @@ const models = [
   ...vinfastBusinessArticles,
   ...toyotaHyundaiModels,
   ...mercedesNewModels,
+  ...bmwAudiModels,
 ];
 
 const feeText = (rate, value) => `${rate === carFeeBands.at(-1).rate ? 'Chỉ từ ' : ''}${money(carFeeAtRate(value * 1_000_000, rate))} đồng/năm`;
 export const carFeeModelAnchor = (label) => label.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
+const passenger = tndsVehicleClasses.find(({ id }) => id === 'passenger');
+const privateRows = passenger.usages.find(({ id }) => id === 'private').rows;
+const tndsExamples = privateRows.slice(0, 2);
+const tndsLink = '/baohiemoto/phibaohiemdansuchitiet/';
+const tndsSource = 'Phụ lục I mục IV, Nghị định 67/2023/NĐ-CP, hợp nhất tại Văn bản 64/2026/VBHN-NĐ-BTC ngày 05/11/2026';
+const tndsVatPercent = Math.round(VAT_RATE * 100);
+
+function renderModelTnds(name, variant, pic) {
+  const [belowSix, sixToEleven] = tndsExamples;
+  const [label, value, rate] = variant || [];
+  const physicalFee = rate ? carFeeAtRate(value * 1_000_000, rate) : null;
+  const photo = pic('bao-hiem-tnds-o-to/bieu-phi-ca-nhan', { w: 1200, h: 630, alt: 'Xe con và bán tải dùng để minh họa cách tra phí TNDS', sizes: '(max-width:820px) 92vw, 760px' });
+  const rows = tndsExamples.map(({ label, baseFee }) => `<tr><th scope="row">${esc(label)}</th><td>${money(baseFee)}</td><td>${money(feeWithVat(baseFee) - baseFee)}</td><td>${money(feeWithVat(baseFee))}</td></tr>`).join('');
+  const totals = physicalFee ? `<p><strong>Tình huống tính thử cho ${esc(name)}.</strong> Nếu dùng mốc ${money(value)} triệu đồng ở dòng “${esc(label)}” trong bảng vật chất và hồ sơ áp dụng ${carFeeText(rate)}, phí vật chất dự tính là ${money(physicalFee)} đồng. Cộng TNDS theo biểu nếu xe đăng ký dưới 6 chỗ, không kinh doanh vận tải, hai khoản dự tính là <strong>${money(physicalFee + feeWithVat(belowSix.baseFee))} đồng cho 12 tháng</strong>. VAT đã tính trong phần TNDS. Thuế và phụ phí của phần vật chất đối chiếu trên chào phí.</p>`
+    : '<p>Để dự trù tổng tiền cho một năm, cộng khoản TNDS theo số chỗ và công năng với phí vật chất được PVI báo riêng. Kiểm tra thuế và quyền lợi mua thêm trước khi so tổng tiền.</p>';
+  return `<h2 id="phi-tnds-bat-buoc">Bảo hiểm TNDS bắt buộc cho ${esc(name)} bao nhiêu?</h2>
+<p>Nếu đăng ký dưới 6 chỗ và không kinh doanh vận tải, phí TNDS theo biểu là <strong>${money(feeWithVat(belowSix.baseFee))} đồng/năm</strong>. Nếu đăng ký từ 6 đến 11 chỗ, cùng công năng, mức theo biểu là <strong>${money(feeWithVat(sixToEleven.baseFee))} đồng/năm</strong>. Hai mức đã gồm VAT ${tndsVatPercent}%.</p>
+<div class="kb-table" tabindex="0" aria-label="Phí TNDS bắt buộc một năm"><table><caption>Xe không kinh doanh vận tải · đồng/năm</caption><thead><tr><th scope="col">Số chỗ theo đăng ký</th><th scope="col">Phí cơ bản</th><th scope="col">VAT ${tndsVatPercent}%</th><th scope="col">Tổng phí</th></tr></thead><tbody>${rows}</tbody></table></div>
+<p>Căn cứ ${tndsSource}. Khi so giá, dùng số chỗ và mục đích sử dụng ghi trong hồ sơ xe. Xe kinh doanh vận tải hoặc taxi có nhóm tra riêng. Điều 8 quy định trường hợp điều chỉnh phí theo lịch sử bồi thường của xe hoặc lịch sử gây tai nạn của chủ xe.</p>
+${totals}
+<p><a class="kb-link" href="${tndsLink}">Tra biểu phí TNDS theo loại xe và công năng</a>.</p>
+<figure class="kb-photo kb-doc">${photo}<figcaption>Hình ảnh minh họa: Xe con và bán tải dùng để tra nhóm phí TNDS.</figcaption></figure>`;
+}
 export const modelFeeArticles = models.map((data) => {
   const { brand, model, logo, aliases = [], variants, slug, source, context, heading, advice, question, answer } = data;
   const name = data.fullName || brand + ' ' + (data.displayModel || model);
@@ -127,7 +153,7 @@ export const modelFeeArticles = models.map((data) => {
   const business = isVinfastElectric(brand, model) && !data.archiveFromListing;
   const businessDefault = business && isVinfastBusinessDefault(brand, model);
   const [, firstValue, firstRate] = variants[0] || [];
-  const reviewOnly = Boolean(data.commercial || data.profile?.startsWith('used') || data.profile === 'service');
+  const reviewOnly = Boolean(data.reviewOnly || data.commercial || data.profile?.startsWith('used') || data.profile === 'service');
   const electric = isVinfastElectric(brand, model) || data.profile?.includes('electric');
   const reviewLabel = data.commercial ? 'Xe cần báo phí theo phân loại và công năng' : data.profile === 'service'
     ? 'Xe cần báo phí theo mục đích sử dụng' : reviewOnly ? 'Hồ sơ cần thẩm định riêng' : 'Xe kinh doanh, trên 3 năm hoặc tỷ lệ bồi thường cao';
@@ -135,6 +161,8 @@ export const modelFeeArticles = models.map((data) => {
   const feeLead = businessDefault
     ? `Phí bảo hiểm vật chất ${name} dùng kinh doanh là 1,4% số tiền bảo hiểm cho 12 tháng, có bảo hiểm pin. ${data.overview ? 'Dùng bảng dưới để so phí của sáu dòng xe.' : `Với số tiền bảo hiểm ${money(firstValue)} triệu đồng, phí dự tính là ${example}.`}`
     : business ? `Tra phí bảo hiểm ${name} theo phiên bản và mục đích sử dụng. Xe chạy kinh doanh tính 1,4% số tiền bảo hiểm cho 12 tháng, có bảo hiểm pin. Bảng dưới cho phép nhập giá trị thực tế của xe.`
+    : data.verifiedOn && firstRate
+    ? `Nếu số tiền bảo hiểm ${name} được chấp thuận là ${money(firstValue)} triệu đồng và hồ sơ áp dụng ${carFeeText(firstRate)} cho 12 tháng, phí vật chất tính thử là ${money(carFeeAtRate(firstValue * 1_000_000, firstRate))} đồng. Xem bảng theo phiên bản, quyền lợi cần hỏi, điều kiện chọn xưởng và cách so báo giá.`
     : firstRate
     ? `Xem phí dự tính cho ${name} theo giá trị bảo hiểm và phiên bản. Với mốc ${money(firstValue)} triệu đồng, phí tham khảo là ${example.toLowerCase()} nếu hồ sơ đủ điều kiện.`
     : data.editorial ? context : `Xem giá hãng, điều khoản và hồ sơ cần gửi để được báo phí bảo hiểm ${name}. Mốc ${money(firstValue)} triệu đồng trong bài cần được báo phí riêng.`;
@@ -144,14 +172,14 @@ export const modelFeeArticles = models.map((data) => {
   const mercedesDescription = electric
     ? `Tính phí bảo hiểm ${name} và xem khi nào PVI bồi thường pin cao áp, loại trừ nào áp dụng và cách xác nhận xưởng liên kết.`
     : `Tra phí bảo hiểm ${name} theo phiên bản. Xem xưởng Mercedes-Benz liên kết với PVI và cách xác nhận bảo lãnh trước khi sửa xe.`;
-  const cover = 'phi-bao-hiem-' + slug + '-minh-hoa';
+  const cover = data.sharedIllustration ? 'product-covers/vat-chat-xe' : 'phi-bao-hiem-' + slug + '-minh-hoa';
   const [coverWidth, coverHeight] = [1200, 630];
   const photoCredit = photoCredits[slug];
-  const alt = photoCredit ? `${name} trên ảnh bìa bài phí bảo hiểm PVI` : `Ảnh minh họa ${name} tại khu tiếp nhận dịch vụ`;
-  const caption = `Hình ảnh minh họa: ${name}.${photoCredit ? ' Nguồn ảnh: ' + photoCredit + '.' : ''}`;
+  const alt = data.sharedIllustration ? 'Xe ô tô minh họa bảo hiểm vật chất xe' : photoCredit ? `${name} trên ảnh bìa bài phí bảo hiểm PVI` : `Ảnh minh họa ${name} tại khu tiếp nhận dịch vụ`;
+  const caption = data.sharedIllustration ? 'Hình ảnh minh họa: Xe ô tô dùng để giới thiệu bảo hiểm vật chất xe.' : `Hình ảnh minh họa: ${name}.${photoCredit ? ' Nguồn ảnh: ' + photoCredit + '.' : ''}`;
   const post = {
-    slug: id, path: '/kien-thuc/bao-hiem-o-to/' + id + '/', date: data.published || data.updated || '2026-11-27',
-    dateText: data.published ? data.published.split('-').reverse().join('/') : data.updated ? '28/11/2026' : '27/11/2026',
+    slug: id, path: '/kien-thuc/bao-hiem-o-to/' + id + '/', date: data.published || data.updated || data.verifiedOn || '2026-11-27',
+    dateText: data.published ? data.published.split('-').reverse().join('/') : data.updated ? '28/11/2026' : data.verifiedOn ? data.verifiedOn.split('-').reverse().join('/') : '27/11/2026',
     ...(business && !data.updated ? {updated:'2026-11-28'} : {}),
     cat: 'Kiến thức · Bảo hiểm vật chất xe', title, lead, image: '/assets/' + cover + '.webp',
     imageWidth: coverWidth, imageHeight: coverHeight, alt, readMin: electric ? 5 : 4,
@@ -160,17 +188,18 @@ export const modelFeeArticles = models.map((data) => {
   return {
     data, brand, model, aliases, post, cover, internalLinksOnly: true,
     crumb: 'Bảo hiểm vật chất xe',
-    hero: { name: cover, w: coverWidth, h: coverHeight, besideTitle: true, download: !photoCredit, caption },
+    ...(data.includeTnds ? { crumbs: [['Kiến thức', '/kien-thuc/'], ['Bảo hiểm ô tô', '/kien-thuc/bao-hiem-o-to/']] } : {}),
+    hero: { name: cover, w: coverWidth, h: coverHeight, besideTitle: true, download: !data.sharedIllustration && !photoCredit, caption },
     seo: {
       title: mercedes ? (mercedesSeoTitle.length <= 60 ? mercedesSeoTitle : `Phí bảo hiểm ${name} PVI`) : title,
-      description: mercedes ? mercedesDescription : business ? `Tính phí bảo hiểm ${name}. Xe điện VinFast kinh doanh áp dụng mức 1,4% có bảo hiểm pin theo điều khoản PVI.` : electric ? `Tính phí bảo hiểm ${name}. Xem khi nào pin cao áp được bồi thường, các loại trừ và quyền lợi mô-tơ do nước.` : data.workshop ? `Tra phí bảo hiểm ${name} theo giá trị xe và xem cách xác nhận điều khoản, xưởng sửa chữa với PVI.` : `Tra phí bảo hiểm ${name} theo giá trị xe, xem các điều khoản và cách xác nhận xưởng ${brand} trong chương trình liên kết PVI.`,
+      description: data.includeTnds ? `Tra phí vật chất và TNDS bắt buộc cho ${name}. Xem phí theo giá trị xe, số chỗ và cách kiểm tra báo giá, điều kiện chọn xưởng.` : mercedes ? mercedesDescription : business ? `Tính phí bảo hiểm ${name}. Xe điện VinFast kinh doanh áp dụng mức 1,4% có bảo hiểm pin theo điều khoản PVI.` : electric ? `Tính phí bảo hiểm ${name}. Xem khi nào pin cao áp được bồi thường, các loại trừ và quyền lợi mô-tơ do nước.` : data.workshop ? `Tra phí bảo hiểm ${name} theo giá trị xe và xem cách xác nhận điều khoản, xưởng sửa chữa với PVI.` : `Tra phí bảo hiểm ${name} theo giá trị xe, xem các điều khoản và cách xác nhận xưởng ${brand} trong chương trình liên kết PVI.`,
     },
     leadHighlight: mercedes ? 'PVI liên kết với hệ thống xưởng Mercedes-Benz chính hãng' : undefined,
     stylesheet: '/santa-fe-fee.css',
     script: '/santa-fe-fee.js',
     tocOptions: { startOpen: false, label: 'Tóm tắt nội dung' },
-    toc: [['bang-tinh-phi', 'Bảng tính phí'], ['dieu-khoan', 'Điều khoản cần kiểm tra'], ['pin-cao-ap', 'Khi nào bồi thường pin'], ['pin-loai-tru', 'Các loại trừ về pin'], ['pin-va-mo-to-do-nuoc', 'Pin và mô-tơ khi ngập nước'], ['xuong-lien-ket', 'Kiểm tra xưởng']],
-    faqs: [{ question, answer }, ...(mercedes ? [
+    toc: [['bang-tinh-phi', 'Bảng tính phí'], ...(data.includeTnds ? [['phi-tnds-bat-buoc', 'Phí TNDS bắt buộc']] : []), ['dieu-khoan', 'Điều khoản cần kiểm tra'], ['pin-cao-ap', 'Khi nào bồi thường pin'], ['pin-loai-tru', 'Các loại trừ về pin'], ['pin-va-mo-to-do-nuoc', 'Pin và mô-tơ khi ngập nước'], ['xuong-lien-ket', 'Kiểm tra xưởng']],
+    faqs: [...(data.verifiedOn ? [] : [{ question, answer }]), ...(data.verifiedOn ? [{ question: `Mức tính thử cho ${name} đã là số tiền phải thanh toán chưa?`, answer: 'Mức trong bảng dùng để dự trù theo số tiền bảo hiểm và tỷ lệ minh họa. Hãy dùng chào phí theo đúng xe để kiểm tra số tiền thanh toán, thuế GTGT, các quyền lợi mua thêm và mức khấu trừ. Phí phát hành theo hồ sơ được PVI chấp thuận.' }] : []), ...(mercedes ? [
       { question: 'Mua bảo hiểm PVI có được đưa xe vào xưởng Mercedes-Benz không?', answer: mercedesWorkshop[0] },
     ] : []), ...(business ? [
       { question: `Mức 1,4% có bảo hiểm pin ${name} không?`, answer: vinfastBusinessTerms },
@@ -181,13 +210,14 @@ export const modelFeeArticles = models.map((data) => {
       { question: `Khi nào cần xác nhận xưởng cho ${name}?`, answer: `Hỏi trước khi mua nếu bạn có xưởng muốn chọn. Gửi tên cơ sở, địa chỉ và phiên bản xe để đối chiếu việc tiếp nhận, khả năng sửa chữa và các điều kiện bảo lãnh trên báo giá.` },
     ] : [])],
     sources: [
-      [source, '', data.published ? (mercedes ? 'Đối chiếu 30/11/2026' : 'Đối chiếu 29/11/2026') : 'Đối chiếu 27/11/2026'],
+      ...(data.includeTnds ? [[tndsSource, '', 'Chính phủ và Bộ Tài chính · đối chiếu ngày 09/12/2026']] : []),
+      [source, '', data.verifiedOn ? 'Đối chiếu ' + data.verifiedOn.split('-').reverse().join('/') : data.published ? (mercedes ? 'Đối chiếu 30/11/2026' : 'Đối chiếu 29/11/2026') : 'Đối chiếu 27/11/2026'],
       [workshop ? 'Tỷ lệ phí tham khảo' : 'Tỷ lệ phí tham khảo và chương trình liên kết', '', 'Thông tin do PVI Thành Đô cung cấp'],
       ...(workshop ? [[workshop[1], '', mercedes ? 'Đối chiếu 30/11/2026' : data.published ? 'Đối chiếu 29/11/2026' : 'Đối chiếu 27/11/2026']] : []),
       ...(electric ? [['Quy tắc Bảo hiểm tự nguyện xe ô tô, Điều 12–13', '', 'Tổng công ty Bảo hiểm PVI, Quyết định 500/QĐ-PVIBH năm 2025'], ['Các điều khoản bổ sung ĐKBS 008 và 019', '', 'Bản tham chiếu kèm Quyết định 114/QĐ-PVIBH']] : []),
     ],
     disclaimer: 'Phép tính dùng để dự trù phí 12 tháng. Thuế, phí bổ sung, quyền lợi và điều kiện bảo lãnh theo báo giá và hợp đồng được PVI chấp thuận.',
-    body() {
+    body({ pic }) {
       return `
 <h2 id="bang-tinh-phi">Tính thử phí cho ${esc(name)}</h2>
 <p>${esc(context)}</p>
@@ -204,6 +234,7 @@ ${variants.length ? `<div class="kb-table"><table aria-label="Ví dụ phí theo
 ${data.checks ? `<div class="kb-table"><table aria-label="Thông tin cần chuẩn bị theo mẫu xe"><thead><tr><th scope="col">Mẫu xe</th><th scope="col">Kiểm trước khi hỏi phí</th></tr></thead><tbody>${Object.entries(data.checks).map(([label, note]) => `<tr id="xe-${carFeeModelAnchor(label)}"><th scope="row">${esc(label)}</th><td>${esc(note)}</td></tr>`).join('')}</tbody></table></div>` : ''}
 ${data.market2020 ? `<p>Nguồn giá tham khảo: ${esc(source)}.</p>` : ''}
 <p>${business ? esc(vinfastBusinessTerms) : 'Giá xe là mốc để tính thử. Khi có số tiền bảo hiểm được chấp thuận, dùng số đó nhân tỷ lệ. Bảng áp dụng tham khảo cho xe mới hoặc sử dụng đến 3 năm, hồ sơ đủ điều kiện.'}</p>
+${data.verifiedOn ? `<p>Mức trong bảng là phép tính theo mốc tham khảo của công cụ PVI Thành Đô. Giá hãng công bố là dữ liệu để thử số tiền bảo hiểm. Khi chốt hợp đồng, yêu cầu tách phí vật chất, thuế GTGT, phụ phí điều khoản bổ sung và mức khấu trừ. Xe trên 3 năm, xe kinh doanh hoặc từng có bồi thường cần gửi hồ sơ để nhận phương án riêng.</p>` : ''}
 ${business && !businessDefault ? '<p>Cột phí xe cá nhân áp dụng tham khảo cho xe mới hoặc sử dụng đến ba năm, hồ sơ đủ điều kiện. Khai đúng mục đích để chọn biểu phí.</p>' : ''}
 <div class="santa-fe-fee" data-car-fee-calculator>
   <label for="model-fee-profile">Hồ sơ xe</label>
@@ -213,7 +244,8 @@ ${business && !businessDefault ? '<p>Cột phí xe cá nhân áp dụng tham kh�
   <p class="santa-fe-estimate"><strong>Phí dự tính:</strong> <output for="model-fee-value model-fee-profile">${example}</output></p>
 ${businessDefault ? '' : `<details><summary>Xem bốn mốc tỷ lệ phí${business ? ' xe cá nhân' : ''}</summary><div class="kb-table"><table><thead><tr><th scope="col">Số tiền bảo hiểm</th><th scope="col">Tỷ lệ phí</th></tr></thead><tbody>${carFeeRows()}</tbody></table></div></details>`}
 </div>
-<h2 id="dieu-khoan">${esc(heading)}</h2>
+${data.includeTnds ? renderModelTnds(name, variants[0], pic) : ''}
+<h2 id="dieu-khoan">${esc(data.verifiedOn ? question : heading)}</h2>
 <p>${esc(advice)}</p>
 ${electric && !business ? `<p>${esc(carElectricTerms)}</p>` : ''}
 ${electric ? `
@@ -225,7 +257,10 @@ ${electric ? `
 <p>ĐKBS 008 trong tài liệu của PVI đề cập đến thiệt hại mô-tơ do nước khi người lái vô ý đi vào vùng ngập. Nếu pin cũng hỏng, giám định riêng nguyên nhân phần pin. Hỏi rõ giá trị được bảo hiểm, mức khấu trừ pin từng vụ và cách tính nếu phải thay mới.</p>
 <p><a class="kb-link" href="${evFeePath}">Xem bảng phí xe điện và điều kiện bồi thường bộ pin cao áp</a>.</p>` : ''}
 ${business && !data.overview ? `<p><a class="kb-link" href="${vinfastBusinessRelated.href}">${vinfastBusinessRelated.text}</a>.</p>` : ''}
-${data.editorial && !photoCredit ? `<figure><img src="/assets/${cover}-800.webp" width="800" height="420" alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>Hình ảnh minh họa: ${esc(name)} tại khu tiếp nhận dịch vụ.</figcaption></figure>` : ''}
+${data.editorial && !data.sharedIllustration && !photoCredit ? `<figure><img src="/assets/${cover}-800.webp" width="800" height="420" alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>Hình ảnh minh họa: ${esc(name)} tại khu tiếp nhận dịch vụ.</figcaption></figure>` : ''}
+${data.verifiedOn ? `<h2 id="so-bao-gia">So hai báo giá bảo hiểm ${esc(name)} thế nào?</h2>
+<p>Đối chiếu cùng số tiền bảo hiểm, điều khoản, thời hạn và mức khấu trừ. Nếu gói rẻ hơn đi kèm mức tự trả cao hơn, so riêng chi phí có thể phải trả khi sửa. Với xe đang tái tục, gửi giấy chứng nhận cũ và ghi rõ các thay đổi về người sử dụng, công năng, trang bị và địa điểm sửa dự kiến.</p>
+<ol><li>Kiểm phiên bản trên đăng ký hoặc hóa đơn và ghi năm sản xuất. Xe mua lại cần ảnh hiện trạng và số km để chuyên viên xem xét.</li><li>Yêu cầu tách phí vật chất khỏi các khoản như bảo hiểm TNDS và quyền lợi bổ sung. Ghi cụ thể thời hạn, thuế và mức tự trả từng trường hợp.</li><li>Giữ báo giá và điều khoản. Khi nhận giấy chứng nhận, đối chiếu lại số tiền bảo hiểm, biển số hoặc số khung, thời gian hiệu lực, xưởng và quyền lợi đã chọn.</li></ol>` : ''}
 <h2 id="xuong-lien-ket">${mercedes ? 'Bảo hiểm PVI có liên kết với xưởng Mercedes-Benz nào?' : data.workshop ? `Cách xác nhận xưởng sửa chữa ${esc(brand)} với PVI` : `Kiểm tra xưởng ${esc(brand)} liên kết với PVI`}</h2>
 <p>${workshop ? esc(workshop[0]) : `PVI đã ký hợp tác với ${esc(brand)} theo thông tin từ PVI Thành Đô. Nếu muốn sửa tại một cơ sở cụ thể, gửi tên và địa chỉ xưởng để chuyên viên kiểm tra cơ sở tiếp nhận, điều kiện bảo lãnh và quyền lợi sửa chữa trên báo giá.`}</p>
 ${workshop ? '<p><a class="kb-link" href="/tin-tuc/gara-lien-ket-bao-hiem-pvi/">Tra cứu danh sách gara liên kết PVI</a>.</p>' : ''}
