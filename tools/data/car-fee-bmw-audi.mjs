@@ -28,14 +28,14 @@ export const bmwAudiModels = [
       "ĐỊNH GIÁ THEO ĐÚNG PHIÊN BẢN"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW 3 Series G20 LCI"
   },
   {
     "brand": "BMW",
@@ -62,18 +62,18 @@ export const bmwAudiModels = [
     "question": "Có nên dùng phí Gran Coupé cho bản Convertible?",
     "answer": "Hãy yêu cầu báo phí riêng cho Convertible. Khi so báo giá, hỏi phạm vi cụm mui xếp và kính sau nếu phát sinh tổn thất thuộc hợp đồng. Xin xác nhận xưởng nào tiếp nhận bản Convertible và cách tính phần tự trả mỗi vụ.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW 4 SERIES",
-      "KIỂM QUYỀN LỢI CỦA CỤM MUI XẾP"
+      "SO PHÍ 4 SERIES GRAN COUPÉ VÀ CONVERTIBLE",
+      "KIỂM QUYỀN LỢI CỤM MUI XẾP"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW 4 Series Gran Coupé G26"
   },
   {
     "brand": "BMW",
@@ -102,14 +102,14 @@ export const bmwAudiModels = [
       "TÁCH BÁO PHÍ 520I ĐỜI TRƯỚC"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW 5 Series G60"
   },
   {
     "brand": "BMW",
@@ -135,14 +135,14 @@ export const bmwAudiModels = [
       "ĐỐI CHIẾU TRANG BỊ ĐẶT THEO XE"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW 7 Series 735i G70"
   },
   {
     "brand": "BMW",
@@ -164,18 +164,18 @@ export const bmwAudiModels = [
     "question": "X1 nhận về đã có vết trầy ở cản thì khai ra sao?",
     "answer": "Chụp toàn xe và cận cảnh vết trầy trước khi gửi hồ sơ. Hỏi chuyên viên hạng mục nào được ghi nhận là tổn thất có sẵn, điều kiện giám định khi có va chạm mới và mức khấu trừ tương ứng. Giữ biên bản hiện trạng cùng giấy chứng nhận.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW X1",
+      "TRA PHÍ VẬT CHẤT VÀ TNDS BMW X1",
       "GHI NHẬN HIỆN TRẠNG CẢN TRƯỚC"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW X1 U11"
   },
   {
     "brand": "BMW",
@@ -197,18 +197,18 @@ export const bmwAudiModels = [
     "question": "Sau khi thay kính BMW X3 có cần hỏi phí hiệu chỉnh camera không?",
     "answer": "Nếu vị trí thay kính có camera, hỏi quy trình hiệu chỉnh sau sửa chữa và yêu cầu xưởng ghi hạng mục đó vào dự toán. Đề nghị xác nhận phần chi phí có thể được xem xét trong phạm vi đơn. Khai đời xe để xưởng biết cấu hình cần kiểm tra.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW X3",
+      "TRA PHÍ VẬT CHẤT VÀ TNDS BMW X3",
       "KIỂM HẠNG MỤC KÍNH VÀ CAMERA"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW X3 G45"
   },
   {
     "brand": "BMW",
@@ -230,18 +230,18 @@ export const bmwAudiModels = [
     "question": "Mâm lắp thêm cho X4 có tính cùng thân vỏ không?",
     "answer": "Liệt kê mâm theo xe và bộ mâm mua riêng nếu có. Gửi hóa đơn, ảnh và thông số để chuyên viên xác nhận bộ nào được tính trong số tiền bảo hiểm. Hỏi thêm cách xử lý tổn thất chỉ xảy ra ở mâm hoặc lốp.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW X4",
+      "TÍNH THỬ PHÍ VẬT CHẤT BMW X4",
       "KÊ RIÊNG BỘ MÂM LẮP THÊM"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW X4 G02 LCI"
   },
   {
     "brand": "BMW",
@@ -600,18 +600,18 @@ export const bmwAudiModels = [
     "question": "Q2 mua lại cần chụp những vị trí nào khi hỏi phí?",
     "answer": "Chụp đủ bốn góc, thân xe, kính, đèn và vùng đã va quẹt hoặc từng sửa. Nếu đã sửa cản, gửi hóa đơn hay hình ảnh trước và sau khi có. Hỏi lại cách ghi nhận vết cũ trước khi bắt đầu hợp đồng.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT AUDI Q2",
+      "TRA PHÍ VẬT CHẤT VÀ TNDS AUDI Q2",
       "GHI NHẬN VẾT VA QUẸT TRƯỚC KỲ BẢO HIỂM"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở Audi muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "Audi Q2 facelift"
   },
   {
     "brand": "Audi",
@@ -638,18 +638,18 @@ export const bmwAudiModels = [
     "question": "Q3 SUV và Q3 Sportback khác bao nhiêu tiền bảo hiểm?",
     "answer": "Nếu số tiền bảo hiểm chênh 100 triệu đồng và cả hai được áp cùng tỷ lệ minh họa 0,85% cho 12 tháng, phần phí tính thử chênh 850.000 đồng trước các khoản xác nhận riêng. Kiểm tra thêm quyền lợi kính, đèn và điều kiện chọn xưởng.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT AUDI Q3",
-      "SO PHÍ SUV VÀ SPORTBACK"
+      "SO PHÍ Q3 SUV VÀ SPORTBACK",
+      "CHỌN ĐÚNG PHIÊN BẢN KHI BÁO PHÍ"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở Audi muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "Audi Q3 SUV TFSI Advanced 2026"
   },
   {
     "brand": "Audi",
@@ -709,18 +709,18 @@ export const bmwAudiModels = [
     "question": "Có dùng một mức giá cho mọi Audi Q7 không?",
     "answer": "Hãy kiểm tra đời xe, phiên bản và số VIN trước khi định giá. Nếu có báo giá hãng khác mốc tham khảo trong bài, gửi báo giá mới để chuyên viên đối chiếu. Khi so hai phương án bảo hiểm, yêu cầu cùng mức khấu trừ và phạm vi xưởng.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT AUDI Q7",
-      "KIỂM ĐÚNG ĐỜI VÀ CẤU HÌNH Q7"
+      "TRA PHÍ TNDS VÀ VẬT CHẤT Q7",
+      "KIỂM ĐÚNG ĐỜI VÀ CẤU HÌNH XE"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở Audi muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "Audi Q7 45 TFSI quattro 2026"
   },
   {
     "brand": "Audi",
@@ -742,18 +742,18 @@ export const bmwAudiModels = [
     "question": "Đại lý giao xe Q8 kèm bảo hiểm, nên so với báo giá PVI thế nào?",
     "answer": "Xem tên doanh nghiệp bảo hiểm trên giấy chứng nhận, ngày hiệu lực, quyền gắn xưởng, mức tự trả và các điều khoản bổ sung. Khi so với phương án PVI, dùng chung số tiền bảo hiểm và thời hạn để thấy rõ khoản chênh lệch thực tế.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT AUDI Q8",
-      "SO QUYỀN LỢI CỦA GÓI ĐI KÈM XE"
+      "TÍNH THỬ PHÍ VẬT CHẤT AUDI Q8",
+      "SO QUYỀN LỢI GÓI ĐI KÈM XE"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở Audi muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "Audi Q8 55 TFSI quattro 2026"
   },
   {
     "brand": "Audi",
@@ -775,18 +775,18 @@ export const bmwAudiModels = [
     "question": "A5 đời trước và A5 S line mới dùng chung giá trị bảo hiểm không?",
     "answer": "Định giá theo xe thực tế, gồm đời xe, cấu hình, số km và tình trạng trước khi tham gia. Nếu có va chạm ở thân hoặc cản, yêu cầu xưởng tra mã phụ tùng đúng VIN rồi mới chốt danh mục sửa.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT AUDI A5",
-      "TRA MÃ PHỤ TÙNG THEO ĐỜI A5"
+      "TRA PHÍ VẬT CHẤT VÀ TNDS AUDI A5",
+      "TRA MÃ PHỤ TÙNG THEO ĐỜI XE"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở Audi muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "Audi A5 S line 2026"
   },
   {
     "brand": "Audi",
@@ -841,18 +841,18 @@ export const bmwAudiModels = [
     "question": "Cần ghi gì về hệ mild-hybrid của A7 khi xin báo phí?",
     "answer": "Khai bản xe và thông tin hệ thống điện trong hồ sơ, hỏi rõ các bộ phận được bảo hiểm khi hư do sự kiện thuộc đơn. Nếu có đèn cảnh báo hoặc lỗi cũ trước lúc mua bảo hiểm, bổ sung ảnh và hồ sơ chẩn đoán để xe được định giá đúng.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT AUDI A7",
-      "XÁC NHẬN ĐÚNG HỆ MILD-HYBRID"
+      "TRA PHÍ VẬT CHẤT AUDI A7 SPORTBACK",
+      "XÁC NHẬN PHẠM VI HỆ MILD HYBRID"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở Audi muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "Audi A7 Sportback"
   },
   {
     "brand": "Audi",
@@ -874,18 +874,18 @@ export const bmwAudiModels = [
     "question": "A8 L Premium và Classic có dùng chung giá tham chiếu không?",
     "answer": "Mốc từ 5,699 tỷ đồng là giá khởi điểm của dòng. Khi xe có gói trang bị khác, nộp cấu hình và chứng từ để định giá đúng. Hỏi cách ghi nhận hạng mục tiện nghi lắp thêm và chi phí phụ tùng trên báo giá.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT AUDI A8",
+      "TÍNH THỬ PHÍ VẬT CHẤT AUDI A8 L",
       "KHAI ĐÚNG CLASSIC, PLUS HOẶC PREMIUM"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở Audi muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "Audi A8 L 55 TFSI quattro"
   },
   {
     "brand": "Audi",
@@ -912,7 +912,6 @@ export const bmwAudiModels = [
       "TÁCH PHẠM VI PIN VÀ MÔ-TƠ DO NƯỚC"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
@@ -920,7 +919,8 @@ export const bmwAudiModels = [
     "workshop": [
       "Gửi tên và địa chỉ cơ sở Audi muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "Audi Q6 SUV e-tron S line"
   },
   {
     "brand": "Audi",
@@ -1003,7 +1003,6 @@ export const bmwAudiModels = [
       "XÁC NHẬN BẢN QUATTRO HAY RS"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
@@ -1011,6 +1010,7 @@ export const bmwAudiModels = [
     "workshop": [
       "Gửi tên và địa chỉ cơ sở Audi muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "Audi e-tron GT quattro"
   }
 ];
