@@ -263,18 +263,18 @@ export const bmwAudiModels = [
     "question": "Có thể dùng báo phí X5 máy xăng để so cho X5 xDrive45e?",
     "answer": "Chỉ so sau khi xác định cấu hình truyền động, giá trị xe và phạm vi quyền lợi tương ứng. Với bản sạc ngoài, hỏi rõ phạm vi pin cao áp, mô-tơ và thiết bị sạc trên xe. Xin ghi lại điều khoản được duyệt trước khi thanh toán.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW X5",
+      "TRA PHÍ VẬT CHẤT VÀ TNDS BMW X5",
       "TÁCH XE XĂNG VÀ HYBRID SẠC NGOÀI"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW X5 G05 LCI"
   },
   {
     "brand": "BMW",
@@ -296,18 +296,18 @@ export const bmwAudiModels = [
     "question": "X6 có gói ngoại thất khác thì báo phí theo giá nào?",
     "answer": "Gửi số VIN hoặc hồ sơ thể hiện cấu hình gốc, hình ảnh cản và các chi tiết đã nâng cấp. Yêu cầu ghi giá trị phụ kiện được chấp thuận. Khi chọn xưởng, đối chiếu hạng mục phụ tùng áp dụng và cách xử lý chênh lệch chi phí.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW X6",
+      "TÍNH THỬ PHÍ VẬT CHẤT BMW X6",
       "KIỂM GÓI NGOẠI THẤT VÀ PHỤ KIỆN"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW X6 G06 LCI"
   },
   {
     "brand": "BMW",
@@ -329,18 +329,18 @@ export const bmwAudiModels = [
     "question": "Bảo hiểm X7 mua trả góp cần kiểm tra bên thụ hưởng thế nào?",
     "answer": "Hỏi ngân hàng nội dung cần ghi trên đơn và thời điểm phải nộp giấy chứng nhận. Đối chiếu tên bên thụ hưởng, số tiền bảo hiểm, kỳ hạn và xưởng sửa trên dự thảo. Giữ bản xác nhận khi hợp đồng có thay đổi trong kỳ.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW X7",
+      "TRA PHÍ VẬT CHẤT VÀ TNDS BMW X7",
       "KIỂM THÔNG TIN BÊN THỤ HƯỞNG"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW X7 G07 LCI"
   },
   {
     "brand": "BMW",
@@ -362,18 +362,18 @@ export const bmwAudiModels = [
     "question": "Cần tách mục gì khi hỏi bảo hiểm cho mui Z4?",
     "answer": "Hỏi rõ phạm vi vật chất mui, kính sau và cơ cấu đóng mở khi hỏng do sự kiện thuộc đơn. Ghi nhận riêng các dấu hiệu vận hành bất thường, thấm nước hoặc hao mòn đã có lúc bàn giao. Yêu cầu xưởng kiểm tra trước khi chốt giá trị xe nếu cần.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW Z4",
+      "TRA PHÍ VẬT CHẤT BMW Z4 ROADSTER",
       "KIỂM HIỆN TRẠNG MUI MỀM"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW Z4 Roadster G29"
   },
   {
     "brand": "BMW",
@@ -395,11 +395,10 @@ export const bmwAudiModels = [
     "question": "Sạc treo tường có nằm trong báo phí vật chất i4 không?",
     "answer": "Đề nghị báo giá ghi riêng bộ pin đang lắp trên xe, cáp và bộ sạc rời nếu muốn bảo hiểm. Hỏi hạng mục nào được ghi nhận trên hợp đồng cùng giới hạn và sự kiện áp dụng. Nên lưu hóa đơn của thiết bị lắp thêm để đối chiếu.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW I4",
-      "TÁCH BỘ PIN TRÊN XE VÀ THIẾT BỊ SẠC"
+      "TÍNH THỬ PHÍ VẬT CHẤT BMW I4",
+      "TÁCH BỘ PIN VÀ THIẾT BỊ SẠC"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
@@ -407,7 +406,8 @@ export const bmwAudiModels = [
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW i4 eDrive40 G26 LCI"
   },
   {
     "brand": "BMW",
@@ -429,11 +429,10 @@ export const bmwAudiModels = [
     "question": "iX3 cạ gầm cần giữ chứng từ gì?",
     "answer": "Chụp dấu vết ở gầm, vị trí sự cố và lưu cảnh báo hiển thị nếu có. Liên hệ bảo hiểm để được hướng dẫn giám định. Khi xưởng kiểm tra, yêu cầu ghi rõ phần gầm, vỏ bộ pin và bộ phận liên quan bị ảnh hưởng để đối chiếu điều khoản đã mua.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW IX3",
+      "TÍNH THỬ PHÍ VẬT CHẤT BMW IX3",
       "KIỂM GẦM VÀ VỎ PIN SAU VA CHẠM"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
@@ -441,7 +440,8 @@ export const bmwAudiModels = [
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW iX3 G08 LCI"
   },
   {
     "brand": "BMW",
@@ -463,11 +463,10 @@ export const bmwAudiModels = [
     "question": "Chọn xưởng cho BMW i7 cần xác nhận gì?",
     "answer": "Gửi tên cơ sở muốn đưa xe tới và hỏi về khả năng tiếp nhận xe điện, giám định bộ pin, cũng như bảo lãnh trong phạm vi hợp đồng. Nếu xe có trang bị đặt riêng, xác nhận cách ghi nhận giá trị và quy trình duyệt chi phí trước khi sửa.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW I7",
-      "XÁC NHẬN XƯỞNG CÓ TIẾP NHẬN XE ĐIỆN"
+      "TÍNH THỬ PHÍ VẬT CHẤT BMW I7",
+      "XÁC NHẬN XƯỞNG TIẾP NHẬN XE ĐIỆN"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
@@ -475,7 +474,8 @@ export const bmwAudiModels = [
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW i7 G70"
   },
   {
     "brand": "BMW",
@@ -496,11 +496,10 @@ export const bmwAudiModels = [
     "question": "BMW M2 có bản nâng cấp phanh thì cần gửi gì?",
     "answer": "Gửi ảnh bộ phanh, hóa đơn và thông tin trang bị gốc. Khai mục đích sử dụng thực tế và hỏi giới hạn liên quan đến hoạt động trên đường đua nếu có. Đề nghị ghi nhận hạng mục được nhận bảo hiểm khi PVI chấp thuận hồ sơ.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW M2",
+      "CHUẨN BỊ HỒ SƠ NHẬN PHÍ BMW M2",
       "THẨM ĐỊNH TRANG BỊ VÀ CÔNG NĂNG"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
@@ -508,7 +507,8 @@ export const bmwAudiModels = [
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW M2 G87 Coupé"
   },
   {
     "brand": "BMW",
@@ -533,11 +533,10 @@ export const bmwAudiModels = [
     "question": "M3 Touring có thể lấy giá trị bảo hiểm từ M3 sedan không?",
     "answer": "Gửi hồ sơ riêng của M3 Touring để định giá. Bảng hãng công bố hai mốc riêng cho sedan và Touring. Khi xin xưởng lập dự toán, yêu cầu ghi đúng phụ tùng theo VIN, nhất là các chi tiết ở cửa sau và khoang hành lý.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW M3",
-      "ĐỐI CHIẾU SEDAN VÀ TOURING"
+      "SO HỒ SƠ BMW M3 SEDAN VÀ TOURING",
+      "ĐỐI CHIẾU KIỂU THÂN XE KHI BÁO PHÍ"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
@@ -545,7 +544,8 @@ export const bmwAudiModels = [
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW M3 Competition G80 Sedan"
   },
   {
     "brand": "BMW",
@@ -566,11 +566,10 @@ export const bmwAudiModels = [
     "question": "M4 sửa tại xưởng được hỗ trợ theo phương án nào?",
     "answer": "Gửi VIN, cấu hình và tên cơ sở muốn sửa. Hỏi quy trình xác nhận loại phụ tùng, mức khấu trừ và các hạng mục ngoài phạm vi trước khi chọn chào phí. Hồ sơ nên thể hiện các nâng cấp có chứng từ nếu đã lắp.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW M4",
-      "KIỂM PHỤ TÙNG THEO CẤU HÌNH M4"
+      "CHUẨN BỊ HỒ SƠ NHẬN PHÍ BMW M4",
+      "KIỂM PHỤ TÙNG THEO CẤU HÌNH"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
@@ -578,7 +577,8 @@ export const bmwAudiModels = [
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW M4 Competition G82 Coupé"
   },
   {
     "brand": "Audi",
@@ -970,11 +970,10 @@ export const bmwAudiModels = [
     "question": "BMW iX xDrive40 cần chuẩn bị gì để hỏi phí lần đầu?",
     "answer": "Gửi hồ sơ đăng ký hoặc hóa đơn, năm sản xuất, phiên bản, ảnh hiện trạng và giấy tờ của bộ pin. Hỏi quyền lợi pin, mô-tơ do nước và điều kiện cứu hộ trước khi chốt. Nếu đã biết xưởng muốn sử dụng, ghi cụ thể chi nhánh để PVI kiểm tra.",
     "banner": [
-      "TRA PHÍ VẬT CHẤT BMW IX",
-      "TRA GIÁ TRỊ IX TỪ HỒ SƠ XE"
+      "CHUẨN BỊ HỒ SƠ NHẬN PHÍ BMW IX",
+      "TRA GIÁ TRỊ XE VÀ KHAI BỘ PIN"
     ],
     "published": "2026-12-09",
-    "sharedIllustration": true,
     "includeTnds": true,
     "editorial": true,
     "market2020": true,
@@ -982,7 +981,8 @@ export const bmwAudiModels = [
     "workshop": [
       "Gửi tên và địa chỉ cơ sở BMW muốn sửa để PVI xác nhận tình trạng liên kết, điều khoản chọn xưởng và phương thức thanh toán. Khi xin báo giá, kiểm tra phạm vi bảo lãnh cho từng cơ sở và chi phí khách tự trả.",
       "Danh sách gara và cơ sở sửa chữa liên kết do Bảo hiểm PVI công bố"
-    ]
+    ],
+    "illustrationModel": "BMW iX xDrive40 I20"
   },
   {
     "brand": "Audi",
