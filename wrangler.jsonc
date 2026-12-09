@@ -2,6 +2,16 @@
   "name": "pvihcm-design-review",
   "compatibility_date": "2026-12-09",
   "assets": {
-    "directory": "./dist"
-  }
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/news",
+      "/news/",
+      "/news/category.html",
+      "/news/category.html/",
+      "/pvi-care",
+      "/pvi-care/"
+    ]
+  },
+  "main": "legacy-product-redirects.mjs"
 }
