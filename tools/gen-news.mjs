@@ -31,6 +31,7 @@ import * as kbPvi27045 from './articles/bao-hiem-pvi-ve-dich-som-2026.mjs';
 import { binhDuongGuides } from './articles/binh-duong-guides.mjs';
 import { taiNanSeo } from './articles/tai-nan-seo.mjs';
 import * as kbChoMeoCan from './articles/bi-cho-meo-can-co-duoc-boi-thuong-khong.mjs';
+import * as kbVcxVaQuet from './articles/tu-quet-o-to-vao-cot-pvi.mjs';
 import { doiTacPvi } from './articles/doi-tac-pvi.mjs';
 import { kienThucBaoHiem } from './articles/kien-thuc-bao-hiem-2026-11-20.mjs';
 import { pcccNoiLamViec } from './articles/pccc-noi-lam-viec.mjs';
@@ -96,6 +97,7 @@ export const posts = [
   kbTnNd220.post,
   ...taiNanSeo.map(({ post }) => post),
   kbChoMeoCan.post,
+  kbVcxVaQuet.post,
   ...doiTacPvi.map(({ post }) => post),
   kbCnMuaODau.post,
   kbCnBaoNhieu.post,
@@ -190,6 +192,7 @@ const POST_GROUP = {
   ...Object.fromEntries(binhDuongGuides.map(({ post }) => [post.slug, 'san-pham'])),
   ...Object.fromEntries(taiNanSeo.map(({ post }) => [post.slug, 'san-pham'])),
   [kbChoMeoCan.post.slug]: 'san-pham',
+  [kbVcxVaQuet.post.slug]: 'san-pham',
   ...Object.fromEntries(doiTacPvi.map(({ post }) => [post.slug, 'chung'])),
   'loi-ich-bao-hiem-tai-nan-ca-nhan': 'san-pham',
   'bao-hiem-tai-nan-cong-trinh-pvi': 'san-pham',
@@ -595,6 +598,7 @@ renderKb(kbPvi27045);
 for (const article of binhDuongGuides) renderKb(article);
 for (const article of taiNanSeo) renderKb(article);
 renderKb(kbChoMeoCan);
+renderKb(kbVcxVaQuet);
 for (const article of doiTacPvi) renderKb(article);
 for (const article of kienThucBaoHiem) renderKb(article);
 for (const article of pcccNoiLamViec) renderKb(article);

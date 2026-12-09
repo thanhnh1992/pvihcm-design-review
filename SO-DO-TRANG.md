@@ -63,6 +63,7 @@ Tầng 3  BÀI HỖ TRỢ (nếu có)      bài viết bổ trợ cho đúng 1 t
 - `/kien-thuc/bao-hiem-o-to/` · `/kien-thuc/chay-no-bat-buoc/` · `/kien-thuc/tai-nan-24-24/` · `/kien-thuc/suc-khoe/` · `/kien-thuc/cong-trinh-lap-dat/` · `/kien-thuc/du-lich/` · `/kien-thuc/hang-hoa/`
 - Bài kiến thức ở `/kien-thuc/<slug>/` hoặc giữ URL cũ `/tin-tuc/<slug>/`: mỗi bài thuộc đúng 1 nhóm sản phẩm ở trên.
 - `/kien-thuc/bao-hiem-o-to/bao-hiem-than-vo-hyundai-santa-fe/` Bài tính phí tham khảo cho Hyundai Santa Fe của PVI Thành Đô, thuộc nhóm Bảo hiểm ô tô.
+- `/kien-thuc/bao-hiem-o-to/tu-quet-o-to-vao-cot-pvi/` Bài về tự va quẹt, mức miễn thường và cách báo tổn thất, thuộc nhóm Bảo hiểm ô tô.
 - `/kien-thuc/tinhphinhanhtheotenxe/` Danh sách dòng xe theo hãng, dẫn vào các bài phí đã có. Có lối vào từ trang Kiến thức và ô tra cứu trên trang Bảo hiểm vật chất xe.
   - Bài phí theo mẫu BMW và Audi nằm dưới `/kien-thuc/bao-hiem-o-to/`. Mỗi bài được dẫn từ danh sách dòng xe và có bảng TNDS dẫn đến `/baohiemoto/phibaohiemdansuchitiet/`.
 
