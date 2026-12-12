@@ -1,1 +1,1 @@
-{"name":"pvihcm-design-review","private":true,"scripts":{"dev":"vite"},"devDependencies":{"vite":"8.0.13"},"dependencies":{"@vercel/blob":"2.8.0"}}
+{"name":"pvihcm-design-review","private":true,"scripts":{"dev":"vite"},"devDependencies":{"vite":"8.1.6"},"dependencies":{"@vercel/blob":"2.8.0"},"overrides":{"cross-spawn":"7.1.1","undici":"6.29.1","source-map-js":"1.2.2"}}
