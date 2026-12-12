@@ -235,7 +235,7 @@ export const remainingModelFeeData = [
       ]
     ],
     "source": "VinFast, chính sách giá xe và trang bị tùy chọn ngày 12/11/2026",
-    "context": "Giá tham khảo hãng là 699 triệu đồng. Nếu số tiền bảo hiểm bằng mốc này, phép tính 1,4% cho ra 9.786.000 đồng/năm có bảo hiểm pin.",
+    "context": "Giá tham khảo VinFast cho Limo Green kèm pin là 699 triệu đồng.",
     "heading": "Limo Green chở khách theo hợp đồng cần khai gì?",
     "advice": "Gửi số xe, mục đích chở khách và cách quản lý đội xe. Cho biết ai giữ giấy tờ pin và cơ sở sửa chữa thường dùng để thống nhất đầu mối nếu xe cần giám định.",
     "question": "Đội Limo Green có cần gửi từng số khung?",

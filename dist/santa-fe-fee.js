@@ -15,13 +15,27 @@ if (carFeeCalculator) {
 
   const update = () => {
     const businessRate = profile.value === 'vinfast-business' && Number(profile.selectedOptions[0]?.dataset.rate);
-    if (profile.value !== 'standard' && !businessRate) {
+    const selected = profile.selectedOptions[0];
+    const estimateRate = Number(selected?.dataset.estimateRate);
+    const flatFee = Number(selected?.dataset.flatFee);
+    if (carFeeCalculator.hasAttribute('data-limo-green')) {
+      input.disabled = Boolean(flatFee) || profile.value === 'review';
+    }
+    if (flatFee) {
+      output.value = `${currency.format(flatFee)} đồng/xe · Chỉ tái tục, lịch sử tổn thất tốt`;
+      return;
+    }
+    if (profile.value !== 'standard' && !businessRate && !estimateRate) {
       output.value = 'Liên hệ chuyên viên để được báo phí';
       return;
     }
     const value = Math.round(input.valueAsNumber * 1_000_000);
     if (!input.validity.valid || !Number.isSafeInteger(value)) {
       output.value = input.value ? 'Nhập giá trị xe hợp lệ' : 'Nhập giá trị bảo hiểm để tính phí';
+      return;
+    }
+    if (estimateRate) {
+      output.value = `${currency.format(Math.round(value * estimateRate / 10_000))} đồng/xe`;
       return;
     }
     if (businessRate) {

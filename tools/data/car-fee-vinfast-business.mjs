@@ -31,7 +31,7 @@ export const vinfastBusinessArticles = [
     heading: 'Kê khai pin và chuẩn bị hồ sơ cho từng xe',
     advice: 'Lập bảng kê theo số khung, năm sản xuất, số tiền bảo hiểm, hình thức chạy xe và quyền sở hữu pin. Với đội xe đang tái tục, bổ sung lịch sử bồi thường và xưởng thường tiếp nhận. Với EC Van, ghi công năng chở hàng và các trang bị lắp thêm.',
     question: 'Đội xe có nhiều mẫu VinFast tính phí thế nào?',
-    answer: 'Lấy số tiền bảo hiểm được chấp thuận của từng xe nhân 1,4%, sau đó cộng các khoản của từng xe để dự trù phí đội xe. Khi chốt báo giá, đối chiếu danh sách số khung, thông tin pin và mức khấu trừ trên từng hồ sơ.',
+    answer: 'Đối chiếu mức tham khảo theo từng mẫu. Với Limo Green, xem bài riêng và dùng báo giá đã được chấp thuận khi dự trù phí đội xe. Khi chốt báo giá, đối chiếu danh sách số khung, thông tin pin và mức khấu trừ trên từng hồ sơ.',
     banner: ['PHÍ XE ĐIỆN VINFAST KINH DOANH 1,4%', 'SO 6 DÒNG XE CÓ BẢO HIỂM PIN'], editorial: true,
     updated: '2026-11-28',
   },

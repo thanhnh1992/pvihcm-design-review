@@ -1,3 +1,4 @@
+import { customizeLimoGreen } from './bao-hiem-limo-green.mjs';
 import { existsSync } from 'node:fs';
 import { esc } from '../chrome.mjs';
 import { feeWithVat, tndsVehicleClasses, VAT_RATE } from '../data/tnds.mjs';
@@ -161,7 +162,7 @@ export const modelFeeArticles = models.map((data) => {
     ? 'Xe cần báo phí theo mục đích sử dụng' : reviewOnly ? 'Hồ sơ cần thẩm định riêng' : 'Xe kinh doanh, trên 3 năm hoặc tỷ lệ bồi thường cao';
   const example = businessDefault && firstValue ? feeText(vinfastBusinessRate, firstValue) : firstRate ? feeText(firstRate, firstValue) : 'Liên hệ chuyên viên để được báo phí';
   const feeLead = businessDefault
-    ? `Phí bảo hiểm vật chất ${name} dùng kinh doanh là 1,4% số tiền bảo hiểm cho 12 tháng, có bảo hiểm pin. ${data.overview ? 'Dùng bảng dưới để so phí của sáu dòng xe.' : `Với số tiền bảo hiểm ${money(firstValue)} triệu đồng, phí dự tính là ${example}.`}`
+    ? `Phí bảo hiểm vật chất ${name} dùng kinh doanh là 1,4% số tiền bảo hiểm cho 12 tháng, có bảo hiểm pin. ${data.overview ? 'Bảng dưới có mức riêng cho Limo Green.' : `Với số tiền bảo hiểm ${money(firstValue)} triệu đồng, phí dự tính là ${example}.`}`
     : business ? `Tra phí bảo hiểm ${name} theo phiên bản và mục đích sử dụng. Xe chạy kinh doanh tính 1,4% số tiền bảo hiểm cho 12 tháng, có bảo hiểm pin. Bảng dưới cho phép nhập giá trị thực tế của xe.`
     : data.verifiedOn && firstRate
     ? `Nếu số tiền bảo hiểm ${name} được chấp thuận là ${money(firstValue)} triệu đồng và hồ sơ áp dụng ${carFeeText(firstRate)} cho 12 tháng, phí vật chất tính thử là ${money(carFeeAtRate(firstValue * 1_000_000, firstRate))} đồng. Xem bảng theo phiên bản, quyền lợi cần hỏi, điều kiện chọn xưởng và cách so báo giá.`
@@ -197,7 +198,7 @@ export const modelFeeArticles = models.map((data) => {
     imageWidth: coverWidth, imageHeight: coverHeight, alt, readMin: electric ? 5 : 4,
     noindex: Boolean(data.archiveFromListing),
   };
-  return {
+  const article = {
     data, brand, model, aliases, post, cover, internalLinksOnly: true,
     crumb: 'Bảo hiểm vật chất xe',
     ...(data.includeTnds ? { crumbs: [['Kiến thức', '/kien-thuc/'], ['Bảo hiểm ô tô', '/kien-thuc/bao-hiem-o-to/']] } : {}),
@@ -240,7 +241,7 @@ ${variants.length ? `<div class="kb-table"><table aria-label="Ví dụ phí theo
   const rate = data.overview ? null : rateOrSlug;
   const labelHtml = data.overview ? `<a class="kb-link" href="/kien-thuc/bao-hiem-o-to/bao-hiem-vat-chat-${esc(rateOrSlug)}/">${esc(label)}</a>` : esc(label);
   const personalFee = rate ? `${carFeeText(rate)} · ${feeText(rate, value)}` : label.includes('Green') && business ? 'Xem cột kinh doanh' : 'Hỏi báo phí theo hồ sơ';
-  return `<tr><th scope="row">${labelHtml}</th><td>${money(value)} triệu</td>${businessDefault ? '' : `<td>${personalFee}${rate === 153 ? ' · 3 điều khoản' : ''}</td>`}${business ? `<td>${feeText(vinfastBusinessRate, value)}</td>` : ''}</tr>`;
+  return `<tr><th scope="row">${labelHtml}</th><td>${money(value)} triệu</td>${businessDefault ? '' : `<td>${personalFee}${rate === 153 ? ' · 3 điều khoản' : ''}</td>`}${business ? `<td>${rateOrSlug === "vinfast-limo-green" ? 'Xem mức phí riêng trong bài Limo Green' : feeText(vinfastBusinessRate, value)}</td>` : ''}</tr>`;
 }).join('')}</tbody>
 </table></div>` : '<p>Nhập số tiền muốn tham gia bảo hiểm nếu đã có giá trị tham chiếu. PVI sẽ xem giá trị, ảnh hiện trạng và giấy tờ xe trước khi gửi báo phí.</p>'}
 ${data.checks ? `<div class="kb-table"><table aria-label="Thông tin cần chuẩn bị theo mẫu xe"><thead><tr><th scope="col">Mẫu xe</th><th scope="col">Kiểm trước khi hỏi phí</th></tr></thead><tbody>${Object.entries(data.checks).map(([label, note]) => `<tr id="xe-${carFeeModelAnchor(label)}"><th scope="row">${esc(label)}</th><td>${esc(note)}</td></tr>`).join('')}</tbody></table></div>` : ''}
@@ -279,4 +280,5 @@ ${workshop ? '<p><a class="kb-link" href="/tin-tuc/gara-lien-ket-bao-hiem-pvi/">
 <p>Để nhận báo phí, chuẩn bị phiên bản, năm sản xuất, mục đích sử dụng, hồ sơ bồi thường kỳ trước nếu có và tên xưởng muốn chọn. Xem <a class="kb-link" href="/san-pham/bao-hiem-vat-chat-xe/">quyền lợi bảo hiểm vật chất xe PVI</a>.</p>`;
     },
   };
+  return slug === 'vinfast-limo-green' ? customizeLimoGreen(article) : article;
 });

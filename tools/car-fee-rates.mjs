@@ -17,7 +17,7 @@ const vinfastElectricModels = new Set([
   'VF 2', 'VF 3', 'VF 5', 'VF 5 Green', 'VF 6', 'VF 7', 'VF 8', 'VF 9', 'VF MPV 7', 'VF e34',
   'Minio Green', 'Herio Green', 'Nerio Green', 'Limo Green', 'EC Van', 'Lạc Hồng 900', 'xe điện kinh doanh',
 ]);
-const vinfastBusinessModels = new Set(['VF 5 Green', 'Minio Green', 'Herio Green', 'Nerio Green', 'Limo Green', 'EC Van', 'xe điện kinh doanh']);
+const vinfastBusinessModels = new Set(['VF 5 Green', 'Minio Green', 'Herio Green', 'Nerio Green', 'EC Van', 'xe điện kinh doanh']);
 export const isVinfastElectric = (brand, model) => brand === 'VinFast' && vinfastElectricModels.has(model);
 export const isVinfastBusinessDefault = (brand, model) => brand === 'VinFast' && vinfastBusinessModels.has(model);
 
